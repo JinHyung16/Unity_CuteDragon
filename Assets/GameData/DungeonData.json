@@ -1,0 +1,50 @@
+[
+    {
+        "Id": 3,
+        "DungeonType": "Gold",
+        "SystemUnlockType": "GoldDungeon",
+        "Name": "황금의 기록",
+        "IconPath": "UILobby/ui_record_gold",
+        "BookmarkName": "황금 책갈피",
+        "BookmarkIconPath": "UIIcon/ui_icon_record_ticket_gold",
+        "TicketCost": 1,
+        "Order": 1,
+        "CardColorLeft": "#A9530E",
+        "CardColorRight": "#FFCF3A",
+        "RewardCellType": "Blue",
+        "FilePath": "Dungeon/DungeonData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 5,
+        "DungeonType": "Element",
+        "SystemUnlockType": "ElementDungeon",
+        "Name": "속성의 기록",
+        "IconPath": "UILobby/ui_record_skill",
+        "BookmarkName": "속성 책갈피",
+        "BookmarkIconPath": "UIIcon/ui_icon_record_ticket",
+        "TicketCost": 1,
+        "Order": 3,
+        "CardColorLeft": "#7A2E1C",
+        "CardColorRight": "#E8643A",
+        "RewardCellType": "Purple",
+        "FilePath": "Dungeon/DungeonData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 6,
+        "DungeonType": "Equipment",
+        "SystemUnlockType": "EquipmentDungeon",
+        "Name": "장비의 기록",
+        "IconPath": "UILobby/ui_record_skill",
+        "BookmarkName": "장비 책갈피",
+        "BookmarkIconPath": "UIIcon/ui_icon_record_ticket",
+        "TicketCost": 1,
+        "Order": 4,
+        "CardColorLeft": "#1E5A4A",
+        "CardColorRight": "#3FC59A",
+        "RewardCellType": "Blue",
+        "FilePath": "Dungeon/DungeonData",
+        "FolderPath": "Dungeon"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "TrailHoldSeconds": 0.35,
+        "TrailDrainPerSecond": 0.6,
+        "FollowWidth": 140,
+        "FollowHeight": 32,
+        "FollowBorder": 3,
+        "FollowOffsetY": -153,
+        "FollowOffsetX": 51,
+        "FollowEdgeMargin": 16,
+        "FollowRate": 10,
+        "FollowNumberSize": 34,
+        "FollowNumberOutline": 0.45,
+        "FollowNumberColorRgba": "#ffffffff",
+        "FollowNumberOutlineColorRgba": "#111111ff",
+        "FilePath": "ClientScriptableObjectData/CombatHealthBarStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

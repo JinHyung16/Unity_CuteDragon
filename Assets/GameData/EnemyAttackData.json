@@ -1,0 +1,67 @@
+[
+    {
+        "Id": 2,
+        "AimType": "Player",
+        "LeadSeconds": 0,
+        "ShotCount": 1,
+        "SpreadAngle": 0,
+        "Range": 580,
+        "ShotStyleType": "Normal",
+        "FireIntervalMin": 1.95,
+        "FireIntervalMax": 3.51,
+        "FilePath": "Enemy/EnemyAttackData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 6,
+        "AimType": "Player",
+        "LeadSeconds": 0,
+        "ShotCount": 1,
+        "SpreadAngle": 0,
+        "Range": 580,
+        "ShotStyleType": "Normal",
+        "FireIntervalMin": 1.95,
+        "FireIntervalMax": 3.51,
+        "FilePath": "Enemy/EnemyAttackData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 7,
+        "AimType": "Player",
+        "LeadSeconds": 0,
+        "ShotCount": 3,
+        "SpreadAngle": 29.79,
+        "Range": 580,
+        "ShotStyleType": "Normal",
+        "FireIntervalMin": 1.95,
+        "FireIntervalMax": 3.51,
+        "FilePath": "Enemy/EnemyAttackData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 8,
+        "AimType": "Down",
+        "LeadSeconds": 0,
+        "ShotCount": 1,
+        "SpreadAngle": 0,
+        "Range": 580,
+        "ShotStyleType": "Normal",
+        "FireIntervalMin": 1.56,
+        "FireIntervalMax": 1.56,
+        "FilePath": "Enemy/EnemyAttackData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 9,
+        "AimType": "Player",
+        "LeadSeconds": 0,
+        "ShotCount": 1,
+        "SpreadAngle": 0,
+        "Range": 900,
+        "ShotStyleType": "Normal",
+        "FireIntervalMin": 3.9,
+        "FireIntervalMax": 6.5,
+        "FilePath": "Enemy/EnemyAttackData",
+        "FolderPath": "Enemy"
+    }
+]

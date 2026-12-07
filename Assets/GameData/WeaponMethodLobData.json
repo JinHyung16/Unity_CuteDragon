@@ -1,0 +1,27 @@
+[
+    {
+        "Id": 1,
+        "Name": "서리 영혼",
+        "Count": null,
+        "FlightSeconds": 0.7,
+        "Height": 260,
+        "LiftScale": 0.8,
+        "Radius": 40,
+        "SearchDistance": 1400,
+        "FallbackDistance": 700,
+        "GroundSpritePath": "Weapons/glow_circle",
+        "TelegraphSpritePath": "Weapons/skill_frost_ring",
+        "TelegraphAlpha": 1,
+        "FillAlpha": 0,
+        "ShadowColorType": "SkillGroundShadow",
+        "ShadowAlpha": 0.75,
+        "ShadowScale": 0.9,
+        "ShatterSpritePath": "Weapons/skill_ice_shard",
+        "ShatterCount": 8,
+        "ShatterSeconds": 0.35,
+        "ShatterShardLength": 0.45,
+        "ShatterFlashAlpha": 0.9,
+        "FilePath": "Weapon/Method/Skill/FrostBreath",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

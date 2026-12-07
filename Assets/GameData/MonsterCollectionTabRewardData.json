@@ -1,0 +1,50 @@
+[
+    {
+        "Id": 1,
+        "MonsterCollectionTabType": "Soldier",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "FilePath": "Lobby/MonsterCollectionTabRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 2,
+        "MonsterCollectionTabType": "DivisionBoss",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "FilePath": "Lobby/MonsterCollectionTabRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 3,
+        "MonsterCollectionTabType": "LegionBoss",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "FilePath": "Lobby/MonsterCollectionTabRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 4,
+        "MonsterCollectionTabType": "SupplySlime",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "FilePath": "Lobby/MonsterCollectionTabRewardData",
+        "FolderPath": "Lobby"
+    }
+]

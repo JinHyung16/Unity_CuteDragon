@@ -1,0 +1,31 @@
+[
+    {
+        "Id": 1,
+        "Name": "돌진 병사",
+        "WarnSeconds": 2,
+        "VolleyGapMin": 0.62,
+        "VolleyGapMax": 1.05,
+        "VolleyGapWarnPadding": 0.05,
+        "TrioMinStage": 7,
+        "SpeedPerStage": 0.025,
+        "SpeedStageMaxMultiplier": 1.25,
+        "SpeedCap": 1600,
+        "AimFraction": 0.35,
+        "AimJitterX": 70,
+        "SpreadFraction": 0.44,
+        "LaneOverlapRadiusMultiplier": 2.3,
+        "LaneSeparationRadiusMultiplier": 2.5,
+        "EdgeMargin": 20,
+        "SpawnAbove": 160,
+        "SpawnAboveRandom": 140,
+        "HpMultiplier": 2.1,
+        "GoldMultiplier": 1.6,
+        "ExitPadding": 140,
+        "WindupShakeAmplitude": 0.06,
+        "WindupShakeHz": 14,
+        "WindupShakeFinalHz": 28,
+        "WindupShakeFinalSeconds": 0.5,
+        "FilePath": "Enemy/ChargeEnemyConfigData",
+        "FolderPath": "Enemy"
+    }
+]

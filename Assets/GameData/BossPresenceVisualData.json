@@ -1,0 +1,28 @@
+[
+    {
+        "Id": 1,
+        "BossTierType": "DivisionBoss",
+        "SpawnVisualPath": "Weapon/Visual/Enemy/BossSpawn",
+        "RoarVisualPath": "Weapon/Visual/Enemy/BossRoar",
+        "EnrageVisualPath": "Weapon/Visual/Enemy/BossRoar",
+        "DeathBurstVisualPath": "Weapon/Visual/Enemy/BossDeathBurst",
+        "DeathBurstCount": 4,
+        "DeathBurstSeconds": 1,
+        "FinalBurstVisualPath": "Weapon/Visual/Enemy/BossFinalBurst",
+        "FilePath": "Enemy/BossPresenceVisualData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BossTierType": "LegionBoss",
+        "SpawnVisualPath": "Weapon/Visual/Enemy/BossSpawn",
+        "RoarVisualPath": "Weapon/Visual/Enemy/BossRoar",
+        "EnrageVisualPath": "Weapon/Visual/Enemy/BossRoar",
+        "DeathBurstVisualPath": "Weapon/Visual/Enemy/BossDeathBurst",
+        "DeathBurstCount": 8,
+        "DeathBurstSeconds": 2,
+        "FinalBurstVisualPath": "Weapon/Visual/Enemy/BossFinalBurst",
+        "FilePath": "Enemy/BossPresenceVisualData",
+        "FolderPath": "Enemy"
+    }
+]

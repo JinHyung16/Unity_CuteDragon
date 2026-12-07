@@ -1,0 +1,322 @@
+[
+    {
+        "Id": 1,
+        "UltimateType": "Photon",
+        "UltimateValueType": "DamagePerSecondSeconds",
+        "Value": 30,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "UltimateType": "Photon",
+        "UltimateValueType": "WidthMultiplier",
+        "Value": 4,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "UltimateType": "Photon",
+        "UltimateValueType": "TrailSeconds",
+        "Value": 3,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "UltimateType": "Photon",
+        "UltimateValueType": "TrailDamagePerSecondSeconds",
+        "Value": 6,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "UltimateType": "Heal",
+        "UltimateValueType": "DurationSeconds",
+        "Value": 6,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 6,
+        "UltimateType": "Heal",
+        "UltimateValueType": "TickSeconds",
+        "Value": 1,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "UltimateType": "Heal",
+        "UltimateValueType": "HealFraction",
+        "Value": 0.04,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 8,
+        "UltimateType": "Barrier",
+        "UltimateValueType": "DurationSeconds",
+        "Value": 6,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 9,
+        "UltimateType": "Barrier",
+        "UltimateValueType": "LineFraction",
+        "Value": 0.3333,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 10,
+        "UltimateType": "Barrier",
+        "UltimateValueType": "AreaAlpha",
+        "Value": 0.25,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 11,
+        "UltimateType": "Repair",
+        "UltimateValueType": "DurationSeconds",
+        "Value": 5,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 12,
+        "UltimateType": "Repair",
+        "UltimateValueType": "DamagePerSecondSeconds",
+        "Value": 10,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 13,
+        "UltimateType": "MeteorShower",
+        "UltimateValueType": "DamagePerSecondSeconds",
+        "Value": 20,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 14,
+        "UltimateType": "MeteorShower",
+        "UltimateValueType": "ChainCount",
+        "Value": 8,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 15,
+        "UltimateType": "MeteorShower",
+        "UltimateValueType": "Radius",
+        "Value": 300,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 16,
+        "UltimateType": "MeteorShower",
+        "UltimateValueType": "GoldMultiplier",
+        "Value": 2,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 20,
+        "UltimateType": "EventHorizon",
+        "UltimateValueType": "DamagePerSecondSeconds",
+        "Value": 15,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 21,
+        "UltimateType": "EventHorizon",
+        "UltimateValueType": "Radius",
+        "Value": 400,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 22,
+        "UltimateType": "EventHorizon",
+        "UltimateValueType": "StunSeconds",
+        "Value": 1.5,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 23,
+        "UltimateType": "EventHorizon",
+        "UltimateValueType": "InvulnerableSeconds",
+        "Value": 0.8,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 24,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "Count",
+        "Value": 5,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 25,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "DurationSeconds",
+        "Value": 4,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 26,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "DamagePerSecondSeconds",
+        "Value": 18,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 27,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "FinishDamagePerSecondSeconds",
+        "Value": 12,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 28,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "EnterSeconds",
+        "Value": 0.85,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 29,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "HoldFraction",
+        "Value": 0.7,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 30,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "RiseSpeed",
+        "Value": 150,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 31,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "Scale",
+        "Value": 0.74,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 32,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "FireCooldown",
+        "Value": 0.55,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 33,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "Burst",
+        "Value": 2,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 34,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "BurstGap",
+        "Value": 0.09,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 35,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "BulletSpeed",
+        "Value": 2600,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 36,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "BulletWidth",
+        "Value": 15,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 37,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "ExitSpeed",
+        "Value": 3000,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 38,
+        "UltimateType": "BabyDragon",
+        "UltimateValueType": "ExitAcceleration",
+        "Value": 2300,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 39,
+        "UltimateType": "TimeStop",
+        "UltimateValueType": "DurationSeconds",
+        "Value": 5,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 40,
+        "UltimateType": "TimeStop",
+        "UltimateValueType": "Slow",
+        "Value": 0.4,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 41,
+        "UltimateType": "TimeStop",
+        "UltimateValueType": "FireBuff",
+        "Value": 0.5,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 46,
+        "UltimateType": "Judgment",
+        "UltimateValueType": "HealFraction",
+        "Value": 0.4,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 47,
+        "UltimateType": "Judgment",
+        "UltimateValueType": "InvulnerableSeconds",
+        "Value": 1,
+        "FilePath": "Elpis/UltimateValueData",
+        "FolderPath": "Elpis"
+    }
+]

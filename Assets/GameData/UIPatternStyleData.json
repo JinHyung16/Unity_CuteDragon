@@ -1,0 +1,10 @@
+[
+    {
+        "Id": 1,
+        "MoveSpeedX": 21.7,
+        "MoveSpeedY": 21.7,
+        "TileSize": 380,
+        "FilePath": "ClientScriptableObjectData/UIPatternStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

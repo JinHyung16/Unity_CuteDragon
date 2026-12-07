@@ -1,0 +1,188 @@
+[
+    {
+        "ConstantKey": "CombatDefaultPixelsPerUnit",
+        "Value": "216",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "CombatMaxDeltaTime",
+        "Value": "0.033",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "EffectDefaultFramesPerSecond",
+        "Value": "16",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "EffectMaxAnimations",
+        "Value": "48",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "EffectMaxBeams",
+        "Value": "96",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ObjectPoolMaxIdle",
+        "Value": "4096",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "HitSetPoolMaxIdle",
+        "Value": "512",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SpatialHashCellSize",
+        "Value": "128",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "RendererPrewarmEnemies",
+        "Value": "48",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "RendererPrewarmBullets",
+        "Value": "96",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "MissileTrailMax",
+        "Value": "10",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "TrailPointMaxLife",
+        "Value": "0.3",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "EffectMaxSpinePoints",
+        "Value": "2048",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "CombatPatternFixedStep",
+        "Value": "0.0166666667",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "CashPriceUnknown",
+        "Value": "-",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "AccountInitialGold",
+        "Value": "0",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "AccountInitialDiamond",
+        "Value": "0",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ElpisHullFitPadding",
+        "Value": "0.98",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "GrowthLevelPerStar",
+        "Value": "10",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SkillHeavyHitStopSeconds",
+        "Value": "0.04",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SkillHeavyHitInterval",
+        "Value": "0.3",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "MoveDeadzoneSquared",
+        "Value": "0.0001",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "MinVelocityDeltaTime",
+        "Value": "0.001",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ProjectileSweepStepPixels",
+        "Value": "34",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ProjectileSweepMaxSubdivisions",
+        "Value": "8",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ResumeCountdownSeconds",
+        "Value": "3",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "ReviveCountdownSeconds",
+        "Value": "5",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SoundEffectMasterVolume",
+        "Value": "1",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SoundBackgroundMusicMasterVolume",
+        "Value": "1",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "SoundBackgroundMusicFadeSeconds",
+        "Value": "0.8",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    },
+    {
+        "ConstantKey": "DrainHealAmountCap",
+        "Value": "0.1",
+        "FilePath": "Common/ConstantData",
+        "FolderPath": "Common"
+    }
+]

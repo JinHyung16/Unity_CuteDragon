@@ -1,0 +1,524 @@
+[
+    {
+        "Id": 1,
+        "EquipmentPartType": "Horn",
+        "CoreEffectType": "AttackPercent",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "공격력 +{v}%",
+        "GradeValues": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            14
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "EquipmentPartType": "Horn",
+        "CoreEffectType": "CriticalChance",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "치명타 확률 +{v}%p",
+        "GradeValues": [
+            0.5,
+            1,
+            1.5,
+            2.5,
+            3.5,
+            5
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "EquipmentPartType": "Horn",
+        "CoreEffectType": "EliteBossDamage",
+        "ElementType": "None",
+        "MinCoreGradeType": "Rare",
+        "Description": "사단장, 군단장에게 주는 피해 +{v}%",
+        "GradeValues": [
+            0,
+            0,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "EquipmentPartType": "DragonHeart",
+        "CoreEffectType": "MaxHealthPercent",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "최대 체력 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "EquipmentPartType": "DragonHeart",
+        "CoreEffectType": "HealAmount",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "체력 회복량 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "EquipmentPartType": "DragonHeart",
+        "CoreEffectType": "StartShield",
+        "ElementType": "None",
+        "MinCoreGradeType": "Legendary",
+        "Description": "판을 시작할 때 최대 체력 {v}% 의 보호막",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            10,
+            20
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "EquipmentPartType": "Scale",
+        "CoreEffectType": "CriticalDamage",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "치명타 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 8,
+        "EquipmentPartType": "Scale",
+        "CoreEffectType": "DamageReduction",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "받는 피해 -{v}%",
+        "GradeValues": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "EquipmentPartType": "Wing",
+        "CoreEffectType": "GoldGain",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "골드 획득 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 11,
+        "EquipmentPartType": "Wing",
+        "CoreEffectType": "UltimateCharge",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "필살기 충전 속도 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 12,
+        "EquipmentPartType": "Wing",
+        "CoreEffectType": "SpecificSkillDamage",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "{skill} 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 13,
+        "EquipmentPartType": "Wing",
+        "CoreEffectType": "ExtraReroll",
+        "ElementType": "None",
+        "MinCoreGradeType": "Legendary",
+        "Description": "판마다 다시 뽑기 +{v}",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 14,
+        "EquipmentPartType": "Wing",
+        "CoreEffectType": "StartSkillAugment",
+        "ElementType": "None",
+        "MinCoreGradeType": "Mythic",
+        "Description": "판을 시작할 때 장착한 스킬 하나의 스킬 증강을 얻는다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 15,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Fire",
+        "MinCoreGradeType": "Common",
+        "Description": "불 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 16,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Water",
+        "MinCoreGradeType": "Common",
+        "Description": "물 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 17,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Grass",
+        "MinCoreGradeType": "Common",
+        "Description": "풀 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 18,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Earth",
+        "MinCoreGradeType": "Common",
+        "Description": "땅 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 19,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Lightning",
+        "MinCoreGradeType": "Common",
+        "Description": "번개 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 20,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Dark",
+        "MinCoreGradeType": "Common",
+        "Description": "어둠 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 21,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "ElementDamage",
+        "ElementType": "Light",
+        "MinCoreGradeType": "Common",
+        "Description": "빛 속성 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 22,
+        "EquipmentPartType": "DragonEye",
+        "CoreEffectType": "MatchupMultiplier",
+        "ElementType": "None",
+        "MinCoreGradeType": "Epic",
+        "Description": "상성 배율 +{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            7,
+            10,
+            14
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 23,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ExclusiveSkillDamage",
+        "ElementType": "None",
+        "MinCoreGradeType": "Common",
+        "Description": "전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            22
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 24,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Fire",
+        "MinCoreGradeType": "Common",
+        "Description": "불 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 25,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Water",
+        "MinCoreGradeType": "Common",
+        "Description": "물 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 26,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Grass",
+        "MinCoreGradeType": "Common",
+        "Description": "풀 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 27,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Earth",
+        "MinCoreGradeType": "Common",
+        "Description": "땅 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 28,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Lightning",
+        "MinCoreGradeType": "Common",
+        "Description": "번개 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 29,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Dark",
+        "MinCoreGradeType": "Common",
+        "Description": "어둠 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 30,
+        "EquipmentPartType": "Tail",
+        "CoreEffectType": "ElementExclusiveSkillDamage",
+        "ElementType": "Light",
+        "MinCoreGradeType": "Common",
+        "Description": "빛 속성 엘피스의 전용 스킬 피해 +{v}%",
+        "GradeValues": [
+            5,
+            8,
+            12,
+            18,
+            25,
+            35
+        ],
+        "FilePath": "Growth/CoreEffectData",
+        "FolderPath": "Growth"
+    }
+]

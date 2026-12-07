@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 6a6c3a47e472dce479263e22630b6418
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -322813686223789551
+    second: fx_flipbook_tornado_4x4_0
+  - first:
+      213: 5984135495901007964
+    second: fx_flipbook_tornado_4x4_1
+  - first:
+      213: -4493172232738824248
+    second: fx_flipbook_tornado_4x4_2
+  - first:
+      213: 8704279652347361644
+    second: fx_flipbook_tornado_4x4_3
+  - first:
+      213: 1588494655910768974
+    second: fx_flipbook_tornado_4x4_4
+  - first:
+      213: -7437127395839837003
+    second: fx_flipbook_tornado_4x4_5
+  - first:
+      213: -3405320773847893746
+    second: fx_flipbook_tornado_4x4_6
+  - first:
+      213: 5659892866527685355
+    second: fx_flipbook_tornado_4x4_7
+  - first:
+      213: 2120188609107702383
+    second: fx_flipbook_tornado_4x4_8
+  - first:
+      213: 8130819534215225371
+    second: fx_flipbook_tornado_4x4_9
+  - first:
+      213: 414269111844277040
+    second: fx_flipbook_tornado_4x4_10
+  - first:
+      213: 1745746253669733333
+    second: fx_flipbook_tornado_4x4_11
+  - first:
+      213: -954935204209216252
+    second: fx_flipbook_tornado_4x4_12
+  - first:
+      213: -3343432642763918758
+    second: fx_flipbook_tornado_4x4_13
+  - first:
+      213: -1518859750028175475
+    second: fx_flipbook_tornado_4x4_14
+  - first:
+      213: -2423944118333992570
+    second: fx_flipbook_tornado_4x4_15
+  - first:
+      213: -7767056043567541960
+    second: fx_flipbook_tornado_4x4_16
+  - first:
+      213: 269318767775112185
+    second: fx_flipbook_tornado_4x4_17
+  - first:
+      213: -4811571036482064795
+    second: fx_flipbook_tornado_4x4_18
+  - first:
+      213: 9083246984270917304
+    second: fx_flipbook_tornado_4x4_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 404
+        width: 90
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1122ff7a9a2258bf0800000000000000
+      internalID: -322813686223789551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 475
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c505cf8378beb0350800000000000000
+      internalID: 5984135495901007964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 404
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf14f009ab05a1c0800000000000000
+      internalID: -4493172232738824248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 471
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6933dff930dbc870800000000000000
+      internalID: 8704279652347361644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 404
+        width: 91
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41fa2d29777b0610800000000000000
+      internalID: 1588494655910768974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 404
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcf3ad79040ac890800000000000000
+      internalID: -7437127395839837003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 442
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09b9806cceddb0d0800000000000000
+      internalID: -3405320773847893746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 277
+        width: 93
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea6620239afb8e40800000000000000
+      internalID: 5659892866527685355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 277
+        width: 95
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62b1b68e4c6c6d10800000000000000
+      internalID: 2120188609107702383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 277
+        width: 95
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10a4b5994976d070800000000000000
+      internalID: 8130819534215225371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 277
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b05e4ff87cfb500800000000000000
+      internalID: 414269111844277040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 149
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d314f5e7f22a3810800000000000000
+      internalID: 1745746253669733333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 149
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4053891cd736fb2f0800000000000000
+      internalID: -954935204209216252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 149
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a527c95c9bdb991d0800000000000000
+      internalID: -3343432642763918758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 149
+        width: 93
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d879ee7ca1debeae0800000000000000
+      internalID: -1518859750028175475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 21
+        width: 93
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6811e4fbaab6c5ed0800000000000000
+      internalID: -2423944118333992570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 94
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8311b941eafd53490800000000000000
+      internalID: -7767056043567541960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 21
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbd49c0effccb300800000000000000
+      internalID: 269318767775112185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 21
+        width: 92
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eade692add93db0800000000000000
+      internalID: -4811571036482064795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_tornado_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 21
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be2b90d10d2e0e70800000000000000
+      internalID: 9083246984270917304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flipbook_tornado_4x4_0: -322813686223789551
+      fx_flipbook_tornado_4x4_1: 5984135495901007964
+      fx_flipbook_tornado_4x4_10: 414269111844277040
+      fx_flipbook_tornado_4x4_11: 1745746253669733333
+      fx_flipbook_tornado_4x4_12: -954935204209216252
+      fx_flipbook_tornado_4x4_13: -3343432642763918758
+      fx_flipbook_tornado_4x4_14: -1518859750028175475
+      fx_flipbook_tornado_4x4_15: -2423944118333992570
+      fx_flipbook_tornado_4x4_16: -7767056043567541960
+      fx_flipbook_tornado_4x4_17: 269318767775112185
+      fx_flipbook_tornado_4x4_18: -4811571036482064795
+      fx_flipbook_tornado_4x4_19: 9083246984270917304
+      fx_flipbook_tornado_4x4_2: -4493172232738824248
+      fx_flipbook_tornado_4x4_3: 8704279652347361644
+      fx_flipbook_tornado_4x4_4: 1588494655910768974
+      fx_flipbook_tornado_4x4_5: -7437127395839837003
+      fx_flipbook_tornado_4x4_6: -3405320773847893746
+      fx_flipbook_tornado_4x4_7: 5659892866527685355
+      fx_flipbook_tornado_4x4_8: 2120188609107702383
+      fx_flipbook_tornado_4x4_9: 8130819534215225371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

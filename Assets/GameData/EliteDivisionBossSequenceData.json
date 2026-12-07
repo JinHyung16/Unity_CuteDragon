@@ -1,0 +1,530 @@
+[
+    {
+        "Id": 1,
+        "EnemyType": "Tank",
+        "OrderIndex": 1,
+        "ElitePatternType": "Fan",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 2,
+        "EnemyType": "Tank",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 3,
+        "EnemyType": "Gunner",
+        "OrderIndex": 1,
+        "ElitePatternType": "Fan",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 4,
+        "EnemyType": "Gunner",
+        "OrderIndex": 2,
+        "ElitePatternType": "DropBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 5,
+        "EnemyType": "Assassin",
+        "OrderIndex": 1,
+        "ElitePatternType": "Fan",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 6,
+        "EnemyType": "Assassin",
+        "OrderIndex": 2,
+        "ElitePatternType": "Sweep",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 7,
+        "EnemyType": "StoneSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "Beam",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 8,
+        "EnemyType": "StoneSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 9,
+        "EnemyType": "PlagueMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "PoisonDust",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 10,
+        "EnemyType": "PlagueMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "EyeShot",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 11,
+        "EnemyType": "PinkManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 12,
+        "EnemyType": "PinkManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 13,
+        "EnemyType": "BlueManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "AimedBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 14,
+        "EnemyType": "BlueManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Fan",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 15,
+        "EnemyType": "FurnaceSalamander",
+        "OrderIndex": 1,
+        "ElitePatternType": "AimedBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 16,
+        "EnemyType": "FurnaceSalamander",
+        "OrderIndex": 2,
+        "ElitePatternType": "EmberShake",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 17,
+        "EnemyType": "ThunderHawk",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 18,
+        "EnemyType": "ThunderHawk",
+        "OrderIndex": 2,
+        "ElitePatternType": "WingBolt",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 19,
+        "EnemyType": "ObsidianSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "HoleRing",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 20,
+        "EnemyType": "ObsidianSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 21,
+        "EnemyType": "EmberMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "TimeBomb",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 22,
+        "EnemyType": "EmberMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "AimedBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 23,
+        "EnemyType": "SandHawk",
+        "OrderIndex": 1,
+        "ElitePatternType": "Sweep",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 24,
+        "EnemyType": "SandHawk",
+        "OrderIndex": 2,
+        "ElitePatternType": "ScatterRain",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 25,
+        "EnemyType": "PinkMossManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 26,
+        "EnemyType": "PinkMossManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 27,
+        "EnemyType": "BlueMossManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "WaveStream",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 28,
+        "EnemyType": "IceSalamander",
+        "OrderIndex": 1,
+        "ElitePatternType": "StallShot",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 29,
+        "EnemyType": "IceSalamander",
+        "OrderIndex": 2,
+        "ElitePatternType": "Fan",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 30,
+        "EnemyType": "JetHawk",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 31,
+        "EnemyType": "JetHawk",
+        "OrderIndex": 2,
+        "ElitePatternType": "Spiral",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 32,
+        "EnemyType": "PinkPearlManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 33,
+        "EnemyType": "PinkPearlManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 34,
+        "EnemyType": "BluePearlManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "HoleRing",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 35,
+        "EnemyType": "SandstoneSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "DropBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 36,
+        "EnemyType": "SandstoneSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "Sweep",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 37,
+        "EnemyType": "ShadowMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "Homing",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 38,
+        "EnemyType": "ShadowMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "FlowerBundle",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 39,
+        "EnemyType": "LightningSalamander",
+        "OrderIndex": 1,
+        "ElitePatternType": "ZigZag",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 40,
+        "EnemyType": "LightningSalamander",
+        "OrderIndex": 2,
+        "ElitePatternType": "TimeBomb",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 41,
+        "EnemyType": "ThunderstoneSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "WaveStream",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 42,
+        "EnemyType": "ThunderstoneSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 43,
+        "EnemyType": "DewMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "TwinScatter",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 44,
+        "EnemyType": "DewMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "SplitBall",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 45,
+        "EnemyType": "FlameHawk",
+        "OrderIndex": 1,
+        "ElitePatternType": "MissileV",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 46,
+        "EnemyType": "FlameHawk",
+        "OrderIndex": 2,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 47,
+        "EnemyType": "PinkLightningManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 48,
+        "EnemyType": "PinkLightningManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 49,
+        "EnemyType": "BlueLightningManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "ZigZag",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 50,
+        "EnemyType": "BlackFlameSalamander",
+        "OrderIndex": 1,
+        "ElitePatternType": "WhipArc",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 51,
+        "EnemyType": "BlackFlameSalamander",
+        "OrderIndex": 2,
+        "ElitePatternType": "DropBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 52,
+        "EnemyType": "WhiteLightHawk",
+        "OrderIndex": 1,
+        "ElitePatternType": "Sweep",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 53,
+        "EnemyType": "WhiteLightHawk",
+        "OrderIndex": 2,
+        "ElitePatternType": "HoleRing",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 54,
+        "EnemyType": "RadiantMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "Spiral",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 55,
+        "EnemyType": "RadiantMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "StallShot",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 56,
+        "EnemyType": "MossSalamander",
+        "OrderIndex": 1,
+        "ElitePatternType": "WaveStream",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 57,
+        "EnemyType": "MossSalamander",
+        "OrderIndex": 2,
+        "ElitePatternType": "AimedBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 58,
+        "EnemyType": "PinkAbyssManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "Dash",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 59,
+        "EnemyType": "PinkAbyssManta",
+        "OrderIndex": 2,
+        "ElitePatternType": "Ram",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 60,
+        "EnemyType": "BlueAbyssManta",
+        "OrderIndex": 1,
+        "ElitePatternType": "TimeBomb",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 61,
+        "EnemyType": "FrostStoneSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "Ring",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 62,
+        "EnemyType": "FrostStoneSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "StallShot",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 63,
+        "EnemyType": "MossSentinel",
+        "OrderIndex": 1,
+        "ElitePatternType": "AimedBurst",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 64,
+        "EnemyType": "MossSentinel",
+        "OrderIndex": 2,
+        "ElitePatternType": "StallShot",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 65,
+        "EnemyType": "LeafMoth",
+        "OrderIndex": 1,
+        "ElitePatternType": "TwinScatter",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    },
+    {
+        "Id": 66,
+        "EnemyType": "LeafMoth",
+        "OrderIndex": 2,
+        "ElitePatternType": "Homing",
+        "FilePath": "Enemy/EliteDivisionBoss/EliteDivisionBossSequenceData",
+        "FolderPath": "Enemy/EliteDivisionBoss"
+    }
+]

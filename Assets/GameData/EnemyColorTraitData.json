@@ -1,0 +1,42 @@
+[
+    {
+        "Id": 1,
+        "DragonColorType": "Red",
+        "HpMultiplier": 1,
+        "DamageMultiplier": 1.5,
+        "FilePath": "Enemy/EnemyColorTraitData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "DragonColorType": "Blue",
+        "HpMultiplier": 1.5,
+        "DamageMultiplier": 1,
+        "FilePath": "Enemy/EnemyColorTraitData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "DragonColorType": "Brown",
+        "HpMultiplier": 1.5,
+        "DamageMultiplier": 1,
+        "FilePath": "Enemy/EnemyColorTraitData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 5,
+        "DragonColorType": "Yellow",
+        "HpMultiplier": 1,
+        "DamageMultiplier": 1,
+        "FilePath": "Enemy/EnemyColorTraitData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 7,
+        "DragonColorType": "Green",
+        "HpMultiplier": 1,
+        "DamageMultiplier": 1,
+        "FilePath": "Enemy/EnemyColorTraitData",
+        "FolderPath": "Enemy"
+    }
+]

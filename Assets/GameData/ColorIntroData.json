@@ -1,0 +1,74 @@
+[
+    {
+        "Id": 1,
+        "StageNumber": 1,
+        "EnemyType": "Tank",
+        "DragonColorType": "Green",
+        "FirstPhaseNumber": 1,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "StageNumber": 1,
+        "EnemyType": "Tank",
+        "DragonColorType": "Red",
+        "FirstPhaseNumber": 5,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "StageNumber": 1,
+        "EnemyType": "Tank",
+        "DragonColorType": "Brown",
+        "FirstPhaseNumber": 6,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "StageNumber": 1,
+        "EnemyType": "Gunner",
+        "DragonColorType": "Green",
+        "FirstPhaseNumber": 1,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "StageNumber": 1,
+        "EnemyType": "Gunner",
+        "DragonColorType": "Red",
+        "FirstPhaseNumber": 10,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "StageNumber": 1,
+        "EnemyType": "Gunner",
+        "DragonColorType": "Brown",
+        "FirstPhaseNumber": 7,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "StageNumber": 1,
+        "EnemyType": "Assassin",
+        "DragonColorType": "Blue",
+        "FirstPhaseNumber": 8,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "StageNumber": 1,
+        "EnemyType": "Assassin",
+        "DragonColorType": "Green",
+        "FirstPhaseNumber": 3,
+        "FilePath": "Stage/ColorIntroData",
+        "FolderPath": "Stage"
+    }
+]

@@ -1,0 +1,13 @@
+[
+    {
+        "Id": 1,
+        "Name": "장비 설정",
+        "MaxLevel": 250,
+        "GachaTenGuaranteeCoreGradeType": "Epic",
+        "CorePullCost": 300,
+        "CorePull10Cost": 2700,
+        "UnlockGiftCoreGradeType": "Common",
+        "FilePath": "Growth/EquipmentConfigData",
+        "FolderPath": "Growth"
+    }
+]

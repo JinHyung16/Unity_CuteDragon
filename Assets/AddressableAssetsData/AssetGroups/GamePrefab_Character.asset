@@ -1,0 +1,493 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GamePrefab_Character
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: GamePrefab_Character
+  m_GUID: 20e47baf5dec1dc44bdf53f121b4dbc3
+  m_SerializeEntries:
+  - m_GUID: 083aa1e0f86f7ff46b9e608a23e856f1
+    m_Address: prefab_enemy_elite_stonesentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b33a5698d08f1f4b971f58b0271e006
+    m_Address: prefab_enemy_elite_pinklightningmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f451f99e37f0204087ed750ee509d1b
+    m_Address: prefab_character_ginger
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10213a629e2e402691b1ce4f8ed1f68f
+    m_Address: prefab_character_spirit_kokdochi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13b6957f55fe55c48b84faf5b9e80d47
+    m_Address: prefab_enemy_explodedragon_blue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14ac745cc285b1d4e897724ba4304589
+    m_Address: prefab_character_spirit_firefox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15a9cde088a43e74db78c3bd56faf4b1
+    m_Address: prefab_enemy_boombat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1756fa247d197f141bf888088872c0ea
+    m_Address: prefab_enemy_bomb_burn
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 176507479a9db984bb8a4e102aec04bb
+    m_Address: prefab_enemy_sniperdragon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1873af8b994d0204088a647ac9775fbd
+    m_Address: prefab_enemy_elite_sandstonesentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18cb765e7ee955a4e9ebb499994f45e2
+    m_Address: prefab_enemy_chargedragon_red
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ac30ed8b5d319746b4827cd2713bcb2
+    m_Address: prefab_enemy_assassindragon_blue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1adfd32890753a646ac03c58a97c063c
+    m_Address: prefab_enemy_boss_limos
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fb96ef2e13ff604eafc84ed8d52f5aa
+    m_Address: prefab_enemy_elite_flamehawkv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20149d5b51d466644bd816dca720b3e5
+    m_Address: prefab_enemy_explodedragon_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22065d0bfdb37f44ca3f072233568963
+    m_Address: prefab_enemy_chargedragon_blue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 242277bc274041f39666b53ee5e5fcdf
+    m_Address: prefab_enemy_explodedragon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28ee5c45fd7445d29db9bd4b58cb1707
+    m_Address: prefab_character_spirit_mongsilso
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c1e0659b37a2524cbcb197030460386
+    m_Address: prefab_enemy_bomb_stun
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2db64705457f444488e262442d5bf2ed
+    m_Address: prefab_enemy_boss_nosos
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fe8c92c4fc24934cbc4c28f7e3be212
+    m_Address: prefab_enemy_sniperdragon_green
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 354fe0b730b5de348aef0b48891f83fe
+    m_Address: prefab_enemy_supplyslimegolden
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38d264395a6ce6b46b953df25864460c
+    m_Address: prefab_character_scarlett
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3abd7dd66fdbc5e459693683a72de794
+    m_Address: prefab_enemy_assassindragon_red
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e8fa9d5df5563d44a17c682a97d50dc
+    m_Address: prefab_enemy_elite_embermoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 425bfbba0f56c3642adf314d35d185b7
+    m_Address: prefab_character_hazel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a4b3745eb9a4082932c241de169d02d
+    m_Address: prefab_character_spirit_kkotpin
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bd0039a881492842b3c0b45ec657b89
+    m_Address: prefab_enemy_elite_sandhawkv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f61087719ddf934a8360c35c25fe34f
+    m_Address: prefab_enemy_elite_pinkmossmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59a8dd324d7732045b3d5caa7d6b5070
+    m_Address: prefab_enemy_chargedragon_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b6aafcf1a97cf5408ed254bb48078a8
+    m_Address: prefab_enemy_boss_lyssa
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 621d0e8543cc1b8408509a33742fd039
+    m_Address: prefab_character_celeste
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64f5829cb0d67524fadcfa3290538716
+    m_Address: prefab_enemy_chargedragon_green
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 650fe0885ec0d8a46bff08a4ec9ef3d0
+    m_Address: prefab_enemy_elite_dewmoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b5941c83d30c65418ac1baa5344e189
+    m_Address: prefab_enemy_elite_blackflamesalamander
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b6819b32227769438c7245680bea2b6
+    m_Address: prefab_enemy_elite_radiantmoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 731c754f966436e499321f3f27baf25a
+    m_Address: prefab_enemy_assassindragon_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77102d34d594eaf4dbfbc6e5373fe488
+    m_Address: prefab_enemy_elite_bluepearlmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 789dd5f489414fb498e0d5e1425cfeaa
+    m_Address: prefab_enemy_bomb_poison
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7df8325750e31244ea4cd120dd7a2d95
+    m_Address: prefab_enemy_boss_thanatos
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8281a68fdc9b9864ea15df478212a00f
+    m_Address: prefab_character_spirit_bangulchaengi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83d0dee351dee5c4ca00973f6bd6223a
+    m_Address: prefab_enemy_sniperdragon_red
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8adc8910bd07d254cb41f6ca8f834c2a
+    m_Address: prefab_enemy_elite_lightningsalamander
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8cd6fea520523294d97560126b35842f
+    m_Address: prefab_enemy_bomb_faint
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d36d6c6d4621764b8591cc96daed310
+    m_Address: prefab_enemy_elite_froststonesentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d3c37d3747d2514e84bffe012231753
+    m_Address: prefab_character_daisy
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e43599e63cae974a8f41f713cb326d9
+    m_Address: prefab_enemy_boss_koros
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ea69eae3dd8cbd4b9a21ed3f2a58176
+    m_Address: prefab_enemy_elite_mosssentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9617273f10c1f1749976cba0db4e3b89
+    m_Address: prefab_enemy_elite_thunderhawkv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 965bc20a0f5193749ac0d1725d2f61fe
+    m_Address: prefab_character_spirit_dalgakjwi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 966fd6ef60caca84aa63680864abd66b
+    m_Address: prefab_enemy_elite_pinkabyssmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96a2b207cbceee14cb2f017831d81193
+    m_Address: prefab_enemy_boss_apate
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96e7f381cdd210944bb71f458893a15f
+    m_Address: prefab_enemy_boombatbomb
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d6e9cac94656cc428624e9f4612aa83
+    m_Address: prefab_enemy_elite_bluemossmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9eaa5cf3f66b2394baebfaa38946c9e1
+    m_Address: prefab_enemy_elite_plaguemoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f0d981da0bdaed4db02db51b56dddbb
+    m_Address: prefab_enemy_explodedragon_brown
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3584a60bbd354045b486a7a102ea105
+    m_Address: prefab_enemy_elite_thunderstonesentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab50bda7a6431eb4aa067708c24cac7b
+    m_Address: prefab_character_glacia
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac7feedeec8b41d4a858909f656fb219
+    m_Address: prefab_character_sylvia
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adb60730ba2fb324396dd2a6bdd0e9c5
+    m_Address: prefab_enemy_elite_pinkpearlmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adf2fde3f8c64ea791b112767170d6ee
+    m_Address: prefab_character_spirit_ppumgon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af01407417b4de841a540b732cbb71c8
+    m_Address: prefab_character_aurelia
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b00d2ad4d378a7c418f404ac931f4ec6
+    m_Address: prefab_enemy_elite_icesalamander
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b470440734d681141a01d9a7a0ce19df
+    m_Address: prefab_enemy_elite_mosssalamander
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b507e5b5a4719394e8fbe1816cc97ca7
+    m_Address: prefab_enemy_elite_obsidiansentinel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b596c0d1c9db383498383eec703699bc
+    m_Address: prefab_enemy_boss_hybris
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b626c047dcff33c42891aad627de3154
+    m_Address: prefab_enemy_assassindragon_green
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b72bb43dacf8a8840a25bbab678154d2
+    m_Address: prefab_enemy_boss_aergia
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba107fe712b7ccd4ea580482159405e7
+    m_Address: prefab_enemy_elite_blueabyssmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bccaa9f557ca33f4ab813ac628324e40
+    m_Address: prefab_enemy_elite_shadowmoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be34630cd37a68e4fb668ddd2d20ca4b
+    m_Address: prefab_enemy_sniperdragon_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c38de8255719b9c4987222103c10802b
+    m_Address: prefab_enemy_bomb_slow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c82834db22794350a786167140c03711
+    m_Address: prefab_character_spirit_akdongso
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2ba556834f103845b4b7970d1c4be53
+    m_Address: prefab_enemy_supplyslime
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d309753697b274f46bc5352de65a1fe6
+    m_Address: prefab_enemy_chargedragon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3266f46b14f3bb4482f069411a978cf
+    m_Address: prefab_enemy_assassindragon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3426322483877f41814d7bb997cd19a
+    m_Address: prefab_enemy_boss_phthonos
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d59a7349b958c29419d78c379449dce0
+    m_Address: prefab_character_spirit_ssokdori
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8f2aa24030155549bd39c82893457a1
+    m_Address: prefab_enemy_chargedragon_brown
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc3f9fa52a7624d4b8c3632584700b1b
+    m_Address: prefab_enemy_elite_mantablue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dddf2b623ec8fa742b34b2cf8d8912b8
+    m_Address: prefab_enemy_sniperdragon_brown
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dde64c46ad5c43a48a7729b536ac1962
+    m_Address: prefab_enemy_elite_whitelighthawkv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4a548ba987e9fa4b8fefb5862719889
+    m_Address: prefab_enemy_boss_eris
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea06a3904a1e468bbad766a02d8c9da3
+    m_Address: prefab_character_spirit_ppulcon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec70d2d8e035b3443b6bf8b867c4286d
+    m_Address: prefab_enemy_elite_bluelightningmanta
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef1ab4369354d544aa7024173b05ec3f
+    m_Address: prefab_enemy_elite_jethawkv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef2bbb1ad1100cd41a583e2b4f3ef53a
+    m_Address: prefab_character_aster
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef5fd92c154dd0b409903a85802a2792
+    m_Address: prefab_enemy_elite_leafmoth
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0e9df8649d2f2842b28d97837682efe
+    m_Address: prefab_enemy_elite_furnacesalamander
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f13145bfa49ab1545b3750d1ad15e906
+    m_Address: prefab_enemy_elite_mantapink
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5dc7c8088c4248418bfd96b9243ecc3
+    m_Address: prefab_character_spirit_ppuldengi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f72cc4ef047441e7940f2cd0123b2e77
+    m_Address: prefab_character_spirit_bulsasae
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb65cac5f8c3c4042989e0a0c3130b75
+    m_Address: prefab_enemy_sniperdragon_blue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbac20fef9e405347b2997123d02ca5e
+    m_Address: prefab_character_spirit_spiritcircle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 401c83a2d2638c9449a0547b406ed536, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a9ab8048875d5f941abab315780cd26a, type: 2}
+    - {fileID: 11400000, guid: 4f65c77f8989a9145a153a7d284a3f2d, type: 2}

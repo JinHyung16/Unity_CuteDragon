@@ -1,0 +1,1622 @@
+[
+    {
+        "Id": 1,
+        "ColorType": "ScreenBase",
+        "Color32": [
+            226,
+            236,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 2,
+        "ColorType": "WindowBase",
+        "Color32": [
+            236,
+            240,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 3,
+        "ColorType": "PanelFill",
+        "Color32": [
+            255,
+            252,
+            246,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 4,
+        "ColorType": "PanelRaised",
+        "Color32": [
+            232,
+            226,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 5,
+        "ColorType": "FrameLine",
+        "Color32": [
+            110,
+            108,
+            168,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 9,
+        "ColorType": "Cyan",
+        "Color32": [
+            56,
+            214,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 10,
+        "ColorType": "Amber",
+        "Color32": [
+            184,
+            114,
+            0,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 11,
+        "ColorType": "Red",
+        "Color32": [
+            224,
+            56,
+            76,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 14,
+        "ColorType": "Mint",
+        "Color32": [
+            127,
+            240,
+            220,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 15,
+        "ColorType": "FreezeBlue",
+        "Color32": [
+            159,
+            216,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 16,
+        "ColorType": "GoldCoin",
+        "Color32": [
+            166,
+            107,
+            0,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 17,
+        "ColorType": "Dim",
+        "Color32": [
+            121,
+            119,
+            152,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 18,
+        "ColorType": "Green",
+        "Color32": [
+            19,
+            112,
+            63,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 19,
+        "ColorType": "Pink",
+        "Color32": [
+            255,
+            90,
+            160,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 20,
+        "ColorType": "Text",
+        "Color32": [
+            58,
+            62,
+            120,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 21,
+        "ColorType": "Muted",
+        "Color32": [
+            121,
+            119,
+            152,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 22,
+        "ColorType": "ErodeViolet",
+        "Color32": [
+            200,
+            134,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 23,
+        "ColorType": "ErodeVioletDeep",
+        "Color32": [
+            200,
+            107,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 24,
+        "ColorType": "SteelBlue",
+        "Color32": [
+            143,
+            183,
+            216,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 25,
+        "ColorType": "ElitePink",
+        "Color32": [
+            255,
+            143,
+            159,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 26,
+        "ColorType": "PaleCyan",
+        "Color32": [
+            159,
+            233,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 28,
+        "ColorType": "StageStart",
+        "Color32": [
+            125,
+            255,
+            176,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 30,
+        "ColorType": "Star",
+        "Color32": [
+            207,
+            224,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 31,
+        "ColorType": "StarOff",
+        "Color32": [
+            106,
+            116,
+            136,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 32,
+        "ColorType": "Silver",
+        "Color32": [
+            201,
+            214,
+            228,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 33,
+        "ColorType": "Neutral",
+        "Color32": [
+            207,
+            224,
+            240,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 34,
+        "ColorType": "Down",
+        "Color32": [
+            255,
+            138,
+            107,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 35,
+        "ColorType": "Broken",
+        "Color32": [
+            255,
+            0,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 36,
+        "ColorType": "ThemeNone",
+        "Color32": [
+            120,
+            120,
+            170,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 39,
+        "ColorType": "RockGray",
+        "Color32": [
+            200,
+            180,
+            154,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 40,
+        "ColorType": "RedDark",
+        "Color32": [
+            124,
+            29,
+            44,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 41,
+        "ColorType": "SideShot",
+        "Color32": [
+            143,
+            230,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 42,
+        "ColorType": "CoreAlly",
+        "Color32": [
+            234,
+            255,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 43,
+        "ColorType": "BossShotGlow",
+        "Color32": [
+            124,
+            252,
+            0,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 44,
+        "ColorType": "ElpisEquip",
+        "Color32": [
+            154,
+            98,
+            0,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 45,
+        "ColorType": "ElpisMuted",
+        "Color32": [
+            110,
+            104,
+            124,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 54,
+        "ColorType": "HologramNormal",
+        "Color32": [
+            33,
+            174,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 55,
+        "ColorType": "HologramSelected",
+        "Color32": [
+            33,
+            174,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 56,
+        "ColorType": "HologramDisabled",
+        "Color32": [
+            169,
+            175,
+            187,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 61,
+        "ColorType": "NodeEffect",
+        "Color32": [
+            127,
+            212,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 62,
+        "ColorType": "DamageBarTop",
+        "Color32": [
+            63,
+            158,
+            201,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 63,
+        "ColorType": "DamageBarDefault",
+        "Color32": [
+            23,
+            48,
+            65,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 64,
+        "ColorType": "DamageRankTop",
+        "Color32": [
+            159,
+            233,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 65,
+        "ColorType": "DamageRankDefault",
+        "Color32": [
+            122,
+            168,
+            191,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 66,
+        "ColorType": "FleetViolet",
+        "Color32": [
+            154,
+            111,
+            216,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 67,
+        "ColorType": "FleetBlue",
+        "Color32": [
+            90,
+            155,
+            224,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 68,
+        "ColorType": "FleetGold",
+        "Color32": [
+            224,
+            184,
+            80,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 69,
+        "ColorType": "FleetCoreGreen",
+        "Color32": [
+            95,
+            185,
+            138,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 70,
+        "ColorType": "White",
+        "Color32": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 71,
+        "ColorType": "BoltFlash",
+        "Color32": [
+            223,
+            246,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 72,
+        "ColorType": "RocketSplit",
+        "Color32": [
+            255,
+            208,
+            138,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 73,
+        "ColorType": "PhoenixOrange",
+        "Color32": [
+            255,
+            180,
+            106,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 74,
+        "ColorType": "RocketToast",
+        "Color32": [
+            255,
+            154,
+            77,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 86,
+        "ColorType": "PowerUp",
+        "Color32": [
+            125,
+            255,
+            176,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 90,
+        "ColorType": "PublicDisabledBackground",
+        "Color32": [
+            140,
+            136,
+            190,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 91,
+        "ColorType": "PublicDisabledText",
+        "Color32": [
+            226,
+            226,
+            245,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 92,
+        "ColorType": "CollectionOwn",
+        "Color32": [
+            95,
+            208,
+            138,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 93,
+        "ColorType": "CollectionHarmony",
+        "Color32": [
+            95,
+            232,
+            200,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 96,
+        "ColorType": "PublicGaugeOn",
+        "Color32": [
+            255,
+            194,
+            51,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 97,
+        "ColorType": "PublicGaugeOff",
+        "Color32": [
+            241,
+            238,
+            232,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 98,
+        "ColorType": "PublicPlateDarkText",
+        "Color32": [
+            59,
+            69,
+            78,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 99,
+        "ColorType": "PublicPlateDarkSub",
+        "Color32": [
+            101,
+            103,
+            111,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 103,
+        "ColorType": "SkillGreen",
+        "Color32": [
+            155,
+            232,
+            106,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 104,
+        "ColorType": "SkillYellow",
+        "Color32": [
+            255,
+            225,
+            74,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 105,
+        "ColorType": "PublicEnemyWarn",
+        "Color32": [
+            255,
+            64,
+            64,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 106,
+        "ColorType": "DamageText",
+        "Color32": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 108,
+        "ColorType": "DamageTextCritical",
+        "Color32": [
+            255,
+            84,
+            40,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 110,
+        "ColorType": "SkillSky",
+        "Color32": [
+            127,
+            216,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 111,
+        "ColorType": "SkillOrange",
+        "Color32": [
+            255,
+            176,
+            48,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 121,
+        "ColorType": "SkillBlue",
+        "Color32": [
+            90,
+            168,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 122,
+        "ColorType": "SkillPurple",
+        "Color32": [
+            176,
+            120,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 123,
+        "ColorType": "SkillWhite",
+        "Color32": [
+            240,
+            246,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 124,
+        "ColorType": "ElpisShout",
+        "Color32": [
+            255,
+            228,
+            92,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 125,
+        "ColorType": "ElpisShoutOutline",
+        "Color32": [
+            58,
+            36,
+            0,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 126,
+        "ColorType": "EvolutionShadow",
+        "Color32": [
+            14,
+            16,
+            34,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 127,
+        "ColorType": "PublicElementNeutral",
+        "Color32": [
+            169,
+            175,
+            187,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 128,
+        "ColorType": "PublicElementFire",
+        "Color32": [
+            255,
+            106,
+            77,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 129,
+        "ColorType": "PublicElementWater",
+        "Color32": [
+            90,
+            168,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 130,
+        "ColorType": "PublicElementGrass",
+        "Color32": [
+            127,
+            214,
+            90,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 131,
+        "ColorType": "PublicElementEarth",
+        "Color32": [
+            184,
+            135,
+            90,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 132,
+        "ColorType": "PublicElementLightning",
+        "Color32": [
+            255,
+            216,
+            77,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 133,
+        "ColorType": "PublicElementDark",
+        "Color32": [
+            106,
+            76,
+            156,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 134,
+        "ColorType": "PublicElementLight",
+        "Color32": [
+            255,
+            233,
+            163,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 135,
+        "ColorType": "AugmentGradeCommon",
+        "Color32": [
+            140,
+            134,
+            160,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 136,
+        "ColorType": "AugmentGradeRare",
+        "Color32": [
+            47,
+            123,
+            234,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 137,
+        "ColorType": "BreakthroughFirst",
+        "Color32": [
+            242,
+            183,
+            5,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 138,
+        "ColorType": "SkillGradeCommon",
+        "Color32": [
+            140,
+            134,
+            160,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 139,
+        "ColorType": "SkillGradeUncommon",
+        "Color32": [
+            47,
+            163,
+            90,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 140,
+        "ColorType": "SkillGradeRare",
+        "Color32": [
+            47,
+            123,
+            234,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 141,
+        "ColorType": "SkillGradeEpic",
+        "Color32": [
+            138,
+            63,
+            214,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 142,
+        "ColorType": "SkillGradeLegendary",
+        "Color32": [
+            242,
+            183,
+            5,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 143,
+        "ColorType": "SkillOrangeDeep",
+        "Color32": [
+            255,
+            110,
+            20,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 144,
+        "ColorType": "DragonForceFire",
+        "Color32": [
+            255,
+            59,
+            47,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 145,
+        "ColorType": "DragonForceWater",
+        "Color32": [
+            47,
+            140,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 146,
+        "ColorType": "DragonForceGrass",
+        "Color32": [
+            59,
+            255,
+            90,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 147,
+        "ColorType": "DragonForceEarth",
+        "Color32": [
+            194,
+            113,
+            46,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 148,
+        "ColorType": "DragonForceLightning",
+        "Color32": [
+            255,
+            232,
+            31,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 149,
+        "ColorType": "DragonForceDark",
+        "Color32": [
+            20,
+            10,
+            30,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 150,
+        "ColorType": "DragonForceLight",
+        "Color32": [
+            255,
+            242,
+            247,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 151,
+        "ColorType": "EnemyBullet",
+        "Color32": [
+            255,
+            64,
+            64,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 152,
+        "ColorType": "EnemyBulletBoss",
+        "Color32": [
+            255,
+            40,
+            80,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 153,
+        "ColorType": "EnemyBulletSniper",
+        "Color32": [
+            255,
+            64,
+            64,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 154,
+        "ColorType": "BreakthroughSecond",
+        "Color32": [
+            226,
+            64,
+            52,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 155,
+        "ColorType": "BreakthroughThird",
+        "Color32": [
+            226,
+            64,
+            52,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 156,
+        "ColorType": "BreakthroughUnique",
+        "Color32": [
+            34,
+            211,
+            197,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 157,
+        "ColorType": "DamageTextStrong",
+        "Color32": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 160,
+        "ColorType": "DamageTextElpis",
+        "Color32": [
+            255,
+            59,
+            59,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 161,
+        "ColorType": "HealText",
+        "Color32": [
+            91,
+            234,
+            91,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 164,
+        "ColorType": "CardBackgroundNeutral",
+        "Color32": [
+            120,
+            120,
+            190,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 165,
+        "ColorType": "CardBackgroundFire",
+        "Color32": [
+            107,
+            36,
+            24,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 166,
+        "ColorType": "CardBackgroundWater",
+        "Color32": [
+            43,
+            102,
+            168,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 167,
+        "ColorType": "CardBackgroundGrass",
+        "Color32": [
+            29,
+            66,
+            20,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 168,
+        "ColorType": "CardBackgroundEarth",
+        "Color32": [
+            122,
+            84,
+            50,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 169,
+        "ColorType": "CardBackgroundLightning",
+        "Color32": [
+            90,
+            50,
+            8,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 170,
+        "ColorType": "CardBackgroundDark",
+        "Color32": [
+            76,
+            72,
+            150,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 171,
+        "ColorType": "CardBackgroundLight",
+        "Color32": [
+            176,
+            180,
+            196,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 172,
+        "ColorType": "CostEnough",
+        "Color32": [
+            31,
+            140,
+            58,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 173,
+        "ColorType": "CostLacking",
+        "Color32": [
+            214,
+            40,
+            40,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 174,
+        "ColorType": "TextOnDark",
+        "Color32": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 175,
+        "ColorType": "MutedOnDark",
+        "Color32": [
+            226,
+            226,
+            245,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 178,
+        "ColorType": "DamageTextOutline",
+        "Color32": [
+            20,
+            28,
+            52,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 179,
+        "ColorType": "CombatBannerClear",
+        "Color32": [
+            69,
+            242,
+            122,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 180,
+        "ColorType": "CombatBannerLost",
+        "Color32": [
+            255,
+            77,
+            94,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 181,
+        "ColorType": "ChipNormal",
+        "Color32": [
+            92,
+            92,
+            170,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 182,
+        "ColorType": "ChipSelected",
+        "Color32": [
+            255,
+            194,
+            51,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 183,
+        "ColorType": "ChipLabel",
+        "Color32": [
+            17,
+            17,
+            17,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 184,
+        "ColorType": "ToggleOff",
+        "Color32": [
+            140,
+            138,
+            153,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 185,
+        "ColorType": "ToggleOn",
+        "Color32": [
+            47,
+            168,
+            102,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 186,
+        "ColorType": "GoldText",
+        "Color32": [
+            255,
+            211,
+            74,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 187,
+        "ColorType": "SkillGroundShadow",
+        "Color32": [
+            14,
+            16,
+            34,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 188,
+        "ColorType": "GuideBorder",
+        "Color32": [
+            255,
+            224,
+            64,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 189,
+        "ColorType": "GuideSwipeLine",
+        "Color32": [
+            255,
+            240,
+            150,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 190,
+        "ColorType": "BabyDragonSpell",
+        "Color32": [
+            255,
+            154,
+            60,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 191,
+        "ColorType": "UltimateButtonDisabled",
+        "Color32": [
+            128,
+            126,
+            170,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 192,
+        "ColorType": "UltimateButtonFrameGlow",
+        "Color32": [
+            255,
+            233,
+            107,
+            255
+        ],
+        "FilePath": "Common/ColorData",
+        "FolderPath": "Common"
+    }
+]

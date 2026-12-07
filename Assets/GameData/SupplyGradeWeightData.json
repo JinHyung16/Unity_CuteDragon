@@ -1,0 +1,18 @@
+[
+    {
+        "Id": 1,
+        "EnemyType": "SupplySlime",
+        "AugmentGradeType": "Common",
+        "Weight": 85,
+        "FilePath": "Augment/SupplyGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2,
+        "EnemyType": "SupplySlime",
+        "AugmentGradeType": "Rare",
+        "Weight": 15,
+        "FilePath": "Augment/SupplyGradeWeightData",
+        "FolderPath": "Augment"
+    }
+]

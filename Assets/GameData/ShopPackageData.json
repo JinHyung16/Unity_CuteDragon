@@ -1,0 +1,478 @@
+[
+    {
+        "Id": 1,
+        "Order": 11,
+        "Name": "초심자 패키지",
+        "Description": "처음 날아오르는 엘피스를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            4
+        ],
+        "RewardAmounts": [
+            100000,
+            300,
+            5
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 1600,
+        "PurchasableCount": 1,
+        "StoreProductId": 4,
+        "AndroidProductPath": "com_package_starter",
+        "IosProductPath": "com_package_starter",
+        "ArtPath": "UILobby/ui_package_starter",
+        "BenefitPercent": 740,
+        "RewardSkillType": "LaserBeam",
+        "ChapterNumber": 0,
+        "RewardSkillShardAmount": 15,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 3,
+        "Order": 1,
+        "Name": "황금 왕국 패키지",
+        "Description": "황금 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            100000,
+            500,
+            60
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 3100,
+        "PurchasableCount": 1,
+        "StoreProductId": 6,
+        "AndroidProductPath": "com_package_chapter_01",
+        "IosProductPath": "com_package_chapter_01",
+        "ArtPath": "UILobby/ui_package_chapter_01",
+        "BenefitPercent": 500,
+        "RewardSkillType": "None",
+        "ChapterNumber": 1,
+        "RewardSkillShardAmount": 20,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 4,
+        "Order": 2,
+        "Name": "세계수 왕국 패키지",
+        "Description": "세계수 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            200000,
+            500,
+            60
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 3100,
+        "PurchasableCount": 1,
+        "StoreProductId": 7,
+        "AndroidProductPath": "com_package_chapter_02",
+        "IosProductPath": "com_package_chapter_02",
+        "ArtPath": "UILobby/ui_package_chapter_02",
+        "BenefitPercent": 700,
+        "RewardSkillType": "None",
+        "ChapterNumber": 2,
+        "RewardSkillShardAmount": 20,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 5,
+        "Order": 3,
+        "Name": "인어 왕국 패키지",
+        "Description": "인어 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            300000,
+            500,
+            60
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 3100,
+        "PurchasableCount": 1,
+        "StoreProductId": 8,
+        "AndroidProductPath": "com_package_chapter_03",
+        "IosProductPath": "com_package_chapter_03",
+        "ArtPath": "UILobby/ui_package_chapter_03",
+        "BenefitPercent": 900,
+        "RewardSkillType": "None",
+        "ChapterNumber": 3,
+        "RewardSkillShardAmount": 20,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 6,
+        "Order": 4,
+        "Name": "강철 제국 패키지",
+        "Description": "강철 제국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            400000,
+            1000,
+            120
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 7900,
+        "PurchasableCount": 1,
+        "StoreProductId": 9,
+        "AndroidProductPath": "com_package_chapter_04",
+        "IosProductPath": "com_package_chapter_04",
+        "ArtPath": "UILobby/ui_package_chapter_04",
+        "BenefitPercent": 540,
+        "RewardSkillType": "None",
+        "ChapterNumber": 4,
+        "RewardSkillShardAmount": 40,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 7,
+        "Order": 5,
+        "Name": "천공 왕국 패키지",
+        "Description": "천공 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            500000,
+            1000,
+            120
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 7900,
+        "PurchasableCount": 1,
+        "StoreProductId": 10,
+        "AndroidProductPath": "com_package_chapter_05",
+        "IosProductPath": "com_package_chapter_05",
+        "ArtPath": "UILobby/ui_package_chapter_05",
+        "BenefitPercent": 620,
+        "RewardSkillType": "None",
+        "ChapterNumber": 5,
+        "RewardSkillShardAmount": 40,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 8,
+        "Order": 6,
+        "Name": "검은 불꽃 제국 패키지",
+        "Description": "검은 불꽃 제국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            600000,
+            1000,
+            120
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 7900,
+        "PurchasableCount": 1,
+        "StoreProductId": 11,
+        "AndroidProductPath": "com_package_chapter_06",
+        "IosProductPath": "com_package_chapter_06",
+        "ArtPath": "UILobby/ui_package_chapter_06",
+        "BenefitPercent": 700,
+        "RewardSkillType": "None",
+        "ChapterNumber": 6,
+        "RewardSkillShardAmount": 40,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 9,
+        "Order": 7,
+        "Name": "사막 왕국 패키지",
+        "Description": "사막 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            700000,
+            2000,
+            240
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 16000,
+        "PurchasableCount": 1,
+        "StoreProductId": 12,
+        "AndroidProductPath": "com_package_chapter_07",
+        "IosProductPath": "com_package_chapter_07",
+        "ArtPath": "UILobby/ui_package_chapter_07",
+        "BenefitPercent": 500,
+        "RewardSkillType": "None",
+        "ChapterNumber": 7,
+        "RewardSkillShardAmount": 80,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 10,
+        "Order": 8,
+        "Name": "서리 왕국 패키지",
+        "Description": "서리 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            800000,
+            2000,
+            240
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 16000,
+        "PurchasableCount": 1,
+        "StoreProductId": 13,
+        "AndroidProductPath": "com_package_chapter_08",
+        "IosProductPath": "com_package_chapter_08",
+        "ArtPath": "UILobby/ui_package_chapter_08",
+        "BenefitPercent": 540,
+        "RewardSkillType": "None",
+        "ChapterNumber": 8,
+        "RewardSkillShardAmount": 80,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 11,
+        "Order": 9,
+        "Name": "요정 왕국 패키지",
+        "Description": "요정 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            900000,
+            2000,
+            240
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 16000,
+        "PurchasableCount": 1,
+        "StoreProductId": 14,
+        "AndroidProductPath": "com_package_chapter_09",
+        "IosProductPath": "com_package_chapter_09",
+        "ArtPath": "UILobby/ui_package_chapter_09",
+        "BenefitPercent": 580,
+        "RewardSkillType": "None",
+        "ChapterNumber": 9,
+        "RewardSkillShardAmount": 80,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 12,
+        "Order": 10,
+        "Name": "용의 왕국 패키지",
+        "Description": "용의 왕국을 되찾은 마스터를 위한 꾸러미",
+        "RewardCurrencyIds": [
+            1,
+            2,
+            3
+        ],
+        "RewardAmounts": [
+            1000000,
+            2000,
+            240
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 16000,
+        "PurchasableCount": 1,
+        "StoreProductId": 15,
+        "AndroidProductPath": "com_package_chapter_10",
+        "IosProductPath": "com_package_chapter_10",
+        "ArtPath": "UILobby/ui_package_chapter_10",
+        "BenefitPercent": 620,
+        "RewardSkillType": "None",
+        "ChapterNumber": 10,
+        "RewardSkillShardAmount": 80,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 13,
+        "Order": 20,
+        "Name": "월정액",
+        "Description": "30일 동안 날마다 레드다이아와 날개를 받고, 빠른 정화를 횟수 없이 합니다",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 4700,
+        "PurchasableCount": 0,
+        "StoreProductId": 16,
+        "AndroidProductPath": "com_package_monthly",
+        "IosProductPath": "com_package_monthly",
+        "ArtPath": "UILobby/ui_package_monthly",
+        "BenefitPercent": 1400,
+        "RewardSkillType": "None",
+        "ChapterNumber": 0,
+        "RewardSkillShardAmount": 0,
+        "SubscriptionDays": 30,
+        "DailyRewardCurrencyIds": [
+            2,
+            3
+        ],
+        "DailyRewardAmounts": [
+            100,
+            30
+        ],
+        "UnlimitedQuickSweep": true,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 14,
+        "Order": 21,
+        "Name": "주간 출석 패키지",
+        "Description": "7일 동안 날마다 레드다이아와 골드를 받습니다",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 1600,
+        "PurchasableCount": 0,
+        "StoreProductId": 17,
+        "AndroidProductPath": "com_package_weekly",
+        "IosProductPath": "com_package_weekly",
+        "ArtPath": "UILobby/ui_package_weekly",
+        "BenefitPercent": 1420,
+        "RewardSkillType": "None",
+        "ChapterNumber": 0,
+        "RewardSkillShardAmount": 0,
+        "SubscriptionDays": 7,
+        "DailyRewardCurrencyIds": [
+            2,
+            1
+        ],
+        "DailyRewardAmounts": [
+            60,
+            30000
+        ],
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": false,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    },
+    {
+        "Id": 15,
+        "Order": 12,
+        "Name": "광고 제거",
+        "Description": "광고 보상은 광고 없이 받고, 광고 부활은 바로 되살아납니다. 다시 뽑기권도 함께 담겨 있습니다",
+        "RewardCurrencyIds": [
+            4
+        ],
+        "RewardAmounts": [
+            20
+        ],
+        "PriceCurrencyId": 0,
+        "Price": 5500,
+        "PurchasableCount": 1,
+        "StoreProductId": 22,
+        "AndroidProductPath": "com_package_remove_ads",
+        "IosProductPath": "com_package_remove_ads",
+        "ArtPath": "UILobby/ui_package_starter",
+        "BenefitPercent": 0,
+        "RewardSkillType": "None",
+        "ChapterNumber": 0,
+        "RewardSkillShardAmount": 0,
+        "SubscriptionDays": 0,
+        "DailyRewardCurrencyIds": null,
+        "DailyRewardAmounts": null,
+        "UnlimitedQuickSweep": false,
+        "AdRemoval": true,
+        "FilePath": "Shop/ShopPackage/ShopPackageData",
+        "FolderPath": "Shop/ShopPackage"
+    }
+]

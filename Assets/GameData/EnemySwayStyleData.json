@@ -1,0 +1,142 @@
+[
+    {
+        "Id": 1,
+        "EnemySwayType": "Gunner",
+        "AttackSeconds": 0.3,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 2,
+        "EnemySwayType": "Tank",
+        "AttackSeconds": 0.3,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 3,
+        "EnemySwayType": "Gargoyle",
+        "AttackSeconds": 0.35,
+        "StrikeRiseSeconds": 0.07,
+        "StrikeHoldSeconds": 0.12,
+        "StrikeReturnSeconds": 0.3,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 4,
+        "EnemySwayType": "Owl",
+        "AttackSeconds": 0.35,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 5,
+        "EnemySwayType": "PlagueMoth",
+        "AttackSeconds": 0.3,
+        "StrikeRiseSeconds": 0.12,
+        "StrikeHoldSeconds": 0.4,
+        "StrikeReturnSeconds": 0.45,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 6,
+        "EnemySwayType": "Assassin",
+        "AttackSeconds": 0.3,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 7,
+        "EnemySwayType": "StoneSentinel",
+        "AttackSeconds": 0.3,
+        "StrikeRiseSeconds": 0.12,
+        "StrikeHoldSeconds": 0.4,
+        "StrikeReturnSeconds": 0.45,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 8,
+        "EnemySwayType": "SupplySlimeGolden",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 9,
+        "EnemySwayType": "SupplySlime",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 10,
+        "EnemySwayType": "Bangulchaengi",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 11,
+        "EnemySwayType": "Dalgakjwi",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 12,
+        "EnemySwayType": "Firefox",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 13,
+        "EnemySwayType": "Ppuldengi",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 14,
+        "EnemySwayType": "Ssokdori",
+        "AttackSeconds": 0,
+        "StrikeRiseSeconds": 0,
+        "StrikeHoldSeconds": 0,
+        "StrikeReturnSeconds": 0,
+        "FilePath": "ClientScriptableObjectData/EnemySwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

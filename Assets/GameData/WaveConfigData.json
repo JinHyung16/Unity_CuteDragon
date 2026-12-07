@@ -1,0 +1,28 @@
+[
+    {
+        "Id": 1,
+        "Name": "웨이브",
+        "WaveSizeBase": 8,
+        "WaveSizePerFloor": 0.9,
+        "WaveIntervalSeconds": 0.6,
+        "WaveFirstCooldownSeconds": 0.9,
+        "GunnerEntryDelaySeconds": 2.5,
+        "TankLineBeatFraction": 0.5,
+        "MaxActiveGroupCount": 3,
+        "RedescendDelaySeconds": 1,
+        "NextGroupAfterClearSeconds": 0.5,
+        "UltimateGuideFromWave": 5,
+        "UltimateGuideCardGapSeconds": 2,
+        "UltimateGuideMinEnemies": 8,
+        "WaveMaxSeconds": 60,
+        "WaveForceClearSeconds": 90,
+        "EdgeEnemyEnterSeconds": 12,
+        "StallGuideSeconds": 15,
+        "UltimateGuideLineRatio": 0.3333,
+        "UltimateGuideArrivedRatio": 0.9,
+        "SupplyLeadSeconds": 5,
+        "NextWaveAfterClearSeconds": 2,
+        "FilePath": "Stage/WaveConfigData",
+        "FolderPath": "Stage"
+    }
+]

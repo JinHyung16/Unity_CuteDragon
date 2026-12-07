@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 7dda1feba98f03042a0886c308078b2d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2677686668805286890
+    second: fx_flipbook_burst_water_4x2_0
+  - first:
+      213: 8830657731819558121
+    second: fx_flipbook_burst_water_4x2_1
+  - first:
+      213: 7341131520618152138
+    second: fx_flipbook_burst_water_4x2_2
+  - first:
+      213: -4113375060818218389
+    second: fx_flipbook_burst_water_4x2_3
+  - first:
+      213: -2992417463718031840
+    second: fx_flipbook_burst_water_4x2_4
+  - first:
+      213: 3082562155964966997
+    second: fx_flipbook_burst_water_4x2_5
+  - first:
+      213: -1520625265072606520
+    second: fx_flipbook_burst_water_4x2_6
+  - first:
+      213: 346569981994422465
+    second: fx_flipbook_burst_water_4x2_7
+  - first:
+      213: 6672397307459426132
+    second: fx_flipbook_burst_water_4x2_8
+  - first:
+      213: -1220834503351235583
+    second: fx_flipbook_burst_water_4x2_9
+  - first:
+      213: -6813435232754534108
+    second: fx_flipbook_burst_water_4x2_10
+  - first:
+      213: 6390167879026393409
+    second: fx_flipbook_burst_water_4x2_11
+  - first:
+      213: 5324935079090894820
+    second: fx_flipbook_burst_water_4x2_12
+  - first:
+      213: 3596609586217025673
+    second: fx_flipbook_burst_water_4x2_13
+  - first:
+      213: -3528615502371662281
+    second: fx_flipbook_burst_water_4x2_14
+  - first:
+      213: 7208434554290442859
+    second: fx_flipbook_burst_water_4x2_15
+  - first:
+      213: 2085479183883641582
+    second: fx_flipbook_burst_water_4x2_16
+  - first:
+      213: 8740594291966813992
+    second: fx_flipbook_burst_water_4x2_17
+  - first:
+      213: -3754938011328642513
+    second: fx_flipbook_burst_water_4x2_18
+  - first:
+      213: 1083205468282367746
+    second: fx_flipbook_burst_water_4x2_19
+  - first:
+      213: 3923043447119368111
+    second: fx_flipbook_burst_water_4x2_20
+  - first:
+      213: 4317324854380684660
+    second: fx_flipbook_burst_water_4x2_21
+  - first:
+      213: -6669110742018766707
+    second: fx_flipbook_burst_water_4x2_22
+  - first:
+      213: 5756012360420327358
+    second: fx_flipbook_burst_water_4x2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 324
+        width: 97
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb20f996dd092520800000000000000
+      internalID: 2677686668805286890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 301
+        width: 158
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e459269b6ccc8a70800000000000000
+      internalID: 8830657731819558121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 285
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac04ed71930f0e560800000000000000
+      internalID: 7341131520618152138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 275
+        width: 220
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62bafffc2b5ae6c0800000000000000
+      internalID: -4113375060818218389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 101
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e4967db2cc876d0800000000000000
+      internalID: -2992417463718031840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 163
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558aa50e2f577ca20800000000000000
+      internalID: 3082562155964966997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 108
+        width: 57
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2fcd6c067a5eae0800000000000000
+      internalID: -1520625265072606520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 108
+        width: 72
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0579aff834fc400800000000000000
+      internalID: 346569981994422465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 177
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457546fcffd199c50800000000000000
+      internalID: 6672397307459426132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 114
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c853acc79be0fe0800000000000000
+      internalID: -1220834503351235583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 177
+        width: 68
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429f88341c0d171a0800000000000000
+      internalID: -6813435232754534108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 123
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141ca7454df6ea850800000000000000
+      internalID: 6390167879026393409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 184
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7ba31ed38f5e940800000000000000
+      internalID: 5324935079090894820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 115
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9800b3eec59b9e130800000000000000
+      internalID: 3596609586217025673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 124
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736533065e6d70fc0800000000000000
+      internalID: -3528615502371662281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 122
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6212230901890460800000000000000
+      internalID: 7208434554290442859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 40
+        width: 74
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee22bd5b44c11fc10800000000000000
+      internalID: 2085479183883641582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 49
+        width: 80
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8272d7ae234dc4970800000000000000
+      internalID: 8740594291966813992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 27
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f220521f5c7c3ebc0800000000000000
+      internalID: -3754938011328642513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 40
+        width: 84
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f2bb362a1580f00800000000000000
+      internalID: 1083205468282367746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 43
+        width: 56
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf49ffda33717630800000000000000
+      internalID: 3923043447119368111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_21
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 57
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4756355b4183aeb30800000000000000
+      internalID: 4317324854380684660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_22
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 47
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88ca365d1f8273a0800000000000000
+      internalID: -6669110742018766707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_water_4x2_23
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 61
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf7c91ceb671ef40800000000000000
+      internalID: 5756012360420327358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flipbook_burst_water_4x2_0: 2677686668805286890
+      fx_flipbook_burst_water_4x2_1: 8830657731819558121
+      fx_flipbook_burst_water_4x2_10: -6813435232754534108
+      fx_flipbook_burst_water_4x2_11: 6390167879026393409
+      fx_flipbook_burst_water_4x2_12: 5324935079090894820
+      fx_flipbook_burst_water_4x2_13: 3596609586217025673
+      fx_flipbook_burst_water_4x2_14: -3528615502371662281
+      fx_flipbook_burst_water_4x2_15: 7208434554290442859
+      fx_flipbook_burst_water_4x2_16: 2085479183883641582
+      fx_flipbook_burst_water_4x2_17: 8740594291966813992
+      fx_flipbook_burst_water_4x2_18: -3754938011328642513
+      fx_flipbook_burst_water_4x2_19: 1083205468282367746
+      fx_flipbook_burst_water_4x2_2: 7341131520618152138
+      fx_flipbook_burst_water_4x2_20: 3923043447119368111
+      fx_flipbook_burst_water_4x2_21: 4317324854380684660
+      fx_flipbook_burst_water_4x2_22: -6669110742018766707
+      fx_flipbook_burst_water_4x2_23: 5756012360420327358
+      fx_flipbook_burst_water_4x2_3: -4113375060818218389
+      fx_flipbook_burst_water_4x2_4: -2992417463718031840
+      fx_flipbook_burst_water_4x2_5: 3082562155964966997
+      fx_flipbook_burst_water_4x2_6: -1520625265072606520
+      fx_flipbook_burst_water_4x2_7: 346569981994422465
+      fx_flipbook_burst_water_4x2_8: 6672397307459426132
+      fx_flipbook_burst_water_4x2_9: -1220834503351235583
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

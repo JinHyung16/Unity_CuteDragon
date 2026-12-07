@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "Name": "엘피스 얻는 법",
+        "PullCost": 300,
+        "Pull10Cost": 2700,
+        "PickupChance": 0.2,
+        "RecruitElpisChance": 0.12,
+        "DuplicateShard": 20,
+        "ShardToOwn": 40,
+        "OverflowDiamondPerShard": 5,
+        "StartElpisId": 1,
+        "FreeRecruitGrant": 1,
+        "FirstRecruitNewElpis": true,
+        "FirstRecruitElpisId": 8,
+        "SecondRecruitGrantStageId": 4,
+        "FilePath": "Elpis/ElpisRecruitConfigData",
+        "FolderPath": "Elpis"
+    }
+]

@@ -1,0 +1,119 @@
+[
+    {
+        "Id": 1,
+        "SoundEffectType": "EnemyHit",
+        "Name": "적 피격",
+        "ClipPath": "Audio/SFX/sfx_enemy_hit",
+        "CooldownMilliseconds": 80,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 2,
+        "SoundEffectType": "PlayerHit",
+        "Name": "내 피격",
+        "ClipPath": "Audio/SFX/sfx_player_hit",
+        "CooldownMilliseconds": 150,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 3,
+        "SoundEffectType": "ButtonClick",
+        "Name": "버튼 누름",
+        "ClipPath": "Audio/SFX/sfx_btn_normal",
+        "CooldownMilliseconds": 40,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 4,
+        "SoundEffectType": "EnemyWingFlap",
+        "Name": "적 날갯짓",
+        "ClipPath": "Audio/SFX/sfx_enemy_wing_flap",
+        "CooldownMilliseconds": 500,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 5,
+        "SoundEffectType": "HpRecover",
+        "Name": "체력 회복",
+        "ClipPath": "Audio/SFX/sfx_hp_recover",
+        "CooldownMilliseconds": 300,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 6,
+        "SoundEffectType": "LevelUp",
+        "Name": "레벨업",
+        "ClipPath": "Audio/SFX/sfx_level_up",
+        "CooldownMilliseconds": 500,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 7,
+        "SoundEffectType": "ItemPickup",
+        "Name": "아이템 줍기",
+        "ClipPath": "Audio/SFX/sfx_item_pickup",
+        "CooldownMilliseconds": 100,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 8,
+        "SoundEffectType": "CoinPickup",
+        "Name": "코인 줍기",
+        "ClipPath": "Audio/SFX/sfx_coin_pickup",
+        "CooldownMilliseconds": 60,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 9,
+        "SoundEffectType": "EnemyKill",
+        "Name": "적 처치",
+        "ClipPath": "Audio/SFX/sfx_enemy_kill",
+        "CooldownMilliseconds": 120,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 10,
+        "SoundEffectType": "ResultVictory",
+        "Name": "승리 결과",
+        "ClipPath": "Audio/SFX/sfx_result_victory",
+        "CooldownMilliseconds": 0,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 11,
+        "SoundEffectType": "ResultDefeat",
+        "Name": "패배 결과",
+        "ClipPath": "Audio/SFX/sfx_result_defeat",
+        "CooldownMilliseconds": 0,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 12,
+        "SoundEffectType": "ButtonBack",
+        "Name": "뒤로가기 버튼",
+        "ClipPath": "Audio/SFX/sfx_btn_back",
+        "CooldownMilliseconds": 40,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 13,
+        "SoundEffectType": "PlayerDeath",
+        "Name": "내 사망",
+        "ClipPath": "Audio/SFX/sfx_player_death",
+        "CooldownMilliseconds": 0,
+        "FilePath": "Sound/SoundEffectData",
+        "FolderPath": "Sound"
+    }
+]

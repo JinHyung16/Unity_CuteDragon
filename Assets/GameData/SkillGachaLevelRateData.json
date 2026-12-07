@@ -1,0 +1,402 @@
+[
+    {
+        "Id": 1,
+        "Level": 1,
+        "SkillGradeType": "Common",
+        "Rate": 61,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 2,
+        "Level": 1,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 3,
+        "Level": 1,
+        "SkillGradeType": "Rare",
+        "Rate": 9,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 4,
+        "Level": 1,
+        "SkillGradeType": "Epic",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 5,
+        "Level": 1,
+        "SkillGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 6,
+        "Level": 2,
+        "SkillGradeType": "Common",
+        "Rate": 58.75,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 7,
+        "Level": 2,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 8,
+        "Level": 2,
+        "SkillGradeType": "Rare",
+        "Rate": 11.25,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 9,
+        "Level": 2,
+        "SkillGradeType": "Epic",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 10,
+        "Level": 2,
+        "SkillGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 11,
+        "Level": 3,
+        "SkillGradeType": "Common",
+        "Rate": 52,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 12,
+        "Level": 3,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 13,
+        "Level": 3,
+        "SkillGradeType": "Rare",
+        "Rate": 13.5,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 14,
+        "Level": 3,
+        "SkillGradeType": "Epic",
+        "Rate": 4.5,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 15,
+        "Level": 3,
+        "SkillGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 16,
+        "Level": 4,
+        "SkillGradeType": "Common",
+        "Rate": 47.5,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 17,
+        "Level": 4,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 18,
+        "Level": 4,
+        "SkillGradeType": "Rare",
+        "Rate": 15.75,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 19,
+        "Level": 4,
+        "SkillGradeType": "Epic",
+        "Rate": 6.75,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 20,
+        "Level": 4,
+        "SkillGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 21,
+        "Level": 5,
+        "SkillGradeType": "Common",
+        "Rate": 40,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 22,
+        "Level": 5,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 23,
+        "Level": 5,
+        "SkillGradeType": "Rare",
+        "Rate": 18,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 24,
+        "Level": 5,
+        "SkillGradeType": "Epic",
+        "Rate": 9,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 25,
+        "Level": 5,
+        "SkillGradeType": "Legendary",
+        "Rate": 3,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 26,
+        "Level": 6,
+        "SkillGradeType": "Common",
+        "Rate": 35.8,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 27,
+        "Level": 6,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 28,
+        "Level": 6,
+        "SkillGradeType": "Rare",
+        "Rate": 19.8,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 29,
+        "Level": 6,
+        "SkillGradeType": "Epic",
+        "Rate": 10.8,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 30,
+        "Level": 6,
+        "SkillGradeType": "Legendary",
+        "Rate": 3.6,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 31,
+        "Level": 7,
+        "SkillGradeType": "Common",
+        "Rate": 31.6,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 32,
+        "Level": 7,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 33,
+        "Level": 7,
+        "SkillGradeType": "Rare",
+        "Rate": 21.6,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 34,
+        "Level": 7,
+        "SkillGradeType": "Epic",
+        "Rate": 12.6,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 35,
+        "Level": 7,
+        "SkillGradeType": "Legendary",
+        "Rate": 4.2,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 36,
+        "Level": 8,
+        "SkillGradeType": "Common",
+        "Rate": 27.4,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 37,
+        "Level": 8,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 38,
+        "Level": 8,
+        "SkillGradeType": "Rare",
+        "Rate": 23.4,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 39,
+        "Level": 8,
+        "SkillGradeType": "Epic",
+        "Rate": 14.4,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 40,
+        "Level": 8,
+        "SkillGradeType": "Legendary",
+        "Rate": 4.8,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 41,
+        "Level": 9,
+        "SkillGradeType": "Common",
+        "Rate": 23.2,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 42,
+        "Level": 9,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 43,
+        "Level": 9,
+        "SkillGradeType": "Rare",
+        "Rate": 25.2,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 44,
+        "Level": 9,
+        "SkillGradeType": "Epic",
+        "Rate": 16.2,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 45,
+        "Level": 9,
+        "SkillGradeType": "Legendary",
+        "Rate": 5.4,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 46,
+        "Level": 10,
+        "SkillGradeType": "Common",
+        "Rate": 19,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 47,
+        "Level": 10,
+        "SkillGradeType": "Uncommon",
+        "Rate": 30,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 48,
+        "Level": 10,
+        "SkillGradeType": "Rare",
+        "Rate": 27,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 49,
+        "Level": 10,
+        "SkillGradeType": "Epic",
+        "Rate": 18,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 50,
+        "Level": 10,
+        "SkillGradeType": "Legendary",
+        "Rate": 6,
+        "FilePath": "Shop/SkillGachaLevelRateData",
+        "FolderPath": "Shop"
+    }
+]

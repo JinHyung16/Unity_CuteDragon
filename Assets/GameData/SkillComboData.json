@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "SkillId": 9,
+        "PartnerSkillId": 14,
+        "SkillBreakthroughType": "DragonClawComboThornPop",
+        "Name": "가시 터뜨리기",
+        "Description": "할퀸 적에게 박힌 가시가 터집니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 2,
+        "SkillId": 14,
+        "PartnerSkillId": 15,
+        "SkillBreakthroughType": "TailSpinComboCloneThorn",
+        "Name": "분신 가시",
+        "Description": "분신도 가시부채를 따라 쏩니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 3,
+        "SkillId": 15,
+        "PartnerSkillId": 12,
+        "SkillBreakthroughType": "ShadowReleaseComboPearl",
+        "Name": "분신 여의주",
+        "Description": "분신 둘레에도 여의주가 돕니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 4,
+        "SkillId": 12,
+        "PartnerSkillId": 10,
+        "SkillBreakthroughType": "WishPearlComboDragon",
+        "Name": "여의주 문 용",
+        "Description": "꼬마 용이 작은 여의주를 달고 납니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 5,
+        "SkillId": 10,
+        "PartnerSkillId": 8,
+        "SkillBreakthroughType": "BabyDragonComboCrescent",
+        "Name": "용 참격",
+        "Description": "용이 들이받을 때마다 작은 초승달이 갈라집니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 6,
+        "SkillId": 8,
+        "PartnerSkillId": 3,
+        "SkillBreakthroughType": "CuttingWindComboMarked",
+        "Name": "표적 참격",
+        "Description": "광선이 붙잡은 적을 칼날이 쫓아 치명타로 벱니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 7,
+        "SkillId": 3,
+        "PartnerSkillId": 9,
+        "SkillBreakthroughType": "LaserBeamComboFork",
+        "Name": "갈래 광선",
+        "Description": "할퀸 적마다 광선이 갈라져 꽂힙니다",
+        "FilePath": "Skill/SkillComboData",
+        "FolderPath": "Skill"
+    }
+]

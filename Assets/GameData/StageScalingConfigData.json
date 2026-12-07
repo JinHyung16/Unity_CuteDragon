@@ -1,0 +1,21 @@
+[
+    {
+        "Id": 1,
+        "ScaleHpPerStage": 0.0248,
+        "ScaleSpeedPerStage": 0.015,
+        "ScaleSpeedMaxMultiplier": 1.45,
+        "ScaleHpBaseMultiplier": 1.4,
+        "ScaleFireRatePerStage": 0.01,
+        "Floors": 16,
+        "ThreatClockMax": 540,
+        "WaveSizePerStageInZone": 0.02,
+        "WaveSizePerZone": 0.02,
+        "GunnerShareLateBase": 0.22,
+        "GunnerSharePerZone": 0.01,
+        "GunnerShareMax": 0.3,
+        "GunnerShareMiddleGap": 0.1,
+        "GunnerShareBigWave": 0.12,
+        "FilePath": "Stage/StageScalingConfigData",
+        "FolderPath": "Stage"
+    }
+]

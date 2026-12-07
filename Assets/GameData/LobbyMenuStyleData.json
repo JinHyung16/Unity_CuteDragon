@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "SelectedWeight": 1.8,
+        "NormalWeight": 1,
+        "ResizeSeconds": 0.15,
+        "IconSelectedScale": 1.2,
+        "IconPopScale": 1.4,
+        "IconPopSeconds": 0.22,
+        "IconSelectedPositionX": 0,
+        "IconSelectedPositionY": 34,
+        "IconNormalPositionX": 0,
+        "IconNormalPositionY": 10,
+        "RippleSeconds": 0.35,
+        "RippleScale": 1.6,
+        "HideSeconds": 0.2,
+        "FilePath": "ClientScriptableObjectData/LobbyMenuStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

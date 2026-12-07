@@ -1,0 +1,9 @@
+[
+    {
+        "Id": 1,
+        "BasePartWeight": 1,
+        "BoostPartWeight": 3,
+        "FilePath": "Dungeon/DungeonEquipmentConfigData",
+        "FolderPath": "Dungeon"
+    }
+]

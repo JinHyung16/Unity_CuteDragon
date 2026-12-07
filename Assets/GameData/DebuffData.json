@@ -1,0 +1,67 @@
+[
+    {
+        "Id": 1,
+        "SkillEffectType": "Burn",
+        "Seconds": 2,
+        "DamagePerSecondRatio": 1.8,
+        "SlowRatio": 0,
+        "AttackReductionRatio": 0,
+        "HealReductionRatio": 0.5,
+        "TickSeconds": 0.5,
+        "MaxStacks": 5,
+        "FilePath": "Combat/DebuffData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 2,
+        "SkillEffectType": "Poison",
+        "Seconds": 5,
+        "DamagePerSecondRatio": 0.15,
+        "SlowRatio": 0,
+        "AttackReductionRatio": 0.3,
+        "HealReductionRatio": 0,
+        "TickSeconds": 1,
+        "MaxStacks": 1,
+        "FilePath": "Combat/DebuffData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 3,
+        "SkillEffectType": "Stun",
+        "Seconds": 0.5,
+        "DamagePerSecondRatio": 0,
+        "SlowRatio": 0,
+        "AttackReductionRatio": 0,
+        "HealReductionRatio": 0,
+        "TickSeconds": 0,
+        "MaxStacks": 1,
+        "FilePath": "Combat/DebuffData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 4,
+        "SkillEffectType": "Slow",
+        "Seconds": 1.5,
+        "DamagePerSecondRatio": 0,
+        "SlowRatio": 0.4,
+        "AttackReductionRatio": 0,
+        "HealReductionRatio": 0,
+        "TickSeconds": 0,
+        "MaxStacks": 1,
+        "FilePath": "Combat/DebuffData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 5,
+        "SkillEffectType": "Faint",
+        "Seconds": 1,
+        "DamagePerSecondRatio": 0,
+        "SlowRatio": 0,
+        "AttackReductionRatio": 0,
+        "HealReductionRatio": 0,
+        "TickSeconds": 0,
+        "MaxStacks": 1,
+        "FilePath": "Combat/DebuffData",
+        "FolderPath": "Combat"
+    }
+]

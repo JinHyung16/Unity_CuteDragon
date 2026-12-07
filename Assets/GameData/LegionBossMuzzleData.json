@@ -1,0 +1,830 @@
+[
+    {
+        "Id": 1,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": -0.04,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 2,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "PodLowerLeft",
+        "X": -0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 3,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "PodLowerRight",
+        "X": 0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 4,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 5,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 6,
+        "LegionBossId": 1,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 7,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 8,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "UpperLeft",
+        "X": -0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 9,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "UpperRight",
+        "X": 0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 10,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "LowerLeft",
+        "X": -0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 11,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "LowerRight",
+        "X": 0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 12,
+        "LegionBossId": 2,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 13,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 14,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "CannonLeft",
+        "X": -0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 15,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "CannonRight",
+        "X": 0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 16,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 17,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretFirst",
+        "X": -0.13,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 18,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretSecond",
+        "X": 0.14,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 19,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretThird",
+        "X": -0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 20,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretFourth",
+        "X": 0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 21,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretFifth",
+        "X": -0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 22,
+        "LegionBossId": 3,
+        "DivisionBossMuzzleType": "TurretSixth",
+        "X": 0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 23,
+        "LegionBossId": 4,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.2,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 24,
+        "LegionBossId": 4,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 25,
+        "LegionBossId": 4,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 26,
+        "LegionBossId": 4,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 27,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.2,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 28,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "UpperLeft",
+        "X": -0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 29,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "UpperRight",
+        "X": 0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 30,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "LowerLeft",
+        "X": -0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 31,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "LowerRight",
+        "X": 0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 32,
+        "LegionBossId": 5,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 33,
+        "LegionBossId": 6,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": -0.04,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 34,
+        "LegionBossId": 6,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 35,
+        "LegionBossId": 6,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 36,
+        "LegionBossId": 6,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 37,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.2,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 38,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "PodLowerLeft",
+        "X": -0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 39,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "PodLowerRight",
+        "X": 0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 40,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 41,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 42,
+        "LegionBossId": 7,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 43,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 44,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "UpperLeft",
+        "X": -0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 45,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "UpperRight",
+        "X": 0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 46,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "LowerLeft",
+        "X": -0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 47,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "LowerRight",
+        "X": 0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 48,
+        "LegionBossId": 8,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 49,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 50,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "CannonLeft",
+        "X": -0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 51,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "CannonRight",
+        "X": 0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 52,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 53,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretFirst",
+        "X": -0.13,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 54,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretSecond",
+        "X": 0.14,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 55,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretThird",
+        "X": -0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 56,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretFourth",
+        "X": 0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 57,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretFifth",
+        "X": -0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 58,
+        "LegionBossId": 9,
+        "DivisionBossMuzzleType": "TurretSixth",
+        "X": 0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 59,
+        "LegionBossId": 10,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 60,
+        "LegionBossId": 10,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 61,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.2,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 62,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "UpperLeft",
+        "X": -0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 63,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "UpperRight",
+        "X": 0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 64,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "LowerLeft",
+        "X": -0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 65,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "LowerRight",
+        "X": 0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 66,
+        "LegionBossId": 11,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 67,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.2,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 68,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "PodLowerLeft",
+        "X": -0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 69,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "PodLowerRight",
+        "X": 0.2,
+        "Y": 0.23,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 70,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 71,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.34,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 72,
+        "LegionBossId": 12,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 73,
+        "LegionBossId": 13,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": -0.04,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 74,
+        "LegionBossId": 13,
+        "DivisionBossMuzzleType": "WingLeft",
+        "X": -0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 75,
+        "LegionBossId": 13,
+        "DivisionBossMuzzleType": "WingRight",
+        "X": 0.27,
+        "Y": 0.26,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 76,
+        "LegionBossId": 13,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 77,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 78,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "UpperLeft",
+        "X": -0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 79,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "UpperRight",
+        "X": 0.19,
+        "Y": 0.21,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 80,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "LowerLeft",
+        "X": -0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 81,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "LowerRight",
+        "X": 0.3,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 82,
+        "LegionBossId": 14,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 83,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "Nose",
+        "X": 0,
+        "Y": 0.13,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 84,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "CannonLeft",
+        "X": -0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 85,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "CannonRight",
+        "X": 0.26,
+        "Y": 0.11,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 86,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "Core",
+        "X": 0,
+        "Y": 0.02,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 87,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretFirst",
+        "X": -0.13,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 88,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretSecond",
+        "X": 0.14,
+        "Y": 0.43,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 89,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretThird",
+        "X": -0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 90,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretFourth",
+        "X": 0.3,
+        "Y": 0.22,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 91,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretFifth",
+        "X": -0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 92,
+        "LegionBossId": 15,
+        "DivisionBossMuzzleType": "TurretSixth",
+        "X": 0.2,
+        "Y": -0.06,
+        "FilePath": "Enemy/LegionBoss/LegionBossMuzzleData",
+        "FolderPath": "Enemy/LegionBoss"
+    }
+]

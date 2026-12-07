@@ -1,0 +1,42 @@
+[
+    {
+        "Id": 1,
+        "BloodlineNodeType": "FirstLevelUpRare",
+        "SkillGradeType": "Epic",
+        "Name": "첫 카드 보장",
+        "IconPath": "UIIcon/ui_icon_trait_first_card",
+        "Description": "첫 레벨업 카드 세 장 가운데 한 장이 희귀 이상으로 반드시 뜬다",
+        "FilePath": "Growth/BloodlineNodeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "BloodlineNodeType": "DivisionBossExtraMeat",
+        "SkillGradeType": "Epic",
+        "Name": "회복 보급",
+        "IconPath": "UIIcon/ui_icon_trait_healing_supply",
+        "Description": "사단장을 잡으면 회복 코어를 하나 더 떨어뜨린다",
+        "FilePath": "Growth/BloodlineNodeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "BloodlineNodeType": "ExtraSupplySlime",
+        "SkillGradeType": "Legendary",
+        "Name": "슬라임 보급",
+        "IconPath": "UIIcon/ui_icon_trait_slime_supply",
+        "Description": "한 판에 보급 슬라임이 한 번 더 나올 확률이 오른다",
+        "FilePath": "Growth/BloodlineNodeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "BloodlineNodeType": "StartLevelUp",
+        "SkillGradeType": "Legendary",
+        "Name": "전투 준비",
+        "IconPath": "UIIcon/ui_icon_trait_battle_ready",
+        "Description": "판을 시작하자마자 레벨업 카드 한 번을 고르고 시작한다",
+        "FilePath": "Growth/BloodlineNodeData",
+        "FolderPath": "Growth"
+    }
+]

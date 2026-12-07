@@ -1,0 +1,15 @@
+[
+    {
+        "Id": 1,
+        "Name": "전투력",
+        "AttackWeight": 10,
+        "HealthWeight": 1,
+        "CriticalRateWeight": 15,
+        "CriticalDamageWeight": 0.5,
+        "AttackSpeedWeight": 10,
+        "HealWeight": 1,
+        "DamageReductionWeight": 1,
+        "FilePath": "Growth/CombatPowerConfigData",
+        "FolderPath": "Growth"
+    }
+]

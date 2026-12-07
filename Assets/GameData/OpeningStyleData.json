@@ -1,0 +1,13 @@
+[
+    {
+        "Id": 1,
+        "CrossFadeSeconds": 0.6,
+        "EndBlackSeconds": 0.8,
+        "EndTextFadeSeconds": 0.8,
+        "EndTextAutoEnterSeconds": 2.6,
+        "CutAutoSeconds": 2.5,
+        "CutClickRemainSeconds": 0.2,
+        "FilePath": "ClientScriptableObjectData/OpeningStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

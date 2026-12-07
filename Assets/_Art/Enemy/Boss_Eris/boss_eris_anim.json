@@ -1,0 +1,27 @@
+{
+ "cell": 256,
+ "frames": 4,
+ "fps": 8,
+ "states": [
+  {
+   "name": "idle",
+   "row": 0,
+   "loop": true
+  },
+  {
+   "name": "windup",
+   "row": 1,
+   "loop": false
+  },
+  {
+   "name": "shoot",
+   "row": 2,
+   "loop": false
+  },
+  {
+   "name": "slam",
+   "row": 3,
+   "loop": false
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "TankFormation",
+        "EnemyType": "Tank",
+        "DragonColorType": "Green",
+        "Name": "직진형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "TankRoll",
+        "EnemyType": "Tank",
+        "DragonColorType": "Brown",
+        "Name": "대각 돌진형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "TankAccelerate",
+        "EnemyType": "Tank",
+        "DragonColorType": "Red",
+        "Name": "떨림 돌진형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "BehaviorType": "GunnerSingle",
+        "EnemyType": "Gunner",
+        "DragonColorType": "Green",
+        "Name": "단발 조준",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 5,
+        "BehaviorType": "GunnerSpread",
+        "EnemyType": "Gunner",
+        "DragonColorType": "Brown",
+        "Name": "두 방향 퍼짐",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 6,
+        "BehaviorType": "GunnerBounce",
+        "EnemyType": "Gunner",
+        "DragonColorType": "Red",
+        "Name": "벽 튕김",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 7,
+        "BehaviorType": "AssassinShooter",
+        "EnemyType": "Assassin",
+        "DragonColorType": "Green",
+        "Name": "사격형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 8,
+        "BehaviorType": "AssassinRammer",
+        "EnemyType": "Assassin",
+        "DragonColorType": "Blue",
+        "Name": "몸박치기형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 9,
+        "BehaviorType": "AssassinShifter",
+        "EnemyType": "Assassin",
+        "DragonColorType": "Yellow",
+        "Name": "변속형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 10,
+        "BehaviorType": "KamikazeStraight",
+        "EnemyType": "Kamikaze",
+        "DragonColorType": "Yellow",
+        "Name": "곧게형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 11,
+        "BehaviorType": "KamikazeRoll",
+        "EnemyType": "Kamikaze",
+        "DragonColorType": "Brown",
+        "Name": "굴림형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 12,
+        "BehaviorType": "KamikazeHorizontalTrack",
+        "EnemyType": "Kamikaze",
+        "DragonColorType": "Blue",
+        "Name": "가로 추적형",
+        "FilePath": "Enemy/EnemyBehaviorData",
+        "FolderPath": "Enemy"
+    }
+]

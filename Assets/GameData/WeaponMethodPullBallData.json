@@ -1,0 +1,26 @@
+[
+    {
+        "Id": 2,
+        "Name": "작은 회오리",
+        "Speed": 320,
+        "Radius": 15,
+        "Gap": 0,
+        "LaunchScale": 1,
+        "SwaySpeed": 7,
+        "SwayAngle": 0.07,
+        "FilePath": "Weapon/Method/Skill/Module/TornadoSwarm",
+        "FolderPath": "Weapon/Method/Skill/Module"
+    },
+    {
+        "Id": 1,
+        "Name": "잎날 회오리",
+        "Speed": 320,
+        "Radius": 30,
+        "Gap": 300,
+        "LaunchScale": 1,
+        "SwaySpeed": 7,
+        "SwayAngle": 0.07,
+        "FilePath": "Weapon/Method/Skill/Tornado",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

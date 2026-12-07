@@ -1,0 +1,582 @@
+[
+    {
+        "Id": 1,
+        "TutorialType": "FirstLevelUpPickTalk",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "좋았어, 꼬마 불꽃부터다! 마스터, 이걸 골라줘!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 2,
+        "TutorialType": "LobbyTalk",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "방금 정화한 스킬이야! 하나씩 확인해 보자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 4,
+        "TutorialType": "LobbyTalk",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "어둠이 번지기 전에 정화하러 가자, 믿고 따라와!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 5,
+        "TutorialType": "FirstSupplySlimeTalk",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "좋았어, 보급 슬라임이다! 잡아서 선물 받아 보자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 6,
+        "TutorialType": "FirstSupplyPickTalk",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "봤지? 보급 슬라임을 잡으면 스킬을 더 얻을 수 있어!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 7,
+        "TutorialType": "RecruitGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "좋았어, 모집권으로 한 명 더 부르자! 편대는 셋까지야.",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 8,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "이제 나도 같이 싸울게! 편대에 앉혀 줘!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 9,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았어! 이제 같이 날아 보자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 10,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠부터 같이 걷어내 보자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 14,
+        "TutorialType": "ElpisLevelGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "특성부터 깨우자! 한 번 깨우면 모든 판에서 강해져!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 15,
+        "TutorialType": "ElpisLevelGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "오, 공격력이 올랐어! 특성은 한 번 깨우면 모든 판에서 힘이 돼.",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 16,
+        "TutorialType": "ElpisLevelGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "아직 잠든 힘이 많아. 이대로 정화를 쭉 밀어붙이자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 17,
+        "TutorialType": "SkillLevelGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "스킬 조각이 모이면 레벨을 올릴 수 있어! 오를수록 피해가 세지고, 정한 레벨마다 판 안에서 고를 돌파도 하나씩 늘어나!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 18,
+        "TutorialType": "SkillLevelGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "됐다, 레벨 올랐어! 피해도 세지고 돌파도 늘어나!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 19,
+        "TutorialType": "SkillLevelGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "조각은 정화하다 보면 또 모여. 가서 더 긁어모으자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 20,
+        "TutorialType": "MissionGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "미션 깨면 보상이 더 나와! 출석도 매일 하나씩 챙기자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 21,
+        "TutorialType": "MissionGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "좋았어, 출석 보상 받았다!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 22,
+        "TutorialType": "MissionGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "오늘 몫은 챙겼다! 이제 정화하러 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 23,
+        "TutorialType": "ShopGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "일단 무료부터 뽑아 보자! 뽑기는 저마다 하루 한 번 무료야.",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 24,
+        "TutorialType": "ExclusiveWeaponGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "와, 전용 무기가 세졌다! 피해도 돌파도 늘어나!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 25,
+        "TutorialType": "ExclusiveWeaponGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "기다릴 것 없지! 바로 정화하러 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 26,
+        "TutorialType": "SupplyGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "꺼 둬도 골드는 계속 쌓여! 들어올 때마다 받아 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 27,
+        "TutorialType": "SupplyGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "골드 받았다! 우리가 쉬는 동안에도 피스들이 정화를 이어가거든!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 28,
+        "TutorialType": "SupplyGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "자, 우린 더 센 구역으로 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 29,
+        "TutorialType": "EquipmentGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "코어를 장비 칸에 끼워 봐! 나가는 엘피스가 세져, 부위마다 하나씩 끼울 수 있어!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 30,
+        "TutorialType": "EquipmentGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "전투력이 쑥 올랐다! 코어의 힘이 우리를 받쳐 주는 거야.",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 31,
+        "TutorialType": "EquipmentGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "남은 칸도 채우고 정화하러 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 32,
+        "TutorialType": "HeadquartersGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "본부가 열렸다! 도감에서 만난 몬스터와 잘 듣는 스킬이 보여!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 35,
+        "TutorialType": "ProductionGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "생산 시설도 지을 수 있어! 날개가 쌓이면 회수해야 다음 생산이 돌아가!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 38,
+        "TutorialType": "CoreGachaGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "상점에 코어 뽑기가 생겼어! 장비에 끼울 코어, 뽑으러 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 44,
+        "TutorialType": "DungeonGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "기록의 서가 열렸다! 책갈피 써서 들어가는데 날마다 다시 차. 장비의 기록은 코어를 줘!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 47,
+        "TutorialType": "DifficultyGuide",
+        "Order": 1,
+        "SpeakerType": "Scarlet",
+        "Text": "어려움으로 같은 스테이지를 다시 갈 수 있어! 적이 센 만큼 보상도 커!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 48,
+        "TutorialType": "DifficultyGuide",
+        "Order": 2,
+        "SpeakerType": "Scarlet",
+        "Text": "가 보자, 어려움! 적이 센 만큼 보상도 커.",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 49,
+        "TutorialType": "DifficultyGuide",
+        "Order": 3,
+        "SpeakerType": "Scarlet",
+        "Text": "더 센 놈들이 기다려. 준비되면 불 붙이러 가자!",
+        "JoinerElpisId": 0,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 50,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "여기 앉아도 돼? 편대 자리, 나뭇가지 같아서 마음에 들어!",
+        "JoinerElpisId": 2,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 51,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "앉았다! 이 자리, 생각보다 따뜻하구나.",
+        "JoinerElpisId": 2,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 52,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠은 같이 걷어내 보자. 숲 같은 곳이면 내가 앞장서도 돼?",
+        "JoinerElpisId": 2,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 53,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대 자리부터 확인할게. 내 몫은 맨 끝으로 남겨 두고 앉혀 줘.",
+        "JoinerElpisId": 3,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 54,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았어. 다들 밥은 챙겼지? 안 먹었으면 먹고 가자.",
+        "JoinerElpisId": 3,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 55,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "걷어내는 건 일정대로 가자. 무리하면 안 돼, 앞은 내가 설게.",
+        "JoinerElpisId": 3,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 56,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대에 앉아도 되겠습니까? 책에서 본 인사를 먼저 해 보겠습니다.",
+        "JoinerElpisId": 4,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 57,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리를 잡았습니다. 꼬리가 먼저 흔들린 것은 못 본 것으로 해 주십시오.",
+        "JoinerElpisId": 4,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 58,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠을 함께 걷어내겠습니다. 약속은 분명히 하겠습니다.",
+        "JoinerElpisId": 4,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 59,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대에 앉아 준다고! 따라온 거 아니거든? 자리가 비어서 앉는 거지롱.",
+        "JoinerElpisId": 5,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 60,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았지롱! 제일 좋은 자리 맞지? …아니면 말고.",
+        "JoinerElpisId": 5,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 61,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠은 내가 다 치울 거거든! 같이 가는 건 길이 같아서야, 진짜라니까!",
+        "JoinerElpisId": 5,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 62,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대 자리 어디야? 여기 앉으면 되는 거지? 귀찮지만 앉아 줄게.",
+        "JoinerElpisId": 7,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 63,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았다, 완전 편한데? 구름 먹을래? 같이 먹자.",
+        "JoinerElpisId": 7,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 64,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠 걷어내러 가자. 귀찮은 일은 빨리 끝내야 쉬지, 안 그래?",
+        "JoinerElpisId": 7,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 65,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대에 앉아 줄게. 대신 좋은 자리 하나 내줘, 그 값이면 됐지?",
+        "JoinerElpisId": 8,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 66,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았어. 앞자리는 못 줘도 이 정도면 쓸 만한데?",
+        "JoinerElpisId": 8,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 67,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠 걷어내는 길은 내가 알지. 어차피 가는 길이니까 같이 가자.",
+        "JoinerElpisId": 8,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 68,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대에 앉아도 될까요? 앉았을 때 반응이 어떨지 궁금하네요.",
+        "JoinerElpisId": 9,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 69,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리를 잡았어요. 아, 좋아요. 이 자리는 시야가 꽤 넓네요.",
+        "JoinerElpisId": 9,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 70,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠은 같이 걷어내 볼까요? 결과는 직접 확인해 봐야겠지만, 아마도요.",
+        "JoinerElpisId": 9,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 71,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 1,
+        "SpeakerType": "Joiner",
+        "Text": "편대에는 별이 알려 준 자리가 있거든요. 거기 앉혀 주실래요?",
+        "JoinerElpisId": 11,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 72,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 2,
+        "SpeakerType": "Joiner",
+        "Text": "자리 잡았어요. 별이 꼭 이 자리라고 했거든요. …맞을 거예요.",
+        "JoinerElpisId": 11,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 73,
+        "TutorialType": "ElpisJoinGuide",
+        "Order": 3,
+        "SpeakerType": "Joiner",
+        "Text": "어둠은 같이 걷어내요. 별도 오늘은 맑다고 했거든요.",
+        "JoinerElpisId": 11,
+        "FilePath": "Tutorial/DialogueData",
+        "FolderPath": "Tutorial"
+    }
+]

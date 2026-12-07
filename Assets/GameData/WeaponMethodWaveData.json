@@ -1,0 +1,38 @@
+[
+    {
+        "Id": 3,
+        "Name": "리바이어던",
+        "Count": null,
+        "Speed": 600,
+        "Width": 1208,
+        "BandBack": 60,
+        "BandFront": 60,
+        "SideAngle": 0,
+        "SideDamageFraction": 0,
+        "BandDelaySeconds": 0.4,
+        "DrawDepth": 300,
+        "WidthElpisScale": 1.3,
+        "MaxWidthElpisScale": 2,
+        "Acceleration": 900,
+        "FilePath": "Weapon/Method/Skill/Leviathan",
+        "FolderPath": "Weapon/Method/Skill"
+    },
+    {
+        "Id": 2,
+        "Name": "해일",
+        "Count": null,
+        "Speed": 300,
+        "Width": 906,
+        "BandBack": 30,
+        "BandFront": 30,
+        "SideAngle": 0,
+        "SideDamageFraction": 0,
+        "BandDelaySeconds": 0.4,
+        "DrawDepth": 180,
+        "WidthElpisScale": 1.3,
+        "MaxWidthElpisScale": 2,
+        "Acceleration": 900,
+        "FilePath": "Weapon/Method/Skill/TidalWave",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

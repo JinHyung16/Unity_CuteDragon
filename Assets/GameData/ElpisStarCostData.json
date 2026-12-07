@@ -1,0 +1,42 @@
+[
+    {
+        "Id": 1,
+        "Star": 1,
+        "ShardCost": 10,
+        "GoldCost": 40000,
+        "FilePath": "Elpis/ElpisStarCostData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "Star": 2,
+        "ShardCost": 20,
+        "GoldCost": 65900,
+        "FilePath": "Elpis/ElpisStarCostData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "Star": 3,
+        "ShardCost": 30,
+        "GoldCost": 118000,
+        "FilePath": "Elpis/ElpisStarCostData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "Star": 4,
+        "ShardCost": 50,
+        "GoldCost": 278000,
+        "FilePath": "Elpis/ElpisStarCostData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "Star": 5,
+        "ShardCost": 80,
+        "GoldCost": 785000,
+        "FilePath": "Elpis/ElpisStarCostData",
+        "FolderPath": "Elpis"
+    }
+]

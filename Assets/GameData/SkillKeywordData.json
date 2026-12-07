@@ -1,0 +1,258 @@
+[
+    {
+        "Id": 1,
+        "SkillId": 2,
+        "Keyword": "범위",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 2,
+        "SkillId": 2,
+        "Keyword": "감속",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 3,
+        "SkillId": 3,
+        "Keyword": "집중",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 4,
+        "SkillId": 3,
+        "Keyword": "지속",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 5,
+        "SkillId": 4,
+        "Keyword": "집중",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 6,
+        "SkillId": 4,
+        "Keyword": "폭발",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 7,
+        "SkillId": 5,
+        "Keyword": "집중",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 8,
+        "SkillId": 5,
+        "Keyword": "감전",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 9,
+        "SkillId": 6,
+        "Keyword": "연쇄",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 10,
+        "SkillId": 6,
+        "Keyword": "감전",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 11,
+        "SkillId": 7,
+        "Keyword": "범위",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 12,
+        "SkillId": 7,
+        "Keyword": "방어",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 13,
+        "SkillId": 8,
+        "Keyword": "추적",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 14,
+        "SkillId": 8,
+        "Keyword": "관통",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 15,
+        "SkillId": 9,
+        "Keyword": "근접",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 16,
+        "SkillId": 9,
+        "Keyword": "약화",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 17,
+        "SkillId": 10,
+        "Keyword": "추적",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 18,
+        "SkillId": 10,
+        "Keyword": "소환",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 19,
+        "SkillId": 11,
+        "Keyword": "범위",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 20,
+        "SkillId": 11,
+        "Keyword": "모으기",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 21,
+        "SkillId": 12,
+        "Keyword": "근접",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 22,
+        "SkillId": 12,
+        "Keyword": "방어",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 23,
+        "SkillId": 13,
+        "Keyword": "근접",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 24,
+        "SkillId": 13,
+        "Keyword": "회복",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 25,
+        "SkillId": 14,
+        "Keyword": "관통",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 26,
+        "SkillId": 14,
+        "Keyword": "폭발",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 27,
+        "SkillId": 15,
+        "Keyword": "소환",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 28,
+        "SkillId": 15,
+        "Keyword": "방어",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 29,
+        "SkillId": 17,
+        "Keyword": "골드",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 30,
+        "SkillId": 17,
+        "Keyword": "연쇄",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 31,
+        "SkillId": 19,
+        "Keyword": "범위",
+        "Order": 1,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 32,
+        "SkillId": 19,
+        "Keyword": "기절",
+        "Order": 2,
+        "FilePath": "Skill/SkillKeywordData",
+        "FolderPath": "Skill"
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "Id": 1,
+        "UltimateType": "Photon",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "UltimateType": "Heal",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "HpMissing",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "UltimateType": "Barrier",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "UltimateType": "Repair",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "UltimateType": "MeteorShower",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "UltimateType": "EventHorizon",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": "SkillYellow",
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 8,
+        "UltimateType": "BabyDragon",
+        "PrefabPath": "Character/Scarlett",
+        "SourceName": "오룡",
+        "ColorType": null,
+        "NeedType": "Enemy",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 9,
+        "UltimateType": "TimeStop",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "EnemyBullet",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 11,
+        "UltimateType": "Judgment",
+        "PrefabPath": null,
+        "SourceName": null,
+        "ColorType": null,
+        "NeedType": "HpMissing",
+        "FilePath": "Elpis/UltimateData",
+        "FolderPath": "Elpis"
+    }
+]

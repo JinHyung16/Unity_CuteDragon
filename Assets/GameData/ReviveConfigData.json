@@ -1,0 +1,17 @@
+[
+    {
+        "Id": 1,
+        "Name": "체력과 부활",
+        "DownFallStartSpeed": 100,
+        "DownFallAcceleration": 1300,
+        "DownFallOffscreenMargin": 320,
+        "ReviveRiseSeconds": 0.8,
+        "ReviveInvulnerableSeconds": 3,
+        "ReviveCountdownSeconds": 5,
+        "AdRevivePerStage": 1,
+        "DiamondRevivePerStage": 1,
+        "DiamondReviveCost": 60,
+        "FilePath": "Combat/ReviveConfigData",
+        "FolderPath": "Combat"
+    }
+]

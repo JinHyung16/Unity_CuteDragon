@@ -1,0 +1,50 @@
+[
+    {
+        "Id": 1,
+        "StageLevelType": "Easy",
+        "AugmentGradeType": "Common",
+        "Weight": 80,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2,
+        "StageLevelType": "Easy",
+        "AugmentGradeType": "Rare",
+        "Weight": 20,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 4,
+        "StageLevelType": "Hard",
+        "AugmentGradeType": "Common",
+        "Weight": 72,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 5,
+        "StageLevelType": "Hard",
+        "AugmentGradeType": "Rare",
+        "Weight": 28,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 7,
+        "StageLevelType": "Hell",
+        "AugmentGradeType": "Common",
+        "Weight": 64,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 8,
+        "StageLevelType": "Hell",
+        "AugmentGradeType": "Rare",
+        "Weight": 36,
+        "FilePath": "Augment/AugmentGradeWeightData",
+        "FolderPath": "Augment"
+    }
+]

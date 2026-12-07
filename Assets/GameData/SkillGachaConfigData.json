@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "Name": "스킬 뽑기",
+        "PullCost": 300,
+        "Pull10Cost": 2700,
+        "ShardPerPull": 1,
+        "FilePath": "Skill/SkillGachaConfigData",
+        "FolderPath": "Skill"
+    }
+]

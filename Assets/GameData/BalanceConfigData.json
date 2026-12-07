@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "Name": "재미평가 균형",
+        "IdleLossFromStage": 3,
+        "IdleLossSeconds": 25,
+        "IdleMoveScreenFraction": 0.3,
+        "FilePath": "Common/BalanceConfigData",
+        "FolderPath": "Common"
+    }
+]

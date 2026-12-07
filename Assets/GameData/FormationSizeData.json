@@ -1,0 +1,82 @@
+[
+    {
+        "Id": 1,
+        "Name": "작은 줄",
+        "Width": 4,
+        "Height": 1,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "Name": "외줄",
+        "Width": 6,
+        "Height": 1,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "Name": "긴 외줄",
+        "Width": 7,
+        "Height": 1,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "Name": "두 줄",
+        "Width": 6,
+        "Height": 2,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "Name": "중간 판",
+        "Width": 7,
+        "Height": 2,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "Name": "넓은 판",
+        "Width": 7,
+        "Height": 3,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "Name": "세 줄 판",
+        "Width": 7,
+        "Height": 3,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "Name": "큰 판",
+        "Width": 7,
+        "Height": 5,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 9,
+        "Name": "꽉 찬 판",
+        "Width": 7,
+        "Height": 7,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 10,
+        "Name": "깊은 판",
+        "Width": 6,
+        "Height": 6,
+        "FilePath": "Stage/FormationSizeData",
+        "FolderPath": "Stage"
+    }
+]

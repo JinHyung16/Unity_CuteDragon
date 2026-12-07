@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Name": "투척형",
+        "BomberStandDepth": 330,
+        "BomberEnterSeconds": 0.6,
+        "BlastRadius": 190,
+        "PlayerDamageMultiplier": 1.5,
+        "BomberRepeatSeconds": 6,
+        "BurstVisualPath": "Weapon/Visual/Enemy/BombBurst",
+        "FilePath": "Enemy/BombConfigData",
+        "FolderPath": "Enemy"
+    }
+]

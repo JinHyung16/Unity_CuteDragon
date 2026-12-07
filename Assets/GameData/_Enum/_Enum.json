@@ -1,0 +1,6562 @@
+[
+    {
+        "Enum": "ElpisCategoryType",
+        "Value": "Elpis"
+    },
+    {
+        "Enum": "ElpisCategoryType",
+        "Value": "Recruit"
+    },
+    {
+        "Enum": "ElpisCategoryType",
+        "Value": "Spirit"
+    },
+    {
+        "Enum": "ElpisCategoryType",
+        "Value": "Skill"
+    },
+    {
+        "Enum": "ElpisLineType",
+        "Value": "FirstMeet"
+    },
+    {
+        "Enum": "ElpisLineType",
+        "Value": "Shout"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "Photon"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "Heal"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "Barrier"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "Repair"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "MeteorShower"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "EventHorizon"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "BabyDragon"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "TimeStop"
+    },
+    {
+        "Enum": "ElpisUltimateType",
+        "Value": "Judgment"
+    },
+    {
+        "Enum": "GradeType",
+        "Value": "D"
+    },
+    {
+        "Enum": "GradeType",
+        "Value": "C"
+    },
+    {
+        "Enum": "GradeType",
+        "Value": "B"
+    },
+    {
+        "Enum": "GradeType",
+        "Value": "A"
+    },
+    {
+        "Enum": "GradeType",
+        "Value": "S"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "Gold"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "Coin"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "Gem"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "SupplyMark"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "Exp"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "SupplyMarkGolden"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "DragonClawShard"
+    },
+    {
+        "Enum": "ArenaPickupType",
+        "Value": "HealingCore"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Skill"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Supplement"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Stat"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Attack"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Awaken"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Contract"
+    },
+    {
+        "Enum": "AugmentType",
+        "Value": "Completion"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "None"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FrostBreath"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LaserBeam"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Fireball"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Meteor"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LightningCandy"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "TidalWave"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "CuttingWind"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DragonClaw"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "BabyDragon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Tornado"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "WishPearl"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LifeDrain"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "TailSpin"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ShadowRelease"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SpiritKingBlessing"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "MainGun"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DragonForce"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GoldCargo"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RepairKit"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "WingFeather"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LongBreath"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "HornTip"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Heartbeat"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DragonEye"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SplitClaw"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DragonHeart"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "HardScale"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Graze"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Momentum"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "TailSwipe"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "WingFold"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "WingShake"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Payback"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "HeatUp"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Assault"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "VanguardBreak"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "AimedPair"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ThornLeaf"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FollowWind"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ShieldReflect"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "WideningShield"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Brace"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "IceMirror"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "IceBloom"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "MeltingIce"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PrankFire"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LittleImp"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SparkleBag"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ShadowStitch"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DarkGraze"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "HuntMark"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RollingThunder"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "MagnetSphere"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Brawl"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GracefulStrike"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GoldShards"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FinishingBlow"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Rewind"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "OverlapTime"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Experiment"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Rampage"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "BattleFrenzy"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Overcharge"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Constellation"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "MissedFortune"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "StarPath"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "CuriousShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PrimalBreath"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "YoungestLove"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Overheat"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FrostShatter"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FireVortex"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ShockMire"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Collision"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "DragonFlame"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "AbsoluteZero"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "AnnihilationCannon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Eruption"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "MeteorStorm"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Overload"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Leviathan"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "StormWing"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RiftTear"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GreedyBabyDragon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Waterspout"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "TwinDragon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "BloodMoon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ThornStorm"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ShadowLegion"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SpiritFusion"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "KnockbackShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LightningShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FlameShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FrostShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ExplosiveShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SplitShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RicochetShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PiercingShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "HomingShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "BigShot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "UltimateCharge"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Lightning"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ThunderCloud"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Strength"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Vitality"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SharpTalon"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FirstAid"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Hellfire"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Overheal"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "BerserkBlood"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GlassScale"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GoldenOath"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Feast"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Shrink"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "UltimatePower"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Merge"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PulseEnhance"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "FlameWall"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LeafKnot"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PaperStorm"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "IceLance"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Thunderstorm"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "CrossSlash"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "Shockwave"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "TripleBeam"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PotionPool"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ChainExplosion"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SilverBell"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "PearlRain"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SpiritPower"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SpiritReach"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SpiritAssist"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "UltimateRefill"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "GoldShower"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "ApprovalStamp"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LeftMainGun"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RightMainGun"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "LeftStrength"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "RightStrength"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SubStrength"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SubHeartbeat"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SubShield"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SubSpread"
+    },
+    {
+        "Enum": "AugmentKindType",
+        "Value": "SubResonance"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Amount"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Chance"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Seconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Ratio"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Count"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Radius"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Interval"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Slow"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Distance"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Range"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BurstRatio"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Bounce"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BurnSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BurnRatio"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "StunSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "SlowSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Arc"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "AreaScale"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "AttackSpeed"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "CriticalDamage"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "DamageBonus"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "MaxHp"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "DamageReduction"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "GaugeGain"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "StackCap"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Threshold"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "HoldSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "FreezeSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "Width"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "TurnSpeed"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "TickSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "MaxCount"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "GrowthRatio"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "MinimumArc"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BurstRadius"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "HealAmount"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "DamageTaken"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "GoldGain"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "EnemyHp"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BodyScale"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BurnStack"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "SweepArc"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "ProjectileSpeed"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "ArcBonus"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "StraightDistance"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "BindSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "CenterScale"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "EliteBossDamage"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "RechargeSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "LifeScale"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "LingerSeconds"
+    },
+    {
+        "Enum": "AugmentValueType",
+        "Value": "VisualScale"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "MainGunDamage"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "AugmentWeaponDamage"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "DamageReduction"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "MaxHp"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "GoldGain"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "ExperienceGain"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "CriticalDamage"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "FireRate"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "AllWeaponDamage"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "UltimateCharge"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "AllDamageAndMaxHp"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "ElementSkillDamage"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "HealAmount"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "PickupRange"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "SkillCooldown"
+    },
+    {
+        "Enum": "ElpisPassiveType",
+        "Value": "SkillArea"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "Strike"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "Projectile"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "Bounce"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "Body"
+    },
+    {
+        "Enum": "SkillCategoryType",
+        "Value": "Buff"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathTwinShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathBigShatter"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathFrostPath"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathShatter"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathBounce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathIceRain"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathIceBlock"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathAbsoluteZero"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamRefraction"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamTwin"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamAnnihilationCannon"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballGiant"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballBarrage"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballHellfire"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningDoubleStrike"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningShock"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningCandyShock"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningCandyDoubleBounce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningCandyStormCore"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveSoak"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveBackflow"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveSecondWave"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveWaterWall"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveBigWave"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveSeries"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveLeviathan"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindSplit"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindIceBreak"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindSeries"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawDouble"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawExecute"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawEarthRift"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonGreedy"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoLeafScatter"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoPoisonLeaf"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoTwin"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoStay"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlCount"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlSplit"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainSpread"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainThirst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainThornVine"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainSeedBurst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinWideFan"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinDoubleShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinThornStorm"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseShadowBullet"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseCount"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseShadowGuard"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballFlamePillar"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballChargeShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawDefenseBreak"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinGroundSpike"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinThornField"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonChainRam"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonLeader"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonKnockback"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonIce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonChainRamThree"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonLatch"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonChainRamFive"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonBrood"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningCandyWideBounce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningCandyThunderBloom"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindBigBlade"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindHighSpeed"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindKillChain"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindTripleSeries"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindChargeBlade"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindCrescentCleave"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawTriple"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawAlternate"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawKillChain"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawPoison"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawFrenzy"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballRapidShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballExplosive"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballFlameTrail"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FireballBigExplosion"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "FrostBreathFrostTrail"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamSlow"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamKillBurst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamTriple"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamLongRange"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamNet"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamSplit"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainTwoVines"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainThreeVines"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainFourVines"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainHealSeed"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LifeDrainEndlessVine"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningDouble"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningTriple"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningDefenseBreak"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningFocus"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningQuadruple"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningKillStrike"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LightningThunderBarrage"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseBarrage"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseEndless"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseHardClone"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseDoubleShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseShadowUltimate"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseSkillClone"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinFastBurst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinFiveFan"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinThornScatter"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinFasterBurst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveSweep"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWaveHeal"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TidalWavePush"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoPetalBurst"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoPetalPile"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoDrag"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoTriple"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TornadoSwarm"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlBig"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlRange"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlIce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlCountFour"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlLightning"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlEraseShot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlEndless"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "GoldShowerRain"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "GoldShowerBounce"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "GoldShowerIngot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "GoldShowerJackpot"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "GoldShowerFirework"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ApprovalStampRepeat"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ApprovalStampKnockback"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ApprovalStampBig"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ApprovalStampWall"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ApprovalStampFinal"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "DragonClawComboThornPop"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "TailSpinComboCloneThorn"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "ShadowReleaseComboPearl"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "WishPearlComboDragon"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "BabyDragonComboCrescent"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "CuttingWindComboMarked"
+    },
+    {
+        "Enum": "SkillBreakthroughType",
+        "Value": "LaserBeamComboFork"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "None"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "Attack"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "Health"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "CriticalDamage"
+    },
+    {
+        "Enum": "ElpisStatType",
+        "Value": "HealAmount"
+    },
+    {
+        "Enum": "AugmentGradeType",
+        "Value": "Common"
+    },
+    {
+        "Enum": "AugmentGradeType",
+        "Value": "Rare"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Skill"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Util"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Pulse"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Ultimate"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Supplement"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Spirit"
+    },
+    {
+        "Enum": "AugmentCategoryType",
+        "Value": "Sub"
+    },
+    {
+        "Enum": "BaseType",
+        "Value": "Currency"
+    },
+    {
+        "Enum": "BaseType",
+        "Value": "Item"
+    },
+    {
+        "Enum": "BeamVariantType",
+        "Value": "Laser"
+    },
+    {
+        "Enum": "BeamVariantType",
+        "Value": "HoldBeam"
+    },
+    {
+        "Enum": "BeamVariantType",
+        "Value": "ArcZap"
+    },
+    {
+        "Enum": "BeamVariantType",
+        "Value": "PierceBeam"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "GoldenKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "WorldTreeKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "MermaidKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "SteelEmpire"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "SkyKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "BlackFlameEmpire"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "DesertKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "FrostKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "FairyKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "DragonKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "StormIsles"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "VolcanoKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "MoonlightKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "CrystalKingdom"
+    },
+    {
+        "Enum": "BackgroundType",
+        "Value": "DawnKingdom"
+    },
+    {
+        "Enum": "BossMoveType",
+        "Value": "None"
+    },
+    {
+        "Enum": "BossMoveType",
+        "Value": "Claw"
+    },
+    {
+        "Enum": "BossMoveType",
+        "Value": "Breath"
+    },
+    {
+        "Enum": "BossMoveType",
+        "Value": "Ram"
+    },
+    {
+        "Enum": "BossMoveType",
+        "Value": "DiveChain"
+    },
+    {
+        "Enum": "BombType",
+        "Value": "Burn"
+    },
+    {
+        "Enum": "BombType",
+        "Value": "Poison"
+    },
+    {
+        "Enum": "BombType",
+        "Value": "Stun"
+    },
+    {
+        "Enum": "BombType",
+        "Value": "Slow"
+    },
+    {
+        "Enum": "BombType",
+        "Value": "Faint"
+    },
+    {
+        "Enum": "BossTierType",
+        "Value": "None"
+    },
+    {
+        "Enum": "BossTierType",
+        "Value": "DivisionBoss"
+    },
+    {
+        "Enum": "BossTierType",
+        "Value": "LegionBoss"
+    },
+    {
+        "Enum": "BackgroundMusicType",
+        "Value": "None"
+    },
+    {
+        "Enum": "BackgroundMusicType",
+        "Value": "Lobby"
+    },
+    {
+        "Enum": "BackgroundMusicType",
+        "Value": "Lobby2"
+    },
+    {
+        "Enum": "BackgroundMusicType",
+        "Value": "Lobby3"
+    },
+    {
+        "Enum": "BackgroundMusicType",
+        "Value": "Battle"
+    },
+    {
+        "Enum": "ChartBulletType",
+        "Value": "Player"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "Battle"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "Meteor"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "Charge"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "EliteDivision"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "BossDivision"
+    },
+    {
+        "Enum": "ChartNodeType",
+        "Value": "Legion"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "CombatDefaultPixelsPerUnit"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "CombatMaxDeltaTime"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "EffectDefaultFramesPerSecond"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "EffectMaxAnimations"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "EffectMaxBeams"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ObjectPoolMaxIdle"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "HitSetPoolMaxIdle"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SpatialHashCellSize"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "RendererPrewarmEnemies"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "RendererPrewarmBullets"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "MissileTrailMax"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "TrailPointMaxLife"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "EffectMaxSpinePoints"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "CombatPatternFixedStep"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "CashPriceUnknown"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "AccountInitialGold"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "AccountInitialDiamond"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ElpisHullFitPadding"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "GrowthLevelPerStar"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SkillHeavyHitStopSeconds"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SkillHeavyHitInterval"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "MoveDeadzoneSquared"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "MinVelocityDeltaTime"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ProjectileSweepStepPixels"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ProjectileSweepMaxSubdivisions"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ResumeCountdownSeconds"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "ReviveCountdownSeconds"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SoundEffectMasterVolume"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SoundBackgroundMusicMasterVolume"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "SoundBackgroundMusicFadeSeconds"
+    },
+    {
+        "Enum": "ConstantType",
+        "Value": "DrainHealAmountCap"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "Diamond"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "Gold"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "Wing"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "RerollTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "FireClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "HornTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "DragonHeartTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "DragonEyeTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "WingTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "TailTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "ScaleTicket"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "WaterClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "GrassClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "EarthClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "LightningClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "DarkClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "LightClawShard"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "DragonBloodStone"
+    },
+    {
+        "Enum": "CurrencyType",
+        "Value": "ExclusiveWeaponTicket"
+    },
+    {
+        "Enum": "ChartEntryType",
+        "Value": "Descend"
+    },
+    {
+        "Enum": "ChartEntryType",
+        "Value": "VDive"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ScreenBase"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "WindowBase"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PanelFill"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PanelRaised"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FrameLine"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Cyan"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Amber"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Red"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Mint"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FreezeBlue"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "GoldCoin"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Dim"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Green"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Pink"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Text"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Muted"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ErodeViolet"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ErodeVioletDeep"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SteelBlue"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ElitePink"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PaleCyan"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "StageStart"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Star"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "StarOff"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Silver"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Neutral"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Down"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "Broken"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ThemeNone"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "RockGray"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "RedDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SideShot"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CoreAlly"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BossShotGlow"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ElpisEquip"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ElpisMuted"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "HologramNormal"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "HologramSelected"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "HologramDisabled"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "NodeEffect"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageBarTop"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageBarDefault"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageRankTop"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageRankDefault"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FleetViolet"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FleetBlue"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FleetGold"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "FleetCoreGreen"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "White"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BoltFlash"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "RocketSplit"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PhoenixOrange"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "RocketToast"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PowerUp"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicDisabledBackground"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicDisabledText"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CollectionOwn"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CollectionHarmony"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicGaugeOn"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicGaugeOff"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicPlateDarkText"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicPlateDarkSub"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGreen"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillYellow"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicEnemyWarn"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageText"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageTextCritical"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillSky"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillOrange"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillBlue"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillPurple"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillWhite"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ElpisShout"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ElpisShoutOutline"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "EvolutionShadow"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementNeutral"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementFire"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementWater"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementGrass"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementEarth"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementLightning"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "PublicElementLight"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "AugmentGradeCommon"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "AugmentGradeRare"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BreakthroughFirst"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGradeCommon"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGradeUncommon"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGradeRare"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGradeEpic"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGradeLegendary"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillOrangeDeep"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceFire"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceWater"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceGrass"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceEarth"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceLightning"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DragonForceLight"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "EnemyBullet"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "EnemyBulletBoss"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "EnemyBulletSniper"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BreakthroughSecond"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BreakthroughThird"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BreakthroughUnique"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageTextStrong"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageTextElpis"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "HealText"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundNeutral"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundFire"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundWater"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundGrass"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundEarth"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundLightning"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CardBackgroundLight"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CostEnough"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CostLacking"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "TextOnDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "MutedOnDark"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "DamageTextOutline"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CombatBannerClear"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "CombatBannerLost"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ChipNormal"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ChipSelected"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ChipLabel"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ToggleOff"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "ToggleOn"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "GoldText"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "SkillGroundShadow"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "GuideBorder"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "GuideSwipeLine"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "BabyDragonSpell"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "UltimateButtonDisabled"
+    },
+    {
+        "Enum": "ColorType",
+        "Value": "UltimateButtonFrameGlow"
+    },
+    {
+        "Enum": "CombatSkillType",
+        "Value": "ElpisUltimate"
+    },
+    {
+        "Enum": "CoreSetType",
+        "Value": "None"
+    },
+    {
+        "Enum": "CoreSetType",
+        "Value": "Assault"
+    },
+    {
+        "Enum": "CoreSetType",
+        "Value": "Endurance"
+    },
+    {
+        "Enum": "CoreSetType",
+        "Value": "Supply"
+    },
+    {
+        "Enum": "CoreSetType",
+        "Value": "Haste"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "None"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "WaveEliteWarp"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "LegionBossArrive"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "ShieldBlock"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "PlayerHit"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "BossDeath"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "LegionBossDeath"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "BossFinalDeath"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "DivisionBossDeathChain"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "EnemyArmorBreak"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "EnemyShotBurst"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "EnemyPulse"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "TerrainChainBlast"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "UltimateBabyDragon"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "MeteorShower"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "MeteorHit"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "StageExitLaunch"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "Revive"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "SkillHeavyHit"
+    },
+    {
+        "Enum": "CombatShakeType",
+        "Value": "TutorialEnemyArrive"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "None"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "HealingCore"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "Combo"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstKill"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstEnemy"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "LevelUpDone"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstSupplySlime"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstGoldenSlime"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstDivisionBoss"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstLegionBoss"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstHurt"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "LegionTimeLimit"
+    },
+    {
+        "Enum": "CombatNoticeType",
+        "Value": "FirstWeakEnemy"
+    },
+    {
+        "Enum": "CombatBanterEventType",
+        "Value": "BossAppear"
+    },
+    {
+        "Enum": "CombatBanterEventType",
+        "Value": "UltimateSweep"
+    },
+    {
+        "Enum": "CombatBanterEventType",
+        "Value": "LowHealth"
+    },
+    {
+        "Enum": "CombatBanterEventType",
+        "Value": "FirstSubAugment"
+    },
+    {
+        "Enum": "CombatBanterEventType",
+        "Value": "LegionBossDefeated"
+    },
+    {
+        "Enum": "DungeonType",
+        "Value": "None"
+    },
+    {
+        "Enum": "DungeonType",
+        "Value": "Gold"
+    },
+    {
+        "Enum": "DungeonType",
+        "Value": "Element"
+    },
+    {
+        "Enum": "DungeonType",
+        "Value": "Equipment"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "None"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Blue"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Red"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Green"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Purple"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Yellow"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Gray"
+    },
+    {
+        "Enum": "DragonColorType",
+        "Value": "Brown"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "None"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "Attack"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "Health"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "CriticalDamage"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "HealAmount"
+    },
+    {
+        "Enum": "BloodlineType",
+        "Value": "GoldGain"
+    },
+    {
+        "Enum": "BloodlineAwakenType",
+        "Value": "Normal"
+    },
+    {
+        "Enum": "BloodlineAwakenType",
+        "Value": "Special"
+    },
+    {
+        "Enum": "BloodlineNodeType",
+        "Value": "FirstLevelUpRare"
+    },
+    {
+        "Enum": "BloodlineNodeType",
+        "Value": "DivisionBossExtraMeat"
+    },
+    {
+        "Enum": "BloodlineNodeType",
+        "Value": "ExtraSupplySlime"
+    },
+    {
+        "Enum": "BloodlineNodeType",
+        "Value": "StartLevelUp"
+    },
+    {
+        "Enum": "DungeonPickStepType",
+        "Value": "Gold"
+    },
+    {
+        "Enum": "DungeonPickStepType",
+        "Value": "DamageRatio"
+    },
+    {
+        "Enum": "DungeonPickStepType",
+        "Value": "MeteorCount"
+    },
+    {
+        "Enum": "EnemyRankType",
+        "Value": "Normal"
+    },
+    {
+        "Enum": "EnemyRankType",
+        "Value": "LegionBoss"
+    },
+    {
+        "Enum": "EnemyRankType",
+        "Value": "Boss"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "None"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Row"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Column"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Grid"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Wedge"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Arc"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Ring"
+    },
+    {
+        "Enum": "EnemyFormationType",
+        "Value": "Diamond"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Tank"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Gunner"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Assassin"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "LegionBoss"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Boss"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Elite"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "SupplySlime"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "SupplySlimeGolden"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "StoneSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PlagueMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Bomber"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Bomb"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PinkManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BlueManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "FurnaceSalamander"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "ThunderHawk"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "ObsidianSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "EmberMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "SandHawk"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PinkMossManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BlueMossManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "IceSalamander"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "JetHawk"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PinkPearlManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BluePearlManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "SandstoneSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "ShadowMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "LightningSalamander"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "ThunderstoneSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "DewMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "FlameHawk"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PinkLightningManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BlueLightningManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BlackFlameSalamander"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "WhiteLightHawk"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "RadiantMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "MossSalamander"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "PinkAbyssManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "BlueAbyssManta"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "FrostStoneSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "MossSentinel"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "LeafMoth"
+    },
+    {
+        "Enum": "EnemyType",
+        "Value": "Kamikaze"
+    },
+    {
+        "Enum": "EnemyAimType",
+        "Value": "Player"
+    },
+    {
+        "Enum": "EnemyAimType",
+        "Value": "PlayerLead"
+    },
+    {
+        "Enum": "EnemyAimType",
+        "Value": "Down"
+    },
+    {
+        "Enum": "EnemyAimType",
+        "Value": "Away"
+    },
+    {
+        "Enum": "EnemyShotStyleType",
+        "Value": "Normal"
+    },
+    {
+        "Enum": "EnemyShotStyleType",
+        "Value": "Sharp"
+    },
+    {
+        "Enum": "EnemyShotStyleType",
+        "Value": "Heavy"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "None"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonSphere"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonNeedle"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonPlasma"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonBlade"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonMissile"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Piercer"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Drill"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Pod"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Heavy"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Hexagon"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss1Canister"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2Ion"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2Dart"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2Ring"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2Fork"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2ZigZag"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss2MagneticMine"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3Plasma"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3Shell"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3Tracer"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3SpikeMine"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3Cluster"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss3Saw"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Flechette"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Seeker"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Torpedo"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Boomerang"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Capsule"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss4Bolt"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Sun"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Lance"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Crescent"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Cross"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Nova"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "DivisionBoss5Trident"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade1Normal"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade1Special"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade2Normal"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade2Special"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade3Normal"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade3Special"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade4Normal"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade4Special"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade5Normal"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Grade5Special"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Pollen"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "IceSpike"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Flame"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "Ember"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "StoneShard"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "GoldCoin"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonRing"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonClover"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "CommonWave"
+    },
+    {
+        "Enum": "EnemyShotSpriteType",
+        "Value": "KamikazeThorn"
+    },
+    {
+        "Enum": "EnemyShotRotationType",
+        "Value": "Spin"
+    },
+    {
+        "Enum": "EnemyShotRotationType",
+        "Value": "Direction"
+    },
+    {
+        "Enum": "EnemyShotRotationType",
+        "Value": "Fixed"
+    },
+    {
+        "Enum": "EnemyShotBehaviorType",
+        "Value": "None"
+    },
+    {
+        "Enum": "EnemyShotBehaviorType",
+        "Value": "Split"
+    },
+    {
+        "Enum": "EnemyShotBehaviorType",
+        "Value": "ZigZag"
+    },
+    {
+        "Enum": "EnemyShotBehaviorType",
+        "Value": "Accelerate"
+    },
+    {
+        "Enum": "EnemyShotBehaviorType",
+        "Value": "ElectroMagneticPulse"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "None"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "Warn"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "ElectroMagneticPulse"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "Missile"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "Curtain"
+    },
+    {
+        "Enum": "EnemySpecialAttackType",
+        "Value": "Armor"
+    },
+    {
+        "Enum": "EnemyShotShapeType",
+        "Value": "Ball"
+    },
+    {
+        "Enum": "EnemyShotShapeType",
+        "Value": "Needle"
+    },
+    {
+        "Enum": "EnemyShotShapeType",
+        "Value": "Capsule"
+    },
+    {
+        "Enum": "EnemyShotShapeType",
+        "Value": "Diamond"
+    },
+    {
+        "Enum": "EnemyShotShapeType",
+        "Value": "Wave"
+    },
+    {
+        "Enum": "EnemyMoveType",
+        "Value": "Formation"
+    },
+    {
+        "Enum": "EnemyMoveType",
+        "Value": "Descend"
+    },
+    {
+        "Enum": "EnemyMoveType",
+        "Value": "Assassin"
+    },
+    {
+        "Enum": "EnemyMoveType",
+        "Value": "Wander"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "None"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Fire"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Water"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Grass"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Earth"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Lightning"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Dark"
+    },
+    {
+        "Enum": "ElementType",
+        "Value": "Light"
+    },
+    {
+        "Enum": "EnemyLineDropType",
+        "Value": "Abreast"
+    },
+    {
+        "Enum": "EnemyLineDropType",
+        "Value": "ZigZag"
+    },
+    {
+        "Enum": "EnemyLineDropType",
+        "Value": "Stairs"
+    },
+    {
+        "Enum": "EnemyLineDropType",
+        "Value": "Wall"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Fan"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Ram"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "DropBurst"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Sweep"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "AimedBurst"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "CrossSlash"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Beam"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Dash"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "PoisonDust"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "EyeShot"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "EmberShake"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "WingBolt"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Ring"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Spiral"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "ZigZag"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "Homing"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "SplitBall"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "ScatterRain"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "WhipArc"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "FlowerBundle"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "MissileV"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "HoleRing"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "WaveStream"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "TimeBomb"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "StallShot"
+    },
+    {
+        "Enum": "ElitePatternType",
+        "Value": "TwinScatter"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "Horn"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "DragonHeart"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "DragonEye"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "Wing"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "Tail"
+    },
+    {
+        "Enum": "EquipmentPartType",
+        "Value": "Scale"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Gunner"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Tank"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Gargoyle"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Owl"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "PlagueMoth"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Assassin"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "StoneSentinel"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "SupplySlimeGolden"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "SupplySlime"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Bangulchaengi"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Dalgakjwi"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Firefox"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Ppuldengi"
+    },
+    {
+        "Enum": "EnemySwayType",
+        "Value": "Ssokdori"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "Linear"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "InQuad"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "OutQuad"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "InOutQuad"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "OutCubic"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "InOutCubic"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "OutCardFlip"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "Ease"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "EaseIn"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "EaseOut"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "EaseInOut"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "Standard"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "InOutSine"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "OutBack"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "Step"
+    },
+    {
+        "Enum": "EaseType",
+        "Value": "Glide"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "None"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "AreaScale"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "CooldownSpeed"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "SlowStay"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "ExtraCount"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "DamageTaken"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "SecondBurst"
+    },
+    {
+        "Enum": "ElpisUniqueAbilityType",
+        "Value": "SizeScale"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "TankFormation"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "TankRoll"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "TankAccelerate"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "GunnerSingle"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "GunnerSpread"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "GunnerBounce"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "AssassinShooter"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "AssassinRammer"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "AssassinShifter"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "KamikazeStraight"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "KamikazeRoll"
+    },
+    {
+        "Enum": "EnemyBehaviorType",
+        "Value": "KamikazeHorizontalTrack"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "None"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "Left"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "Right"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "Front"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "Center"
+    },
+    {
+        "Enum": "FormationSlotType",
+        "Value": "Rear"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Block"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Wedge"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "InvertedWedge"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Checker"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Gate"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Hollow"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Stairs"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Diamond"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Columns"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Split"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "VShape"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Ring"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Arrow"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "ZigZag"
+    },
+    {
+        "Enum": "FormationShapeType",
+        "Value": "Scatter"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "Straight"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "VDive"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "LeftSlant"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "RightSlant"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "Converge"
+    },
+    {
+        "Enum": "FormationEntryType",
+        "Value": "Zipper"
+    },
+    {
+        "Enum": "FormationMixKindType",
+        "Value": "Mass"
+    },
+    {
+        "Enum": "FormationMixKindType",
+        "Value": "Gunner"
+    },
+    {
+        "Enum": "FormationGunnerPlacementType",
+        "Value": "None"
+    },
+    {
+        "Enum": "FormationGunnerPlacementType",
+        "Value": "BackEdges"
+    },
+    {
+        "Enum": "FormationGunnerPlacementType",
+        "Value": "BackCenter"
+    },
+    {
+        "Enum": "FormationGunnerPlacementType",
+        "Value": "BackScatter"
+    },
+    {
+        "Enum": "FormationGunnerPlacementType",
+        "Value": "BackRow"
+    },
+    {
+        "Enum": "FormationColorModeType",
+        "Value": "Single"
+    },
+    {
+        "Enum": "FormationColorModeType",
+        "Value": "Mixed"
+    },
+    {
+        "Enum": "FormationColorModeType",
+        "Value": "FrontNew"
+    },
+    {
+        "Enum": "FormationColorModeType",
+        "Value": "TwoAlternate"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Release"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Squeeze"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Big"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Rest"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Ambush"
+    },
+    {
+        "Enum": "FormationWaveRoleType",
+        "Value": "Final"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "UpperLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "UpperRight"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "LowerLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "LowerRight"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "Core"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "Tip"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "CannonLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "CannonRight"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "Nose"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "WingLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "WingRight"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "Fork"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretFirst"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretSecond"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretThird"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretFourth"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretFifth"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "TurretSixth"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "PodShoulderLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "PodShoulderRight"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "PodLowerLeft"
+    },
+    {
+        "Enum": "DivisionBossMuzzleType",
+        "Value": "PodLowerRight"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Common"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Uncommon"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Rare"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Epic"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Legendary"
+    },
+    {
+        "Enum": "CoreGradeType",
+        "Value": "Mythic"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "AttackPercent"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "EliteBossDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "MaxHealthPercent"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HealAmount"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "StartShield"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "CriticalDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "DamageReduction"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "GoldGain"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "PickupRange"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "UltimateCharge"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SpecificSkillDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "ExtraReroll"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "StartSkillAugment"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "ElementDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "MatchupMultiplier"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "ExclusiveSkillDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "ElementExclusiveSkillDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "AssaultCloseDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "AssaultCloseCritical"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "AssaultCrowdCooldown"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "EnduranceHitShield"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "EnduranceHitLightning"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "EnduranceLowHealthHeal"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SupplyHealingCoreDrop"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SupplyGoldPouchDrop"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SupplyGoldenSlimeChance"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HasteCooldownReset"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HasteResetEmpower"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HasteBossKillReset"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "AttackSpeed"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "NormalEnemyDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SkillDamage"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SkillCooldown"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SkillArea"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SkillDuration"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "SkillCountChance"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HitInvincibleSeconds"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "ExperienceGain"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HealingCoreAmount"
+    },
+    {
+        "Enum": "CoreEffectType",
+        "Value": "HealingCoreDropChance"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "Wing"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "Gold"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "Diamond"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "RerollTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "SkillShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "Bookmark"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "ElpisShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "RecruitTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "FireClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "HornTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "DragonHeartTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "DragonEyeTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "WingTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "TailTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "ScaleTicket"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "WaterClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "GrassClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "EarthClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "LightningClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "DarkClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "LightClawShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "DragonBloodStone"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "ExclusiveWeaponShard"
+    },
+    {
+        "Enum": "ItemType",
+        "Value": "ExclusiveWeaponTicket"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "None"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Lobby"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Shop"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Elpis"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Dungeon"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "SkillCard"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Research"
+    },
+    {
+        "Enum": "LobbyMenuType",
+        "Value": "Headquarters"
+    },
+    {
+        "Enum": "MethodOriginType",
+        "Value": "Muzzle"
+    },
+    {
+        "Enum": "MethodOriginType",
+        "Value": "Rack"
+    },
+    {
+        "Enum": "MethodOriginType",
+        "Value": "Offscreen"
+    },
+    {
+        "Enum": "MethodAimType",
+        "Value": "Fixed"
+    },
+    {
+        "Enum": "MethodAimType",
+        "Value": "Nearest"
+    },
+    {
+        "Enum": "MethodAimType",
+        "Value": "Predict"
+    },
+    {
+        "Enum": "MethodEmitType",
+        "Value": "Bullet"
+    },
+    {
+        "Enum": "MethodEmitType",
+        "Value": "Beam"
+    },
+    {
+        "Enum": "MethodEmitType",
+        "Value": "Ring"
+    },
+    {
+        "Enum": "MethodEmitType",
+        "Value": "Field"
+    },
+    {
+        "Enum": "MethodEmitType",
+        "Value": "Cone"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "DoubleLoop"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Snake"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Sweep"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Wedge"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Rain"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Solo"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "Peel"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinSnake"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinArc"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinRise"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinReturn"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinS"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinMirrorS"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinLine"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinSquare"
+    },
+    {
+        "Enum": "MovePathType",
+        "Value": "AssassinZ"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Fan"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Ring"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Spiral"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "ZigZag"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "AimedBurst"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "SplitBall"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Homing"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "DropBurst"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Sweep"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Ram"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "DiscordApple"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "LetheRiver"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "FalseFlame"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "ClockHands"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Claw"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Breath"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "HubrisStairs"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "DoomSeed"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "EnvyShadow"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "DiveChain"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "GoldRain"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "Chain"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "TwinStream"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "WaveStream"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "WhipArc"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "MissileV"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "ScatterRain"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "HoleRing"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "StallShot"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "FalseDream"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "ThunderTriple"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "FrenzySpiral"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "SandWall"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "SplitSky"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "CrystalReflect"
+    },
+    {
+        "Enum": "LegionBossPatternType",
+        "Value": "BlackEmbers"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "Nose"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "Core"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "WingPair"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "CannonPair"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "PodLowerPair"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "UpperPair"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "SideQuad"
+    },
+    {
+        "Enum": "LegionBossMuzzleGroupType",
+        "Value": "Turrets"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "None"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "Daily"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "Weekly"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "Achievement"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "Repeat"
+    },
+    {
+        "Enum": "MissionCategoryType",
+        "Value": "FirstUse"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "None"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "Login"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "StageEnter"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "MonsterKill"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "DivisionBossKill"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "LegionBossKill"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "IdleRewardClaim"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "BloodlineAwaken"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "SkillLevelUp"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "ShopFreeClaim"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "AdWatch"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "DungeonEnter"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "GoldSpend"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "GachaPull"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "LoginDays"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "AccountLevel"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "StageFirstClear"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "ElpisOwn"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "SkillOwn"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "MonsterCollectionOpen"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "ElpisLevelUp"
+    },
+    {
+        "Enum": "MissionGoalType",
+        "Value": "EquipmentEnhance"
+    },
+    {
+        "Enum": "MonsterCollectionTabType",
+        "Value": "None"
+    },
+    {
+        "Enum": "MonsterCollectionTabType",
+        "Value": "Soldier"
+    },
+    {
+        "Enum": "MonsterCollectionTabType",
+        "Value": "DivisionBoss"
+    },
+    {
+        "Enum": "MonsterCollectionTabType",
+        "Value": "LegionBoss"
+    },
+    {
+        "Enum": "MonsterCollectionTabType",
+        "Value": "SupplySlime"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "TownStreet"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "CastleRoad"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "ForestTrail"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "Stream"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "CoralSea"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "SunkenRuins"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "Mine"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "LavaLake"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "CloudIsland"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "PillarCorridor"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "Wasteland"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "RuinedCity"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "Snowfield"
+    },
+    {
+        "Enum": "MapRegionType",
+        "Value": "WorldTreeForest"
+    },
+    {
+        "Enum": "MissionHintType",
+        "Value": "EmptyEquipSlot"
+    },
+    {
+        "Enum": "MissionHintType",
+        "Value": "UpgradeGoldReady"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Shot"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "JumpKick"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "DiagonalCharge"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "DiagonalShot"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Dive"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Sting"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "SideBreath"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "TargetCharge"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Shield"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "ShieldBurst"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Volley"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "UltimateBreath"
+    },
+    {
+        "Enum": "SpiritAttackType",
+        "Value": "Beam"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Straight"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Weave"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Bounce"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Diagonal"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Scatter"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Converge"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Melee"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Beam"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Burst"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Explosion"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Sweep"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "WallBounce"
+    },
+    {
+        "Enum": "ProjectileType",
+        "Value": "Boomerang"
+    },
+    {
+        "Enum": "SpiritSpeciesType",
+        "Value": "Animal"
+    },
+    {
+        "Enum": "SpiritSpeciesType",
+        "Value": "MythicBeast"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "OpeningBasicAttack"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "ExperienceGain"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "ChargeRateWithNarrowShot"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "AugmentStackDamage"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "MaxHealth"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "StingAllyDamage"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "ShieldedDamage"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "ElementAdvantageDamage"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "BossDamage"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "Revive"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "ElpisPassiveBoost"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "UltimateChargeRate"
+    },
+    {
+        "Enum": "SpiritPassiveType",
+        "Value": "None"
+    },
+    {
+        "Enum": "PipsType",
+        "Value": "CharacterPip"
+    },
+    {
+        "Enum": "PipsType",
+        "Value": "BreakthroughPip"
+    },
+    {
+        "Enum": "PulseCardType",
+        "Value": "Amplify"
+    },
+    {
+        "Enum": "PulseCardType",
+        "Value": "Enhance"
+    },
+    {
+        "Enum": "PulseCardType",
+        "Value": "Inscription"
+    },
+    {
+        "Enum": "PulseCardType",
+        "Value": "Completion"
+    },
+    {
+        "Enum": "RewardCellType",
+        "Value": "Blue"
+    },
+    {
+        "Enum": "RewardCellType",
+        "Value": "Purple"
+    },
+    {
+        "Enum": "StageLevelType",
+        "Value": "Easy"
+    },
+    {
+        "Enum": "StageLevelType",
+        "Value": "Hard"
+    },
+    {
+        "Enum": "StageLevelType",
+        "Value": "Hell"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Damage"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Multiplier"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Integer"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Rate"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Percent"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Fixed1"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Boolean"
+    },
+    {
+        "Enum": "StatDisplayFormatType",
+        "Value": "Percent1"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "None"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Damage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "FireCooldown"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Projectiles"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Pierce"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MaxHp"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MoveSpeed"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ProjectileSpeed"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "CriticalChance"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "CriticalMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "FireMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GunMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GunDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ShieldMax"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Explosive"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "SplashRadius"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "SplashFraction"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GuidedCritical"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GuidedCriticalMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Railgun"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "RailgunDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "RailgunCooldown"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "RailgunWidth"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Missile"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MissileCount"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MissileDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MissileCooldown"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MissileSplash"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "LaserRange"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "HomingTurn"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalCount"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalRadius"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalSpeed"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalShield"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OrbitalSizeMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ElectroMagneticPulse"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ElectroMagneticPulseDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ElectroMagneticPulseTargets"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ElectroMagneticPulseJumps"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ElectroMagneticPulseCooldown"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "Boomerang"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "BoomerangCooldown"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "BoomerangCount"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "BoomerangDamage"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "BoomerangSizeMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GoldGain"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "GunFireInterval"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "FireRate"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "HitShockwave"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "MainGunDamageMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "AugmentWeaponDamageMultiplier"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "IncomingDamageReduction"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "ExperienceGain"
+    },
+    {
+        "Enum": "StatFieldType",
+        "Value": "OutgoingDamageMultiplier"
+    },
+    {
+        "Enum": "ShopCategoryType",
+        "Value": "CurrencyPack"
+    },
+    {
+        "Enum": "ShopCategoryType",
+        "Value": "Gacha"
+    },
+    {
+        "Enum": "ShopCategoryType",
+        "Value": "Package"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Lobby"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Skill"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Shop"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Elpis"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "DifficultySelect"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "StageSelect"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Supply"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "HardDifficulty"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "HellDifficulty"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "SecondChapter"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Dungeon"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Spirit"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Research"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "ElementEnhance"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Equipment"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "CoreGacha"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Mission"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "MonsterCollection"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "WingProduction"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "GoldProduction"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "RedDiamondProduction"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "ElpisRecruit"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "ExclusiveWeapon"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "Formation"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "ElementDungeon"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "EquipmentDungeon"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "SkillLevel"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "GoldDungeon"
+    },
+    {
+        "Enum": "SystemUnlockType",
+        "Value": "MissionPanel"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Burn"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Stun"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Slow"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Freeze"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Wet"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Fear"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Poison"
+    },
+    {
+        "Enum": "SkillEffectType",
+        "Value": "Faint"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Fire"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Hit"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Critical"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Burst"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Kill"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Edge"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "End"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Return"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "ShotTouch"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Block"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Cross"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Ultimate"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Timer"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "Graze"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "EffectApplied"
+    },
+    {
+        "Enum": "SkillTriggerType",
+        "Value": "ShotPass"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "SubShot"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Pierce"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Rebound"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "TurnBack"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Echo"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Apply"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Grow"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Stack"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Follow"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "EraseShot"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Duplicate"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Gauge"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Sway"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Throw"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Heal"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Empower"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Carry"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Gather"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Rally"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Dash"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "ProximityBonus"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "MissingHealthBonus"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "DistanceGrow"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "CrowdLinger"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "AngleBonus"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Field"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Companion"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Knockback"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "EffectStackBurst"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Alternate"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "BossFocus"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "MimicUltimate"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "MimicSkill"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "Latch"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "GoldDrop"
+    },
+    {
+        "Enum": "SkillModuleType",
+        "Value": "RandomTarget"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Front"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Nearest"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "NearestAbove"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Crowd"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "CrowdRow"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Strongest"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Around"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "Random"
+    },
+    {
+        "Enum": "SkillTargetType",
+        "Value": "All"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Common"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Uncommon"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Rare"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Epic"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Legendary"
+    },
+    {
+        "Enum": "SkillGradeType",
+        "Value": "Exclusive"
+    },
+    {
+        "Enum": "SpeakerType",
+        "Value": "Scarlet"
+    },
+    {
+        "Enum": "SpeakerType",
+        "Value": "Commander"
+    },
+    {
+        "Enum": "SpeakerType",
+        "Value": "Coros"
+    },
+    {
+        "Enum": "SpeakerType",
+        "Value": "Joiner"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "None"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "Skill"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "Elpis"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "Spirit"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "Core"
+    },
+    {
+        "Enum": "ShopGachaType",
+        "Value": "ExclusiveWeapon"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "Area"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "Bounce"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "Scatter"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "Pierce"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "EraseShot"
+    },
+    {
+        "Enum": "SkillRoleType",
+        "Value": "Single"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "EnemyHit"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "PlayerHit"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "ButtonClick"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "EnemyWingFlap"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "HpRecover"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "LevelUp"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "ItemPickup"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "CoinPickup"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "EnemyKill"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "ResultVictory"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "ResultDefeat"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "ButtonBack"
+    },
+    {
+        "Enum": "SoundEffectType",
+        "Value": "PlayerDeath"
+    },
+    {
+        "Enum": "SpiritStarNodeType",
+        "Value": "Active"
+    },
+    {
+        "Enum": "SpiritStarNodeType",
+        "Value": "ActiveValue"
+    },
+    {
+        "Enum": "SpiritStarNodeType",
+        "Value": "Rampage"
+    },
+    {
+        "Enum": "SpiritStarNodeType",
+        "Value": "Evolution"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "Radius"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "IntervalSeconds"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "Speed"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "Count"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "DurationSeconds"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "DebuffSeconds"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "ShieldRecoverSeconds"
+    },
+    {
+        "Enum": "SpiritValueType",
+        "Value": "Range"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "AcornBomb"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "ChainHeadbutt"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "FoxfireTrail"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "EmbeddedOre"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "WarmMilk"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "SpineScatter"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "DevilHorn"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "WaterCannon"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "DoubleDive"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "EmberScatter"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "RainbowTrail"
+    },
+    {
+        "Enum": "SpiritEvolutionType",
+        "Value": "DragonEmber"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "None"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "Burst"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "Chain"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "Summon"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "Linger"
+    },
+    {
+        "Enum": "SkillGroupType",
+        "Value": "Pierce"
+    },
+    {
+        "Enum": "SpiritRoleType",
+        "Value": "Front"
+    },
+    {
+        "Enum": "SpiritRoleType",
+        "Value": "Side"
+    },
+    {
+        "Enum": "SpiritRoleType",
+        "Value": "Near"
+    },
+    {
+        "Enum": "SpiritRoleType",
+        "Value": "Big"
+    },
+    {
+        "Enum": "SpiritRoleType",
+        "Value": "Guard"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "Opening"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "StageOneTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstHitBubble"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstLevelUp"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SkillMaxBubble"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "CorosAppear"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "CommanderVoice"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "LobbyTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ResearchGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SpiritJoin"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "UltimatePositionGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "MissionGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ShopGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SupplyGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "EquipmentGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "RecruitGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "BloodlineDrawTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SameSkillRepick"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstBreakthroughCard"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenHealingCore"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenGem"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenDragonClawShard"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenCombo"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "LastCrowdUltimate"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ElpisLevelGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SkillLevelGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ElpisEquipGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "HeadquartersGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ProductionGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "CoreGachaGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "DungeonGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "DifficultyGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenGraze"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ElpisJoinGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "SkillEquipTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSortieTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "ExclusiveWeaponGuide"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FormationTrial"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstLevelUpPickTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstLevelUpDoneTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "UltimatePressTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "UltimateDoneTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstDefeatLobby"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSupplySlimeNotice"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstGoldenSlimeNotice"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSupplySlimeTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSupplyPickTalk"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenPulse"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenDivisionBoss"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenLegionBoss"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenFeatherUse"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenHurt"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenWarning"
+    },
+    {
+        "Enum": "TutorialType",
+        "Value": "FirstSeenWeakEnemy"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "DurationSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "DamagePerSecondSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "HalfWidthRatio"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "TickSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Width"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "OffsetY"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Thickness"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "HealBase"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "SlowSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Slow"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Shots"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "IntervalSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Radius"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "DamageMultiplier"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "XMin"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "XSpan"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "YMin"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "YSpan"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FallSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BoltWidth"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BoltLife"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FireBuff"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BossFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "NormalPercent"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "ElitePercent"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BossPercent"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Count"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "EnterSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "HoldFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "RiseSpeed"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Scale"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FireCooldown"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Burst"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BurstGap"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BulletSpeed"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BulletWidth"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "DamagePerSecondFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BlockRadius"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "ExitSpeed"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "ExitAcceleration"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "BarrierSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FreezeSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "GoldMultiplier"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "DaggerDamagePerSecondSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FinishDamagePerSecondSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "Distance"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "SweepDegrees"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "FlashSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "WidthMultiplier"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "TrailSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "TrailDamagePerSecondSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "HealFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "InvulnerableSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "LineFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "ChainCount"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "StunSeconds"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "EdgeFraction"
+    },
+    {
+        "Enum": "UltimateValueType",
+        "Value": "AreaAlpha"
+    },
+    {
+        "Enum": "UltimateNeedType",
+        "Value": "Enemy"
+    },
+    {
+        "Enum": "UltimateNeedType",
+        "Value": "EnemyBullet"
+    },
+    {
+        "Enum": "UltimateNeedType",
+        "Value": "HpMissing"
+    },
+    {
+        "Enum": "ValueOperationType",
+        "Value": "Add"
+    },
+    {
+        "Enum": "ValueOperationType",
+        "Value": "Multiply"
+    },
+    {
+        "Enum": "ValueOperationType",
+        "Value": "Set"
+    },
+    {
+        "Enum": "WeaponOriginType",
+        "Value": "Elpis"
+    },
+    {
+        "Enum": "WeaponOriginType",
+        "Value": "ScreenBottom"
+    },
+    {
+        "Enum": "WeaponOriginType",
+        "Value": "ScreenTop"
+    },
+    {
+        "Enum": "WeaponOriginType",
+        "Value": "ScreenSide"
+    },
+    {
+        "Enum": "WeaponVisualType",
+        "Value": "Line"
+    },
+    {
+        "Enum": "WeaponVisualType",
+        "Value": "Sprite"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Monday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Tuesday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Wednesday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Thursday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Friday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Saturday"
+    },
+    {
+        "Enum": "WeekdayType",
+        "Value": "Sunday"
+    }
+]

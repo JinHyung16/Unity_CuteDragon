@@ -1,0 +1,18 @@
+[
+    {
+        "Id": 1,
+        "Name": "운석",
+        "PieceCount": 2,
+        "DepthMin": 1,
+        "DepthMax": 1,
+        "RadiusMultiplier": 0.4,
+        "HpMultiplier": 0.1,
+        "GoldMultiplier": 0.5,
+        "SpreadAngle": 0.9,
+        "SideSpeed": 175,
+        "FallSpeedMultiplier": 0.85,
+        "FallSpeedMin": 140,
+        "FilePath": "Combat/MeteorSplitData",
+        "FolderPath": "Combat"
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "KamikazeStraight",
+        "RollBounceCount": 0,
+        "RollSpeedMultiplier": 1,
+        "TrackSpeedPerSecond": 0,
+        "FilePath": "Enemy/KamikazeBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "KamikazeRoll",
+        "RollBounceCount": 3,
+        "RollSpeedMultiplier": 1.2,
+        "TrackSpeedPerSecond": 0,
+        "FilePath": "Enemy/KamikazeBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "KamikazeHorizontalTrack",
+        "RollBounceCount": 0,
+        "RollSpeedMultiplier": 1,
+        "TrackSpeedPerSecond": 0.12,
+        "FilePath": "Enemy/KamikazeBehaviorData",
+        "FolderPath": "Enemy"
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "Order": 2,
+        "Name": "레드다이아 충전",
+        "Note": null,
+        "CurrencyProductIds": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+        ],
+        "SystemUnlockType": "Shop",
+        "FilePath": "Shop/ShopCurrencyPack/ShopCurrencyPackData",
+        "FolderPath": "Shop/ShopCurrencyPack"
+    },
+    {
+        "Id": 2,
+        "Order": 3,
+        "Name": "골드 교환",
+        "Note": "<color=#FF5A6A>매일 12시(자정) 초기화</color>",
+        "CurrencyProductIds": [
+            11,
+            12,
+            13
+        ],
+        "SystemUnlockType": "Shop",
+        "FilePath": "Shop/ShopCurrencyPack/ShopCurrencyPackData",
+        "FolderPath": "Shop/ShopCurrencyPack"
+    },
+    {
+        "Id": 3,
+        "Order": 1,
+        "Name": "오늘의 무료",
+        "Note": "<color=#FF5A6A>매일 12시(자정) 초기화</color>",
+        "CurrencyProductIds": [
+            4,
+            14
+        ],
+        "SystemUnlockType": "Shop",
+        "FilePath": "Shop/ShopCurrencyPack/ShopCurrencyPackData",
+        "FolderPath": "Shop/ShopCurrencyPack"
+    },
+    {
+        "Id": 4,
+        "Order": 4,
+        "Name": "용발톱 조각",
+        "Note": null,
+        "CurrencyProductIds": [
+            21,
+            22,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+        ],
+        "SystemUnlockType": "ElementEnhance",
+        "FilePath": "Shop/ShopCurrencyPack/ShopCurrencyPackData",
+        "FolderPath": "Shop/ShopCurrencyPack"
+    }
+]

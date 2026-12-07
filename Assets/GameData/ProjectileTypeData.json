@@ -1,0 +1,122 @@
+[
+    {
+        "Id": 1,
+        "ProjectileType": "Straight",
+        "Name": "곧은 줄",
+        "Description": "불꽃 탄이 정면으로 곧게 한 줄 나간다",
+        "IconPath": null,
+        "Order": 1,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "ProjectileType": "Weave",
+        "Name": "물결",
+        "Description": "잎새 탄 두 줄이 좌우로 물결치며 엇갈려 나아간다",
+        "IconPath": null,
+        "Order": 2,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "ProjectileType": "Bounce",
+        "Name": "튕김",
+        "Description": "서류판이 맞은 적에서 가까운 적으로 튕긴다",
+        "IconPath": null,
+        "Order": 3,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "ProjectileType": "Diagonal",
+        "Name": "대각 탄도",
+        "Description": "세 갈래 가운데 바깥 두 탄이 발사 직후부터 휘어 벌어진다",
+        "IconPath": null,
+        "Order": 4,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "ProjectileType": "Scatter",
+        "Name": "흩뿌림",
+        "Description": "번개 구슬이 좁은 부채 안으로 한 번에 여러 발 쏟아진다",
+        "IconPath": null,
+        "Order": 5,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 6,
+        "ProjectileType": "Converge",
+        "Name": "휘어 모이기",
+        "Description": "단검이 바깥으로 벌어졌다 안으로 휘어 앞에서 엇갈린다",
+        "IconPath": null,
+        "Order": 6,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "ProjectileType": "Melee",
+        "Name": "근접 후려치기",
+        "Description": "엘피스 앞 아래쪽 반달 안의 적을 한 번씩 빠르게 이어 후려친다",
+        "IconPath": null,
+        "Order": 7,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 8,
+        "ProjectileType": "Beam",
+        "Name": "금맥 줄기",
+        "Description": "정면 화면 끝까지 금맥 줄기가 잠깐 켜져 엘피스를 늦게 따라 움직이며 가까운 적부터 친다",
+        "IconPath": null,
+        "Order": 8,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 9,
+        "ProjectileType": "Burst",
+        "Name": "점사",
+        "Description": "시험관이 정면으로 곧게 몇 발 연달아 나가고 한 박자 쉰다",
+        "IconPath": null,
+        "Order": 9,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 10,
+        "ProjectileType": "Explosion",
+        "Name": "폭발",
+        "Description": "검기가 곧게 나가 맞은 자리에서 불꽃으로 터진다",
+        "IconPath": null,
+        "Order": 10,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 11,
+        "ProjectileType": "Sweep",
+        "Name": "좌우 쓸기",
+        "Description": "쏘는 방향이 부채 안에서 좌우로 오가며 연달아 쏜다",
+        "IconPath": null,
+        "Order": 11,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 12,
+        "ProjectileType": "WallBounce",
+        "Name": "벽 튕김",
+        "Description": "진주가 가파르게 비스듬히 나가 화면 양 끝에서 튕기며 위로 오른다",
+        "IconPath": null,
+        "Order": 12,
+        "FilePath": "Elpis/ProjectileTypeData",
+        "FolderPath": "Elpis"
+    }
+]

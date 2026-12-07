@@ -1,0 +1,100 @@
+[
+    {
+        "Id": 1,
+        "Weekday": "Monday",
+        "ElementType": "Water",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 2,
+        "Weekday": "Tuesday",
+        "ElementType": "Fire",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 3,
+        "Weekday": "Wednesday",
+        "ElementType": "Grass",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 4,
+        "Weekday": "Thursday",
+        "ElementType": "Earth",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 5,
+        "Weekday": "Friday",
+        "ElementType": "Lightning",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 6,
+        "Weekday": "Saturday",
+        "ElementType": "Light",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 7,
+        "Weekday": "Saturday",
+        "ElementType": "Dark",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 8,
+        "Weekday": "Sunday",
+        "ElementType": "Fire",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 9,
+        "Weekday": "Sunday",
+        "ElementType": "Water",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 10,
+        "Weekday": "Sunday",
+        "ElementType": "Grass",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 11,
+        "Weekday": "Sunday",
+        "ElementType": "Earth",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 12,
+        "Weekday": "Sunday",
+        "ElementType": "Lightning",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 13,
+        "Weekday": "Sunday",
+        "ElementType": "Dark",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    },
+    {
+        "Id": 14,
+        "Weekday": "Sunday",
+        "ElementType": "Light",
+        "FilePath": "Dungeon/DungeonElementDayData",
+        "FolderPath": "Dungeon"
+    }
+]

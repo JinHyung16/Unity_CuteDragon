@@ -1,0 +1,263 @@
+﻿namespace Game.DataLoader
+{
+    public static class ContainerRegister
+    {
+        public static void Register(DataManager manager)
+        {
+            manager.Register(new ElpisConfigDataContainer());
+            manager.Register(new ElpisRecruitShardDataContainer());
+            manager.Register(new ElpisStarCostDataContainer());
+            manager.Register(new ElementDataContainer());
+            manager.Register(new ElementMatchupDataContainer());
+            manager.Register(new BossMoveDataContainer());
+            manager.Register(new BloodlineDataContainer());
+            manager.Register(new BloodlineTierDataContainer());
+            manager.Register(new BloodlineNodeDataContainer());
+            manager.Register(new BloodlineConfigDataContainer());
+            manager.Register(new TutorialFirstChoiceDataContainer());
+            manager.Register(new StageEnemyColorDataContainer());
+            manager.Register(new EquipmentDataContainer());
+            manager.Register(new EquipmentConfigDataContainer());
+            manager.Register(new EquipmentSocketDataContainer());
+            manager.Register(new CoreGradeDataContainer());
+            manager.Register(new CoreEffectDataContainer());
+            manager.Register(new ElementEnhanceDataContainer());
+            manager.Register(new ElementEnhanceTierDataContainer());
+            manager.Register(new ElementEnhanceSkillDataContainer());
+            manager.Register(new ElpisDataContainer());
+            manager.Register(new ElpisAttackDataContainer());
+            manager.Register(new ProjectileTypeDataContainer());
+            manager.Register(new SkillDataContainer());
+            manager.Register(new SkillValueDataContainer());
+            manager.Register(new SkillModuleDataContainer());
+            manager.Register(new SkillModuleValueDataContainer());
+            manager.Register(new SkillUpgradeDataContainer());
+            manager.Register(new SkillUpgradeValueDataContainer());
+            manager.Register(new SkillBreakthroughDataContainer());
+            manager.Register(new SkillBreakthroughValueDataContainer());
+            manager.Register(new SkillComboDataContainer());
+            manager.Register(new SkillGachaConfigDataContainer());
+            manager.Register(new SkillLevelDataContainer());
+            manager.Register(new SkillConfigDataContainer());
+            manager.Register(new CombatSkillDataContainer());
+            manager.Register(new StageRewardConfigDataContainer());
+            manager.Register(new ElpisLineDataContainer());
+            manager.Register(new ElpisProfileDataContainer());
+            manager.Register(new ElpisBondDataContainer());
+
+            manager.Register(new GrowthLevelDataContainer());
+            manager.Register(new GrowthStarDataContainer());
+
+            manager.Register(new AugmentDataContainer());
+            manager.Register(new AugmentSkillDataContainer());
+            manager.Register(new AugmentCardDataContainer());
+            manager.Register(new AugmentConfigDataContainer());
+            manager.Register(new AugmentGradeDataContainer());
+            manager.Register(new AugmentGradeWeightDataContainer());
+            manager.Register(new SupplyGradeWeightDataContainer());
+            manager.Register(new SkillGradeDataContainer());
+            manager.Register(new AugmentValueDataContainer());
+
+            manager.Register(new CombatBulletDataContainer());
+            manager.Register(new StageScalingConfigDataContainer());
+            manager.Register(new UltimateBabyDragonSlotDataContainer());
+            manager.Register(new StagePhaseTypeDataContainer());
+            manager.Register(new PurifyScoreTierDataContainer());
+
+            manager.Register(new MissionDataContainer());
+            manager.Register(new MissionPointRewardDataContainer());
+            manager.Register(new MissionConfigDataContainer());
+            manager.Register(new CombatPowerConfigDataContainer());
+            manager.Register(new CoreSetDataContainer());
+            manager.Register(new CoreSetEffectDataContainer());
+            manager.Register(new CoreSubEffectDataContainer());
+            manager.Register(new AttendanceDataContainer());
+            manager.Register(new MonsterCollectionDataContainer());
+            manager.Register(new HeadquartersProductionDataContainer());
+            manager.Register(new BossHoverDataContainer());
+            manager.Register(new BossPresenceVisualDataContainer());
+            manager.Register(new MonsterCollectionTabRewardDataContainer());
+            manager.Register(new ShopGachaDataContainer());
+            manager.Register(new ShopGachaLevelDataContainer());
+            manager.Register(new SkillGachaLevelRateDataContainer());
+            manager.Register(new CoreGachaLevelRateDataContainer());
+
+            manager.Register(new ConstantDataContainer());
+            manager.Register(new SoundEffectDataContainer());
+            manager.Register(new BackgroundMusicDataContainer());
+            manager.Register(new ColorDataContainer());
+
+            manager.Register(new CurrencyDataContainer());
+            manager.Register(new ItemDataContainer());
+            manager.Register(new PipsDataContainer());
+            manager.Register(new AugmentCardStyleDataContainer());
+            manager.Register(new CombatDeathCloudStyleDataContainer());
+            manager.Register(new CombatDivisionBossStyleDataContainer());
+            manager.Register(new CombatEnemyStyleDataContainer());
+            manager.Register(new CombatGlowStyleDataContainer());
+            manager.Register(new CombatHealthBarStyleDataContainer());
+            manager.Register(new CombatHitStyleDataContainer());
+            manager.Register(new CombatMotionStyleDataContainer());
+            manager.Register(new CombatElpisStyleDataContainer());
+            manager.Register(new CombatShotStyleDataContainer());
+            manager.Register(new CombatStageMapStyleDataContainer());
+            manager.Register(new CombatStatusStyleDataContainer());
+            manager.Register(new ExperienceBarStyleDataContainer());
+            manager.Register(new LobbyMenuStyleDataContainer());
+            manager.Register(new HeadquartersTimerStyleDataContainer());
+            manager.Register(new UIPatternStyleDataContainer());
+            manager.Register(new UITweenStyleDataContainer());
+            manager.Register(new BloodlineStyleDataContainer());
+            manager.Register(new OpeningStyleDataContainer());
+            manager.Register(new SupplyStyleDataContainer());
+            manager.Register(new UltimateLayoutStyleDataContainer());
+            manager.Register(new UnlockStyleDataContainer());
+            manager.Register(new EnemySwayStyleDataContainer());
+            manager.Register(new CombatShakeStyleEntryDataContainer());
+            manager.Register(new EnemySwayStyleWaveDataContainer());
+            manager.Register(new OpeningStyleCutDataContainer());
+            manager.Register(new StageEntryRiseCurveDataContainer());
+            manager.Register(new StageEntrySettleCurveDataContainer());
+            manager.Register(new UnlockStyleShakeDegreeDataContainer());
+            manager.Register(new DialogueDataContainer());
+            manager.Register(new SpeakerDataContainer());
+
+            manager.Register(new CombatFieldConfigDataContainer());
+
+            manager.Register(new MeteorConfigDataContainer());
+            manager.Register(new MeteorSplitDataContainer());
+
+            manager.Register(new MovePathDataContainer());
+            manager.Register(new MovePathPointDataContainer());
+
+            manager.Register(new EnemyAttackDataContainer());
+            manager.Register(new EnemyConfigDataContainer());
+            manager.Register(new EnemyShotSpriteDataContainer());
+            manager.Register(new EnemyDataContainer());
+            manager.Register(new EnemyStatDataContainer());
+            manager.Register(new EnemyColorDataContainer());
+
+            manager.Register(new DungeonDataContainer());
+            manager.Register(new DungeonConfigDataContainer());
+            manager.Register(new DungeonRuleDataContainer());
+            manager.Register(new DungeonRewardTierDataContainer());
+            manager.Register(new DungeonElementDayDataContainer());
+            manager.Register(new DungeonPartDayDataContainer());
+            manager.Register(new DungeonEquipmentConfigDataContainer());
+            manager.Register(new LobbyMenuDataContainer());
+
+            manager.Register(new SystemUnlockDataContainer());
+            manager.Register(new CombatNoticeDataContainer());
+
+            manager.Register(new DifficultyBackgroundDataContainer());
+            manager.Register(new DifficultyDataContainer());
+
+            manager.Register(new ShopCategoryDataContainer());
+            manager.Register(new ShopCurrencyPackDataContainer());
+            manager.Register(new CurrencyProductDataContainer());
+            manager.Register(new ShopPackageDataContainer());
+
+            manager.Register(new StageMapDataContainer());
+            manager.Register(new StageMapRegionDataContainer());
+            manager.Register(new StageMapCloudLayerDataContainer());
+            manager.Register(new StageMapCloudShapeDataContainer());
+            manager.Register(new StageConfigDataContainer());
+            manager.Register(new StageDataContainer());
+            manager.Register(new StagePhaseDataContainer());
+            manager.Register(new EnemyColorTraitDataContainer());
+            manager.Register(new KamikazeBurstDataContainer());
+            manager.Register(new EnemyBehaviorDataContainer());
+            manager.Register(new EnemyBehaviorConfigDataContainer());
+            manager.Register(new TankBehaviorDataContainer());
+            manager.Register(new GunnerBehaviorDataContainer());
+            manager.Register(new AssassinBehaviorDataContainer());
+            manager.Register(new KamikazeBehaviorDataContainer());
+            manager.Register(new ColorIntroDataContainer());
+            manager.Register(new MissionHintDataContainer());
+            manager.Register(new StagePhaseEnemyWeightDataContainer());
+            manager.Register(new FormationShapeDataContainer());
+            manager.Register(new FormationSizeDataContainer());
+            manager.Register(new FormationMixDataContainer());
+            manager.Register(new FormationWaveRoleDataContainer());
+            manager.Register(new FormationPartPoolDataContainer());
+            manager.Register(new FormationPartConfigDataContainer());
+            manager.Register(new SkillKeywordDataContainer());
+            manager.Register(new SkillDeckDataContainer());
+            manager.Register(new FormationCaseDataContainer());
+            manager.Register(new FormationCaseSlotDataContainer());
+            manager.Register(new StagePhaseFormationCaseDataContainer());
+            manager.Register(new StageMeteorWaveDataContainer());
+            manager.Register(new StageChargeWaveDataContainer());
+            manager.Register(new ZoneDataContainer());
+            manager.Register(new ExclusiveWeaponDataContainer());
+            manager.Register(new ExclusiveWeaponGachaConfigDataContainer());
+            manager.Register(new ExclusiveWeaponGachaShardDataContainer());
+            manager.Register(new SquadConfigDataContainer());
+            manager.Register(new BalanceConfigDataContainer());
+
+            manager.Register(new CombatConfigDataContainer());
+            manager.Register(new PickupDataContainer());
+            manager.Register(new SoldierRosterDataContainer());
+            manager.Register(new EnemyBulletGradeDataContainer());
+            manager.Register(new LegionBossConfigDataContainer());
+            manager.Register(new LegionBossDataContainer());
+            manager.Register(new LegionBossMuzzleDataContainer());
+            manager.Register(new LegionBossSequenceDataContainer());
+            manager.Register(new LegionBossPatternDataContainer());
+            manager.Register(new EliteDivisionBossDataContainer());
+            manager.Register(new EliteDivisionBossPatternDataContainer());
+            manager.Register(new EliteDivisionBossSequenceDataContainer());
+            manager.Register(new AssassinPathDataContainer());
+            manager.Register(new LegionBossBeamDataContainer());
+            manager.Register(new ForbiddenWordDataContainer());
+            manager.Register(new WeaponVisualDataContainer());
+            manager.Register(new WeaponMethodBeamHoldDataContainer());
+            manager.Register(new WeaponMethodLobDataContainer());
+            manager.Register(new WeaponMethodBoomerangDataContainer());
+            manager.Register(new WeaponMethodBounceDataContainer());
+            manager.Register(new WeaponMethodConeDataContainer());
+            manager.Register(new WeaponMethodDropDataContainer());
+            manager.Register(new WeaponMethodHomingDataContainer());
+            manager.Register(new WeaponMethodLanceDataContainer());
+            manager.Register(new WeaponMethodLockBeamDataContainer());
+            manager.Register(new WeaponMethodOrbitDataContainer());
+            manager.Register(new WeaponMethodRadialDataContainer());
+            manager.Register(new WeaponMethodSpreadDataContainer());
+            manager.Register(new WeaponMethodStraightDataContainer());
+            manager.Register(new WeaponMethodDiagonalDataContainer());
+            manager.Register(new SoldierCounterDataContainer());
+            manager.Register(new WeaponMethodWaveDataContainer());
+            manager.Register(new WeaponMethodPullBallDataContainer());
+            manager.Register(new WeaponMethodCloneDataContainer());
+
+            manager.Register(new MoveFormationDataContainer());
+            manager.Register(new LocalizationDataContainer());
+            manager.Register(new AccountConfigDataContainer());
+            manager.Register(new ChargeEnemyConfigDataContainer());
+            manager.Register(new KamikazeEnemyConfigDataContainer());
+            manager.Register(new BombConfigDataContainer());
+            manager.Register(new BombDataContainer());
+            manager.Register(new DebuffDataContainer());
+            manager.Register(new EnemyImmunityDataContainer());
+            manager.Register(new ElpisRecruitConfigDataContainer());
+            manager.Register(new CombatBanterDataContainer());
+            manager.Register(new ZoneSignatureEnemyDataContainer());
+            manager.Register(new CombatBanterConfigDataContainer());
+            manager.Register(new ElpisStatConfigDataContainer());
+            manager.Register(new EnemyHomingMissileConfigDataContainer());
+            manager.Register(new EnemySpecialAttackDataContainer());
+            manager.Register(new FormationConfigDataContainer());
+            manager.Register(new FormationDataContainer());
+            manager.Register(new IdleRewardConfigDataContainer());
+            manager.Register(new PickupConfigDataContainer());
+            manager.Register(new ReviveConfigDataContainer());
+            manager.Register(new SupplySlimeConfigDataContainer());
+            manager.Register(new TerrainConfigDataContainer());
+            manager.Register(new UltimateConfigDataContainer());
+            manager.Register(new UltimateDataContainer());
+            manager.Register(new UltimateValueDataContainer());
+            manager.Register(new WaveConfigDataContainer());
+            manager.Register(new WingConfigDataContainer());
+        }
+    }
+}

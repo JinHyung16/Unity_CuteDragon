@@ -1,0 +1,307 @@
+[
+    {
+        "Id": 1,
+        "Name": "풂 물량",
+        "WaveRole": "Release",
+        "MixKind": "Mass",
+        "ShapeTypes": [
+            "Block",
+            "Wedge",
+            "InvertedWedge",
+            "Checker",
+            "Gate",
+            "Hollow",
+            "Stairs",
+            "Diamond",
+            "Columns",
+            "Split",
+            "VShape",
+            "Arrow",
+            "ZigZag"
+        ],
+        "SizeIds": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "LeftSlant",
+            "RightSlant",
+            "Converge",
+            "Zipper"
+        ],
+        "MixIds": [
+            2,
+            3,
+            4,
+            7
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "Name": "쉼 물량",
+        "WaveRole": "Rest",
+        "MixKind": "Mass",
+        "ShapeTypes": [
+            "Block",
+            "Checker",
+            "Columns",
+            "ZigZag"
+        ],
+        "SizeIds": [
+            1,
+            2,
+            4
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive"
+        ],
+        "MixIds": [
+            1,
+            7
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "Name": "조임 사수",
+        "WaveRole": "Squeeze",
+        "MixKind": "Gunner",
+        "ShapeTypes": [
+            "Block",
+            "Wedge",
+            "InvertedWedge",
+            "Checker",
+            "Gate",
+            "Hollow",
+            "Stairs",
+            "Diamond",
+            "Columns",
+            "Split",
+            "VShape",
+            "Ring",
+            "Arrow",
+            "ZigZag"
+        ],
+        "SizeIds": [
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "LeftSlant",
+            "RightSlant",
+            "Converge",
+            "Zipper"
+        ],
+        "MixIds": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "Name": "조임 물량",
+        "WaveRole": "Squeeze",
+        "MixKind": "Mass",
+        "ShapeTypes": [
+            "Block",
+            "Checker",
+            "Gate",
+            "Hollow",
+            "Columns",
+            "Split",
+            "Stairs",
+            "Diamond"
+        ],
+        "SizeIds": [
+            4,
+            5,
+            6,
+            7
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "LeftSlant",
+            "RightSlant",
+            "Converge",
+            "Zipper"
+        ],
+        "MixIds": [
+            2,
+            3,
+            4,
+            6
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "Name": "큰 무리",
+        "WaveRole": "Big",
+        "MixKind": "Mass",
+        "ShapeTypes": [
+            "Block",
+            "Wedge",
+            "InvertedWedge",
+            "Gate",
+            "Hollow",
+            "Checker",
+            "Diamond",
+            "Columns"
+        ],
+        "SizeIds": [
+            7,
+            8,
+            9
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "Converge"
+        ],
+        "MixIds": [
+            2,
+            7
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "Name": "기습 꼬리",
+        "WaveRole": "Ambush",
+        "MixKind": "Gunner",
+        "ShapeTypes": [
+            "Block",
+            "Scatter",
+            "ZigZag"
+        ],
+        "SizeIds": [
+            1,
+            2
+        ],
+        "EntryTypes": [
+            "LeftSlant",
+            "RightSlant",
+            "Converge"
+        ],
+        "MixIds": [
+            15,
+            16
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "Name": "끝 사수",
+        "WaveRole": "Final",
+        "MixKind": "Gunner",
+        "ShapeTypes": [
+            "Block",
+            "Wedge",
+            "InvertedWedge",
+            "Checker",
+            "Gate",
+            "Hollow",
+            "Stairs",
+            "Diamond",
+            "Columns",
+            "Split",
+            "VShape",
+            "Ring",
+            "Arrow",
+            "ZigZag"
+        ],
+        "SizeIds": [
+            7,
+            8,
+            9
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "LeftSlant",
+            "RightSlant",
+            "Converge",
+            "Zipper"
+        ],
+        "MixIds": [
+            8,
+            10,
+            12,
+            14
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "Name": "끝 물량",
+        "WaveRole": "Final",
+        "MixKind": "Mass",
+        "ShapeTypes": [
+            "Block",
+            "Wedge",
+            "Gate",
+            "Hollow",
+            "Diamond"
+        ],
+        "SizeIds": [
+            8,
+            9
+        ],
+        "EntryTypes": [
+            "Straight",
+            "VDive",
+            "Converge"
+        ],
+        "MixIds": [
+            2,
+            3,
+            4,
+            6
+        ],
+        "MinZone": 1,
+        "Weight": 1,
+        "FilePath": "Stage/FormationPartPoolData",
+        "FolderPath": "Stage"
+    }
+]

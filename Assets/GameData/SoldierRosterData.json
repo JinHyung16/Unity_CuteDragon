@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "EnemyType": "Tank",
+        "FilePath": "Enemy/SoldierRosterData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "EnemyType": "Gunner",
+        "FilePath": "Enemy/SoldierRosterData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "EnemyType": "Assassin",
+        "FilePath": "Enemy/SoldierRosterData",
+        "FolderPath": "Enemy"
+    }
+]

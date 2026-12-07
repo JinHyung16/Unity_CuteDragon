@@ -1,0 +1,414 @@
+{
+  "sourceLanguage": "Korean",
+  "languages": [
+    {
+      "id": "Korean",
+      "displayName": "한국어",
+      "bcp47": "ko",
+      "font": "Fonts & Materials/LilitaOne SDF"
+    },
+    {
+      "id": "English",
+      "displayName": "English",
+      "bcp47": "en",
+      "fallbackId": "Korean"
+    }
+  ],
+  "keyCodec": {
+    "kind": "translationKey",
+    "keyColumn": "TranslationKey",
+    "idColumn": "Id",
+    "separator": "_"
+  },
+  "keyCodecs": {
+    "LocalizationData": {
+      "kind": "flat",
+      "keyColumn": "LocalKey",
+      "separator": "_"
+    }
+  },
+  "naming": {
+    "translationSheetName": "",
+    "translationSheetPrefix": "",
+    "standaloneSheetName": "LocalizationData",
+    "dataRowOffset": 1
+  },
+  "gameData": {
+    "type": "json",
+    "path": "../../Assets/GameData"
+  },
+  "translations": {
+    "type": "excel",
+    "path": "../../Library/Localization_Sheet"
+  },
+  "output": {
+    "directory": "../../Assets/GameData/Localization",
+    "compression": "none",
+    "bakeFallback": true,
+    "indentJson": true,
+    "fileExtension": ".json",
+    "manifestFileName": "LocalizationManifest.json"
+  },
+  "script": {
+    "directory": "../../Assets/Scripts/Localization",
+    "namespace": "Game"
+  },
+  "targets": [
+    {
+      "table": "",
+      "sheet": "LocalizationData"
+    },
+    {
+      "table": "ElpisData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "AttackName",
+        "AttackDescription",
+        "UltimateName",
+        "UltimateDescription"
+      ]
+    },
+    {
+      "table": "DialogueData",
+      "idColumn": "Id",
+      "columns": [
+        "Text"
+      ]
+    },
+    {
+      "table": "ItemData",
+      "idColumn": "Id",
+      "columns": [
+        "UsageText",
+        "SourceText"
+      ]
+    },
+    {
+      "table": "SkillUpgradeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "SkillBreakthroughData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "SkillComboData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "MissionData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "HeadquartersProductionData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "MonsterCollectionData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "AttackDescription"
+      ]
+    },
+    {
+      "table": "ShopGachaData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "ShopPackageData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "ShopCurrencyPackData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Note"
+      ]
+    },
+    {
+      "table": "DifficultyData",
+      "idColumn": "Id",
+      "columns": [
+        "Label"
+      ]
+    },
+    {
+      "table": "CurrencyData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "SystemUnlockData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "ElpisProfileData",
+      "idColumn": "Id",
+      "columns": [
+        "FirstImpression",
+        "Deficit",
+        "Twist",
+        "ToCommander",
+        "JoinStory",
+        "Height",
+        "Birthday",
+        "Likes",
+        "Dislikes",
+        "IntroLine",
+        "IntroQuote"
+      ]
+    },
+    {
+      "table": "ElpisBondData",
+      "idColumn": "Id",
+      "columns": [
+        "Text"
+      ]
+    },
+    {
+      "table": "ElpisLineData",
+      "idColumn": "Id",
+      "columns": [
+        "Text"
+      ]
+    },
+    {
+      "table": "CombatBanterData",
+      "idColumn": "Id",
+      "columns": [
+        "Text"
+      ]
+    },
+    {
+      "table": "CombatNoticeData",
+      "idColumn": "Id",
+      "columns": [
+        "Text"
+      ]
+    },
+    {
+      "table": "StageData",
+      "idColumn": "Id",
+      "columns": [
+        "NoticeText"
+      ]
+    },
+    {
+      "table": "StagePhaseTypeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "UltimateData",
+      "idColumn": "Id",
+      "columns": [
+        "SourceName"
+      ]
+    },
+    {
+      "table": "CombatConfigData",
+      "idColumn": "Id",
+      "columns": [
+        "ExecuteSource"
+      ]
+    },
+    {
+      "table": "EnemyBulletGradeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "DungeonData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "BookmarkName"
+      ]
+    },
+    {
+      "table": "LobbyMenuData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "LegionBossData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "PickupData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "ShopCategoryData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "SkillData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "AugmentCardData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "ProjectileTypeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "ElementEnhanceData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "ElementData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "BloodlineData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "BloodlineNodeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Description"
+      ]
+    },
+    {
+      "table": "BloodlineTierData",
+      "idColumn": "Id",
+      "columns": [
+        "Title"
+      ]
+    },
+    {
+      "table": "EquipmentData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "TicketName"
+      ]
+    },
+    {
+      "table": "CoreGradeData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "CoreEffectData",
+      "idColumn": "Id",
+      "columns": [
+        "Description"
+      ]
+    },
+    {
+      "table": "CoreSetEffectData",
+      "idColumn": "Id",
+      "columns": [
+        "Description"
+      ]
+    },
+    {
+      "table": "CoreSubEffectData",
+      "idColumn": "Id",
+      "columns": [
+        "Description"
+      ]
+    },
+    {
+      "table": "CoreSetData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "ZoneData",
+      "idColumn": "Id",
+      "columns": [
+        "Name"
+      ]
+    },
+    {
+      "table": "ExclusiveWeaponData",
+      "idColumn": "Id",
+      "columns": [
+        "Name",
+        "Story"
+      ]
+    }
+  ]
+}

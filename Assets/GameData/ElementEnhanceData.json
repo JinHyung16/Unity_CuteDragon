@@ -1,0 +1,58 @@
+[
+    {
+        "Id": 1,
+        "ElementType": "Fire",
+        "Name": "불",
+        "IconPath": "UIIcon/ui_element_enhance_fire",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "ElementType": "Water",
+        "Name": "물",
+        "IconPath": "UIIcon/ui_element_enhance_water",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "ElementType": "Grass",
+        "Name": "풀",
+        "IconPath": "UIIcon/ui_element_enhance_grass",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "ElementType": "Earth",
+        "Name": "땅",
+        "IconPath": "UIIcon/ui_element_enhance_earth",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "ElementType": "Lightning",
+        "Name": "번개",
+        "IconPath": "UIIcon/ui_element_enhance_lightning",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "ElementType": "Dark",
+        "Name": "어둠",
+        "IconPath": "UIIcon/ui_element_enhance_dark",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "ElementType": "Light",
+        "Name": "빛",
+        "IconPath": "UIIcon/ui_element_enhance_light",
+        "FilePath": "Growth/ElementEnhanceData",
+        "FolderPath": "Growth"
+    }
+]

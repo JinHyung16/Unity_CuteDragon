@@ -1,0 +1,15 @@
+[
+    {
+        "Id": 2,
+        "Name": "폭풍 날개",
+        "Count": null,
+        "Speed": 1300,
+        "Distance": 900,
+        "ReturnSeconds": 4,
+        "Radius": 35,
+        "CrossGap": 200,
+        "TurnSpeed": 0,
+        "FilePath": "Weapon/Method/Skill/StormWing",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

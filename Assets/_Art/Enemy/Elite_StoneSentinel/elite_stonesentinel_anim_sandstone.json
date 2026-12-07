@@ -1,0 +1,22 @@
+{
+ "cell": 256,
+ "frames": 4,
+ "fps": 8,
+ "states": [
+  {
+   "name": "idle",
+   "row": 0,
+   "loop": true
+  },
+  {
+   "name": "shoot",
+   "row": 1,
+   "loop": false
+  },
+  {
+   "name": "dash",
+   "row": 2,
+   "loop": false
+  }
+ ]
+}

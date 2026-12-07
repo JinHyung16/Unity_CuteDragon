@@ -1,0 +1,1397 @@
+[
+    {
+        "Id": 1,
+        "SkillUpgradeId": 1,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 150,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 15,
+        "SkillUpgradeId": 11,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 21,
+        "SkillUpgradeId": 16,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 165,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 28,
+        "SkillUpgradeId": 21,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 150,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 36,
+        "SkillUpgradeId": 26,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 43,
+        "SkillUpgradeId": 31,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 50,
+        "SkillUpgradeId": 36,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 57,
+        "SkillUpgradeId": 41,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 64,
+        "SkillUpgradeId": 46,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 71,
+        "SkillUpgradeId": 51,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 78,
+        "SkillUpgradeId": 56,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 85,
+        "SkillUpgradeId": 61,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 91,
+        "SkillUpgradeId": 66,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 150,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 98,
+        "SkillUpgradeId": 71,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 135,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 101,
+        "SkillUpgradeId": 81,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 130,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 102,
+        "SkillUpgradeId": 81,
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 2,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 105,
+        "SkillUpgradeId": 91,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 130,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 106,
+        "SkillUpgradeId": 91,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.2,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2000,
+        "SkillUpgradeId": 1000,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2001,
+        "SkillUpgradeId": 1001,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2002,
+        "SkillUpgradeId": 1002,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2003,
+        "SkillUpgradeId": 1002,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2004,
+        "SkillUpgradeId": 1003,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2005,
+        "SkillUpgradeId": 1004,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2006,
+        "SkillUpgradeId": 1005,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2007,
+        "SkillUpgradeId": 1005,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2008,
+        "SkillUpgradeId": 1006,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2009,
+        "SkillUpgradeId": 1007,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2010,
+        "SkillUpgradeId": 1008,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2011,
+        "SkillUpgradeId": 1008,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2012,
+        "SkillUpgradeId": 1009,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2013,
+        "SkillUpgradeId": 1010,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2014,
+        "SkillUpgradeId": 1011,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2015,
+        "SkillUpgradeId": 1011,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2016,
+        "SkillUpgradeId": 1012,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2017,
+        "SkillUpgradeId": 1013,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2018,
+        "SkillUpgradeId": 1014,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2019,
+        "SkillUpgradeId": 1014,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2020,
+        "SkillUpgradeId": 1015,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2021,
+        "SkillUpgradeId": 1016,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2022,
+        "SkillUpgradeId": 1017,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2023,
+        "SkillUpgradeId": 1017,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2024,
+        "SkillUpgradeId": 1018,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2025,
+        "SkillUpgradeId": 1019,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2026,
+        "SkillUpgradeId": 1020,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2027,
+        "SkillUpgradeId": 1020,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2028,
+        "SkillUpgradeId": 1021,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2029,
+        "SkillUpgradeId": 1022,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2030,
+        "SkillUpgradeId": 1023,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2031,
+        "SkillUpgradeId": 1023,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2032,
+        "SkillUpgradeId": 1024,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2033,
+        "SkillUpgradeId": 1025,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2034,
+        "SkillUpgradeId": 1026,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2035,
+        "SkillUpgradeId": 1026,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2036,
+        "SkillUpgradeId": 1027,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2038,
+        "SkillUpgradeId": 1029,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2039,
+        "SkillUpgradeId": 1029,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2040,
+        "SkillUpgradeId": 1030,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2041,
+        "SkillUpgradeId": 1031,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2042,
+        "SkillUpgradeId": 1032,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2043,
+        "SkillUpgradeId": 1032,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2044,
+        "SkillUpgradeId": 1033,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2045,
+        "SkillUpgradeId": 1034,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2046,
+        "SkillUpgradeId": 1035,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2047,
+        "SkillUpgradeId": 1035,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2048,
+        "SkillUpgradeId": 1036,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2049,
+        "SkillUpgradeId": 1037,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2050,
+        "SkillUpgradeId": 1038,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2051,
+        "SkillUpgradeId": 1038,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2052,
+        "SkillUpgradeId": 1039,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2053,
+        "SkillUpgradeId": 1040,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2054,
+        "SkillUpgradeId": 1041,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2055,
+        "SkillUpgradeId": 1041,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2056,
+        "SkillUpgradeId": 1042,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2057,
+        "SkillUpgradeId": 1043,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2058,
+        "SkillUpgradeId": 1044,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2059,
+        "SkillUpgradeId": 1044,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2060,
+        "SkillUpgradeId": 1045,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 115,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2061,
+        "SkillUpgradeId": 1046,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.85,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2062,
+        "SkillUpgradeId": 1047,
+        "AugmentValueType": "CriticalChance",
+        "ValueOperationType": "Add",
+        "Value": 0.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2063,
+        "SkillUpgradeId": 1047,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2064,
+        "SkillUpgradeId": 1,
+        "AugmentValueType": "LifeScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2065,
+        "SkillUpgradeId": 11,
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2066,
+        "SkillUpgradeId": 16,
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2067,
+        "SkillUpgradeId": 21,
+        "AugmentValueType": "Width",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2068,
+        "SkillUpgradeId": 26,
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.25,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2069,
+        "SkillUpgradeId": 31,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.25,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2070,
+        "SkillUpgradeId": 36,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2071,
+        "SkillUpgradeId": 41,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2072,
+        "SkillUpgradeId": 46,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2074,
+        "SkillUpgradeId": 56,
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2075,
+        "SkillUpgradeId": 61,
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.6,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2076,
+        "SkillUpgradeId": 66,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2077,
+        "SkillUpgradeId": 71,
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.2,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2078,
+        "SkillUpgradeId": 1048,
+        "AugmentValueType": "LifeScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2079,
+        "SkillUpgradeId": 1049,
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2080,
+        "SkillUpgradeId": 1050,
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2081,
+        "SkillUpgradeId": 1051,
+        "AugmentValueType": "Width",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2082,
+        "SkillUpgradeId": 1052,
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.25,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2083,
+        "SkillUpgradeId": 1053,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.25,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2084,
+        "SkillUpgradeId": 1054,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2085,
+        "SkillUpgradeId": 1055,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2086,
+        "SkillUpgradeId": 1056,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2088,
+        "SkillUpgradeId": 1058,
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2089,
+        "SkillUpgradeId": 1059,
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.6,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2090,
+        "SkillUpgradeId": 1060,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2091,
+        "SkillUpgradeId": 1061,
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.2,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2092,
+        "SkillUpgradeId": 1062,
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2093,
+        "SkillUpgradeId": 1063,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.2,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2094,
+        "SkillUpgradeId": 1064,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2095,
+        "SkillUpgradeId": 1065,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2096,
+        "SkillUpgradeId": 1066,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2097,
+        "SkillUpgradeId": 1067,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2098,
+        "SkillUpgradeId": 1068,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2099,
+        "SkillUpgradeId": 1069,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2100,
+        "SkillUpgradeId": 1070,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2101,
+        "SkillUpgradeId": 1071,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2102,
+        "SkillUpgradeId": 1072,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2103,
+        "SkillUpgradeId": 1073,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2104,
+        "SkillUpgradeId": 1074,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2105,
+        "SkillUpgradeId": 1075,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2106,
+        "SkillUpgradeId": 1076,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2107,
+        "SkillUpgradeId": 1077,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2108,
+        "SkillUpgradeId": 1078,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2109,
+        "SkillUpgradeId": 1079,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2110,
+        "SkillUpgradeId": 1080,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2111,
+        "SkillUpgradeId": 1081,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2112,
+        "SkillUpgradeId": 1082,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2114,
+        "SkillUpgradeId": 1084,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2115,
+        "SkillUpgradeId": 1085,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2116,
+        "SkillUpgradeId": 1086,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2117,
+        "SkillUpgradeId": 1087,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2118,
+        "SkillUpgradeId": 1088,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2119,
+        "SkillUpgradeId": 1089,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2120,
+        "SkillUpgradeId": 1090,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2121,
+        "SkillUpgradeId": 1091,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2122,
+        "SkillUpgradeId": 1092,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2123,
+        "SkillUpgradeId": 1093,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2124,
+        "SkillUpgradeId": 1094,
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 110,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2125,
+        "SkillUpgradeId": 1095,
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Multiply",
+        "Value": 0.95,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2126,
+        "SkillUpgradeId": 1096,
+        "AugmentValueType": "LifeScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2127,
+        "SkillUpgradeId": 1097,
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2128,
+        "SkillUpgradeId": 1098,
+        "AugmentValueType": "AreaScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2129,
+        "SkillUpgradeId": 1099,
+        "AugmentValueType": "Width",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2130,
+        "SkillUpgradeId": 1100,
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2131,
+        "SkillUpgradeId": 1101,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2132,
+        "SkillUpgradeId": 1102,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2133,
+        "SkillUpgradeId": 1103,
+        "AugmentValueType": "Seconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2134,
+        "SkillUpgradeId": 1104,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2136,
+        "SkillUpgradeId": 1106,
+        "AugmentValueType": "Arc",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2137,
+        "SkillUpgradeId": 1107,
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2138,
+        "SkillUpgradeId": 1108,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2139,
+        "SkillUpgradeId": 1109,
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2140,
+        "SkillUpgradeId": 1110,
+        "AugmentValueType": "Arc",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2141,
+        "SkillUpgradeId": 1111,
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.1,
+        "FilePath": "Augment/SkillUpgradeValueData",
+        "FolderPath": "Augment"
+    }
+]

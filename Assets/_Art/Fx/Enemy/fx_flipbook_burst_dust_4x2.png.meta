@@ -1,0 +1,514 @@
+fileFormatVersion: 2
+guid: ffd654fbc1277b54094b8fc6f06788ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2746591477361493016
+    second: fx_flipbook_burst_dust_4x2_0
+  - first:
+      213: 8536894568875446312
+    second: fx_flipbook_burst_dust_4x2_1
+  - first:
+      213: -7105703493157123823
+    second: fx_flipbook_burst_dust_4x2_2
+  - first:
+      213: 6465692220855179834
+    second: fx_flipbook_burst_dust_4x2_3
+  - first:
+      213: 4640182230738497262
+    second: fx_flipbook_burst_dust_4x2_4
+  - first:
+      213: -6531663459947190261
+    second: fx_flipbook_burst_dust_4x2_5
+  - first:
+      213: 7236671234467045913
+    second: fx_flipbook_burst_dust_4x2_6
+  - first:
+      213: -7144735115817325956
+    second: fx_flipbook_burst_dust_4x2_7
+  - first:
+      213: 5898349414155039891
+    second: fx_flipbook_burst_dust_4x2_8
+  - first:
+      213: 3403784912315732325
+    second: fx_flipbook_burst_dust_4x2_9
+  - first:
+      213: 5440120400658276849
+    second: fx_flipbook_burst_dust_4x2_10
+  - first:
+      213: -505487207895751071
+    second: fx_flipbook_burst_dust_4x2_11
+  - first:
+      213: 8002602062275762451
+    second: fx_flipbook_burst_dust_4x2_12
+  - first:
+      213: 7808632598526772743
+    second: fx_flipbook_burst_dust_4x2_13
+  - first:
+      213: -5339485587453926628
+    second: fx_flipbook_burst_dust_4x2_14
+  - first:
+      213: -2985609632850705057
+    second: fx_flipbook_burst_dust_4x2_15
+  - first:
+      213: -4440686705840515821
+    second: fx_flipbook_burst_dust_4x2_16
+  - first:
+      213: 7658533850794580030
+    second: fx_flipbook_burst_dust_4x2_17
+  - first:
+      213: -4189035981967151436
+    second: fx_flipbook_burst_dust_4x2_18
+  - first:
+      213: -2204416979294666381
+    second: fx_flipbook_burst_dust_4x2_19
+  - first:
+      213: -5552933380670797729
+    second: fx_flipbook_burst_dust_4x2_20
+  - first:
+      213: 7229130295801496172
+    second: fx_flipbook_burst_dust_4x2_21
+  - first:
+      213: -7661107174686917317
+    second: fx_flipbook_burst_dust_4x2_22
+  - first:
+      213: 8997680876280531890
+    second: fx_flipbook_burst_dust_4x2_23
+  - first:
+      213: -2470876764970762497
+    second: fx_flipbook_burst_dust_4x2_24
+  - first:
+      213: 7743057967621328648
+    second: fx_flipbook_burst_dust_4x2_25
+  - first:
+      213: -1210453973524509429
+    second: fx_flipbook_burst_dust_4x2_26
+  - first:
+      213: -3991446804189787289
+    second: fx_flipbook_burst_dust_4x2_27
+  - first:
+      213: 4492870518471243266
+    second: fx_flipbook_burst_dust_4x2_28
+  - first:
+      213: -9181059358585185796
+    second: fx_flipbook_burst_dust_4x2_29
+  - first:
+      213: -5812829561633222600
+    second: fx_flipbook_burst_dust_4x2_30
+  - first:
+      213: -6025879970024358423
+    second: fx_flipbook_burst_dust_4x2_31
+  - first:
+      213: -7604112480046367722
+    second: fx_flipbook_burst_dust_4x2_32
+  - first:
+      213: 5942819241250453329
+    second: fx_flipbook_burst_dust_4x2_33
+  - first:
+      213: -4462965381005574598
+    second: fx_flipbook_burst_dust_4x2_34
+  - first:
+      213: 404771221938386285
+    second: fx_flipbook_burst_dust_4x2_35
+  - first:
+      213: -4668928432600729145
+    second: fx_flipbook_burst_dust_4x2_36
+  - first:
+      213: 3862371101439580992
+    second: fx_flipbook_burst_dust_4x2_37
+  - first:
+      213: -4080089582537281259
+    second: fx_flipbook_burst_dust_4x2_38
+  - first:
+      213: -2929818721718818370
+    second: fx_flipbook_burst_dust_4x2_39
+  - first:
+      213: 9095538848043302932
+    second: fx_flipbook_burst_dust_4x2_40
+  - first:
+      213: -4976977065894512460
+    second: fx_flipbook_burst_dust_4x2_41
+  - first:
+      213: -5568631526674098943
+    second: fx_flipbook_burst_dust_4x2_42
+  - first:
+      213: -6475658887998370175
+    second: fx_flipbook_burst_dust_4x2_43
+  - first:
+      213: 1898851073501427115
+    second: fx_flipbook_burst_dust_4x2_44
+  - first:
+      213: -8567853369767938714
+    second: fx_flipbook_burst_dust_4x2_45
+  - first:
+      213: -5069309184658563635
+    second: fx_flipbook_burst_dust_4x2_46
+  - first:
+      213: -1060848796135092670
+    second: fx_flipbook_burst_dust_4x2_47
+  - first:
+      213: -4557690113340846086
+    second: fx_flipbook_burst_dust_4x2_48
+  - first:
+      213: 4695597548123128781
+    second: fx_flipbook_burst_dust_4x2_49
+  - first:
+      213: -4780956496909721647
+    second: fx_flipbook_burst_dust_4x2_50
+  - first:
+      213: -184927262396310543
+    second: fx_flipbook_burst_dust_4x2_51
+  - first:
+      213: -8842650332719714765
+    second: fx_flipbook_burst_dust_4x2_52
+  - first:
+      213: 8141688201702780875
+    second: fx_flipbook_burst_dust_4x2_53
+  - first:
+      213: -6428001964675732041
+    second: fx_flipbook_burst_dust_4x2_54
+  - first:
+      213: -7498236863874356942
+    second: fx_flipbook_burst_dust_4x2_55
+  - first:
+      213: 3010337051983821672
+    second: fx_flipbook_burst_dust_4x2_56
+  - first:
+      213: 7574950054054621458
+    second: fx_flipbook_burst_dust_4x2_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8144f37856add1620800000000000000
+      internalID: 2746591477361493016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82058c64164297670800000000000000
+      internalID: 8536894568875446312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1190e131258736d90800000000000000
+      internalID: -7105703493157123823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a541371d0cab950800000000000000
+      internalID: 6465692220855179834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee6f34772d356040800000000000000
+      internalID: 4640182230738497262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08e27d70beda55a0800000000000000
+      internalID: -6531663459947190261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91222be6522dd6460800000000000000
+      internalID: 7236671234467045913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_dust_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ae27f344dc8dc90800000000000000
+      internalID: -7144735115817325956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flipbook_burst_dust_4x2_0: 2746591477361493016
+      fx_flipbook_burst_dust_4x2_1: 8536894568875446312
+      fx_flipbook_burst_dust_4x2_2: -7105703493157123823
+      fx_flipbook_burst_dust_4x2_3: 6465692220855179834
+      fx_flipbook_burst_dust_4x2_4: 4640182230738497262
+      fx_flipbook_burst_dust_4x2_5: -6531663459947190261
+      fx_flipbook_burst_dust_4x2_6: 7236671234467045913
+      fx_flipbook_burst_dust_4x2_7: -7144735115817325956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: b9dea842143d23a4a89fac8ff030c0a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3635373066750603372
+    second: fx_flipbook_shadow_poof_4x2_0
+  - first:
+      213: 7668544092587698245
+    second: fx_flipbook_shadow_poof_4x2_1
+  - first:
+      213: -4461745622226504090
+    second: fx_flipbook_shadow_poof_4x2_2
+  - first:
+      213: -4516416672387463580
+    second: fx_flipbook_shadow_poof_4x2_3
+  - first:
+      213: -3195638620635675920
+    second: fx_flipbook_shadow_poof_4x2_4
+  - first:
+      213: 5102048373468754252
+    second: fx_flipbook_shadow_poof_4x2_5
+  - first:
+      213: -9054681660504049739
+    second: fx_flipbook_shadow_poof_4x2_6
+  - first:
+      213: -7619566974360529835
+    second: fx_flipbook_shadow_poof_4x2_7
+  - first:
+      213: 2405350524356417372
+    second: fx_flipbook_shadow_poof_4x2_8
+  - first:
+      213: -4754297883552492722
+    second: fx_flipbook_shadow_poof_4x2_9
+  - first:
+      213: 7831857661120363995
+    second: fx_flipbook_shadow_poof_4x2_10
+  - first:
+      213: 2597500302721007106
+    second: fx_flipbook_shadow_poof_4x2_11
+  - first:
+      213: -2705246103378247209
+    second: fx_flipbook_shadow_poof_4x2_12
+  - first:
+      213: 6639134889984904838
+    second: fx_flipbook_shadow_poof_4x2_13
+  - first:
+      213: -1697404933740043765
+    second: fx_flipbook_shadow_poof_4x2_14
+  - first:
+      213: 5784740793467356838
+    second: fx_flipbook_shadow_poof_4x2_15
+  - first:
+      213: -4797849984705689119
+    second: fx_flipbook_shadow_poof_4x2_16
+  - first:
+      213: -3610289405395055635
+    second: fx_flipbook_shadow_poof_4x2_17
+  - first:
+      213: 7782373518978426565
+    second: fx_flipbook_shadow_poof_4x2_18
+  - first:
+      213: -6168429373502908923
+    second: fx_flipbook_shadow_poof_4x2_19
+  - first:
+      213: -1075545154546531134
+    second: fx_flipbook_shadow_poof_4x2_20
+  - first:
+      213: 6385694927020756213
+    second: fx_flipbook_shadow_poof_4x2_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 334
+        width: 98
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6031bd0b80737230800000000000000
+      internalID: 3635373066750603372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 301
+        width: 178
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5482c17f8342c6a60800000000000000
+      internalID: 7668544092587698245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 277
+        width: 222
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666f805fef1b412c0800000000000000
+      internalID: -4461745622226504090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 313
+        width: 101
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46681b827f67251c0800000000000000
+      internalID: -4516416672387463580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 385
+        width: 109
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2cd721b9fc6a3d0800000000000000
+      internalID: -3195638620635675920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 278
+        width: 147
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41f67fb6fd1ec640800000000000000
+      internalID: 5102048373468754252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 63
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b77967e00f475280800000000000000
+      internalID: -9054681660504049739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 137
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55451fef43cd14690800000000000000
+      internalID: -7619566974360529835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 84
+        width: 75
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57509cce85816120800000000000000
+      internalID: 2405350524356417372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 140
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e435676a347550eb0800000000000000
+      internalID: -4754297883552492722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 145
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd308e3c0950bc60800000000000000
+      internalID: 7831857661120363995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 151
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eb7af53cc2c0420800000000000000
+      internalID: 2597500302721007106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 83
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d141228009057ad0800000000000000
+      internalID: -2705246103378247209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 94
+        width: 60
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec37db102f22c50800000000000000
+      internalID: 6639134889984904838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 94
+        width: 51
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02ed6cb43b9178e0800000000000000
+      internalID: -1697404933740043765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 101
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a645505a17874050800000000000000
+      internalID: 5784740793467356838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 108
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e90108ebdc9a6db0800000000000000
+      internalID: -4797849984705689119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 108
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb4217f9eca5edc0800000000000000
+      internalID: -3610289405395055635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 31
+        width: 75
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6ad149b7b800c60800000000000000
+      internalID: 7782373518978426565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 47
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5061642aa26556aa0800000000000000
+      internalID: -6168429373502908923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 58
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c48c536165e211f0800000000000000
+      internalID: -1075545154546531134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_shadow_poof_4x2_21
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 68
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc061904bb8e9850800000000000000
+      internalID: 6385694927020756213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

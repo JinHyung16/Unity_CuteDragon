@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 71c43511e7f655b49ade435d58379019
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5720844071327079051
+    second: fx_flipbook_burst_flame_4x4_0
+  - first:
+      213: -8385679483459585672
+    second: fx_flipbook_burst_flame_4x4_1
+  - first:
+      213: 5249467966164915058
+    second: fx_flipbook_burst_flame_4x4_2
+  - first:
+      213: 5406506477678036058
+    second: fx_flipbook_burst_flame_4x4_3
+  - first:
+      213: 2667700020537928087
+    second: fx_flipbook_burst_flame_4x4_4
+  - first:
+      213: -3827461793349399346
+    second: fx_flipbook_burst_flame_4x4_5
+  - first:
+      213: -653607856178270465
+    second: fx_flipbook_burst_flame_4x4_6
+  - first:
+      213: -6222036855136358598
+    second: fx_flipbook_burst_flame_4x4_7
+  - first:
+      213: -3713427941601202709
+    second: fx_flipbook_burst_flame_4x4_8
+  - first:
+      213: 2116825539545590739
+    second: fx_flipbook_burst_flame_4x4_9
+  - first:
+      213: -8259492892376047305
+    second: fx_flipbook_burst_flame_4x4_10
+  - first:
+      213: -7515736659356000314
+    second: fx_flipbook_burst_flame_4x4_11
+  - first:
+      213: 7445330800619140530
+    second: fx_flipbook_burst_flame_4x4_12
+  - first:
+      213: 587623649010275895
+    second: fx_flipbook_burst_flame_4x4_13
+  - first:
+      213: -8202837484394961380
+    second: fx_flipbook_burst_flame_4x4_14
+  - first:
+      213: 4429640894026472796
+    second: fx_flipbook_burst_flame_4x4_15
+  - first:
+      213: 6001299774773236221
+    second: fx_flipbook_burst_flame_4x4_16
+  - first:
+      213: -2841402354031969869
+    second: fx_flipbook_burst_flame_4x4_17
+  - first:
+      213: 6083604484194505928
+    second: fx_flipbook_burst_flame_4x4_18
+  - first:
+      213: 120593914334182462
+    second: fx_flipbook_burst_flame_4x4_19
+  - first:
+      213: -3603086149373736435
+    second: fx_flipbook_burst_flame_4x4_20
+  - first:
+      213: 1988938657485831985
+    second: fx_flipbook_burst_flame_4x4_21
+  - first:
+      213: -3381739263052077979
+    second: fx_flipbook_burst_flame_4x4_22
+  - first:
+      213: 6738707864410576443
+    second: fx_flipbook_burst_flame_4x4_23
+  - first:
+      213: -2378948521618653302
+    second: fx_flipbook_burst_flame_4x4_24
+  - first:
+      213: -4529137922070316208
+    second: fx_flipbook_burst_flame_4x4_25
+  - first:
+      213: -3233992330910120008
+    second: fx_flipbook_burst_flame_4x4_26
+  - first:
+      213: -6712662050760621445
+    second: fx_flipbook_burst_flame_4x4_27
+  - first:
+      213: 1849412466266109835
+    second: fx_flipbook_burst_flame_4x4_28
+  - first:
+      213: 5452059590255389006
+    second: fx_flipbook_burst_flame_4x4_29
+  - first:
+      213: -1264267230044799392
+    second: fx_flipbook_burst_flame_4x4_30
+  - first:
+      213: 4848964499805789430
+    second: fx_flipbook_burst_flame_4x4_31
+  - first:
+      213: -1116775531302815688
+    second: fx_flipbook_burst_flame_4x4_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 401
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5756621a0aa7b90b0800000000000000
+      internalID: -5720844071327079051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 401
+        width: 112
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8793c1460f410ab80800000000000000
+      internalID: -8385679483459585672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 391
+        width: 113
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2735d076d4bd9d840800000000000000
+      internalID: 5249467966164915058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 387
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5409dd1ff4c70b40800000000000000
+      internalID: 5406506477678036058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 260
+        width: 110
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799277bd803950520800000000000000
+      internalID: 2667700020537928087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 232
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc870817cf12eac0800000000000000
+      internalID: -3827461793349399346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 260
+        width: 108
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffee6162e1bede6f0800000000000000
+      internalID: -653607856178270465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 237
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f653e2272e6a9a0800000000000000
+      internalID: -6222036855136358598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 260
+        width: 111
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beda9d136f0477cc0800000000000000
+      internalID: -3713427941601202709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 239
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbe610ec99706d10800000000000000
+      internalID: 2116825539545590739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 244
+        width: 111
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731ef0d99f2606d80800000000000000
+      internalID: -8259492892376047305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 132
+        width: 112
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf54b1145db2b790800000000000000
+      internalID: -7515736659356000314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 227
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5bd268ae0235760800000000000000
+      internalID: 7445330800619140530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 131
+        width: 111
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73650ec6898a72800800000000000000
+      internalID: 587623649010275895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 230
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c162168b4caa92e80800000000000000
+      internalID: -8202837484394961380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 131
+        width: 111
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dddf28cee397d30800000000000000
+      internalID: 4429640894026472796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 204
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df19df15956e84350800000000000000
+      internalID: 6001299774773236221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 162
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b937f70d9f4198d0800000000000000
+      internalID: -2841402354031969869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 142
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4136acb0e4d6450800000000000000
+      internalID: 6083604484194505928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 184
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c76f1b68f6ca100800000000000000
+      internalID: 120593914334182462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 135
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ac273bc344ffdc0800000000000000
+      internalID: -3603086149373736435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 39
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f3c7fcb212a9b10800000000000000
+      internalID: 1988938657485831985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_22
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 7
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5642ac6be06a111d0800000000000000
+      internalID: -3381739263052077979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 55
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36d2577913b48d50800000000000000
+      internalID: 6738707864410576443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_24
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 56
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fbafd7ce64cfed0800000000000000
+      internalID: -2378948521618653302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_25
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 39
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b7f386e054521c0800000000000000
+      internalID: -4529137922070316208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_26
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 35
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7c3c50c1d8e13d0800000000000000
+      internalID: -3233992330910120008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_27
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 27
+        width: 72
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b720b271e65d7d2a0800000000000000
+      internalID: -6712662050760621445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_28
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 58
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8778f6e6de6aa910800000000000000
+      internalID: 1849412466266109835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_29
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 47
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e492f63af4b99ab40800000000000000
+      internalID: 5452059590255389006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_30
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 43
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e330417ab647ee0800000000000000
+      internalID: -1264267230044799392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_31
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 46
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc576b858bfa4340800000000000000
+      internalID: 4848964499805789430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_flame_4x4_32
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 43
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838f8da329a6080f0800000000000000
+      internalID: -1116775531302815688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flipbook_burst_flame_4x4_0: -5720844071327079051
+      fx_flipbook_burst_flame_4x4_1: -8385679483459585672
+      fx_flipbook_burst_flame_4x4_10: -8259492892376047305
+      fx_flipbook_burst_flame_4x4_11: -7515736659356000314
+      fx_flipbook_burst_flame_4x4_12: 7445330800619140530
+      fx_flipbook_burst_flame_4x4_13: 587623649010275895
+      fx_flipbook_burst_flame_4x4_14: -8202837484394961380
+      fx_flipbook_burst_flame_4x4_15: 4429640894026472796
+      fx_flipbook_burst_flame_4x4_16: 6001299774773236221
+      fx_flipbook_burst_flame_4x4_17: -2841402354031969869
+      fx_flipbook_burst_flame_4x4_18: 6083604484194505928
+      fx_flipbook_burst_flame_4x4_19: 120593914334182462
+      fx_flipbook_burst_flame_4x4_2: 5249467966164915058
+      fx_flipbook_burst_flame_4x4_20: -3603086149373736435
+      fx_flipbook_burst_flame_4x4_21: 1988938657485831985
+      fx_flipbook_burst_flame_4x4_22: -3381739263052077979
+      fx_flipbook_burst_flame_4x4_23: 6738707864410576443
+      fx_flipbook_burst_flame_4x4_24: -2378948521618653302
+      fx_flipbook_burst_flame_4x4_25: -4529137922070316208
+      fx_flipbook_burst_flame_4x4_26: -3233992330910120008
+      fx_flipbook_burst_flame_4x4_27: -6712662050760621445
+      fx_flipbook_burst_flame_4x4_28: 1849412466266109835
+      fx_flipbook_burst_flame_4x4_29: 5452059590255389006
+      fx_flipbook_burst_flame_4x4_3: 5406506477678036058
+      fx_flipbook_burst_flame_4x4_30: -1264267230044799392
+      fx_flipbook_burst_flame_4x4_31: 4848964499805789430
+      fx_flipbook_burst_flame_4x4_32: -1116775531302815688
+      fx_flipbook_burst_flame_4x4_4: 2667700020537928087
+      fx_flipbook_burst_flame_4x4_5: -3827461793349399346
+      fx_flipbook_burst_flame_4x4_6: -653607856178270465
+      fx_flipbook_burst_flame_4x4_7: -6222036855136358598
+      fx_flipbook_burst_flame_4x4_8: -3713427941601202709
+      fx_flipbook_burst_flame_4x4_9: 2116825539545590739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,35 @@
+[
+    {
+        "Id": 5,
+        "Name": "얼음 분열 조각",
+        "Count": null,
+        "Speed": 900,
+        "FragmentLifeSeconds": 0.4,
+        "Radius": 8,
+        "FragmentEnabled": true,
+        "FilePath": "Weapon/Method/Skill/Module/FrostShard",
+        "FolderPath": "Weapon/Method/Skill/Module"
+    },
+    {
+        "Id": 7,
+        "Name": "분신 폭발",
+        "Count": null,
+        "Speed": 900,
+        "FragmentLifeSeconds": 0.5,
+        "Radius": 8,
+        "FragmentEnabled": true,
+        "FilePath": "Weapon/Method/Skill/Module/ShadowCloneBurst",
+        "FolderPath": "Weapon/Method/Skill/Module"
+    },
+    {
+        "Id": 6,
+        "Name": "작은 가시",
+        "Count": null,
+        "Speed": 1000,
+        "FragmentLifeSeconds": 0.35,
+        "Radius": 6,
+        "FragmentEnabled": true,
+        "FilePath": "Weapon/Method/Skill/Module/ThornShard",
+        "FolderPath": "Weapon/Method/Skill/Module"
+    }
+]

@@ -1,0 +1,35 @@
+[
+    {
+        "Id": 1,
+        "SystemUnlockType": "WingProduction",
+        "CurrencyType": "Wing",
+        "ProductionSeconds": 28800,
+        "ProductionAmount": 30,
+        "Name": "날개 생산",
+        "IconPath": "UIIcon/ui_icon_energy_feather",
+        "FilePath": "Lobby/HeadquartersProductionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 2,
+        "SystemUnlockType": "GoldProduction",
+        "CurrencyType": "Gold",
+        "ProductionSeconds": 28800,
+        "ProductionAmount": 2000,
+        "Name": "골드 생산",
+        "IconPath": "UIIcon/ui_icon_gold",
+        "FilePath": "Lobby/HeadquartersProductionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 3,
+        "SystemUnlockType": "RedDiamondProduction",
+        "CurrencyType": "Diamond",
+        "ProductionSeconds": 28800,
+        "ProductionAmount": 10,
+        "Name": "레드다이아 생산",
+        "IconPath": "UIIcon/ui_icon_crystal",
+        "FilePath": "Lobby/HeadquartersProductionData",
+        "FolderPath": "Lobby"
+    }
+]

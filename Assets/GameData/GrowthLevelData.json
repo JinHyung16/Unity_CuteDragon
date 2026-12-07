@@ -1,0 +1,1297 @@
+[
+    {
+        "Id": 1,
+        "Cost": 150,
+        "Bonus": 0,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "Cost": 250,
+        "Bonus": 0.08,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "Cost": 350,
+        "Bonus": 0.17,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "Cost": 1200,
+        "Bonus": 0.26,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "Cost": 1200,
+        "Bonus": 0.59,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "Cost": 1200,
+        "Bonus": 1,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "Cost": 1300,
+        "Bonus": 1.52,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 8,
+        "Cost": 1400,
+        "Bonus": 2.18,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "Cost": 1500,
+        "Bonus": 2.9,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 10,
+        "Cost": 18975,
+        "Bonus": 3.6,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 11,
+        "Cost": 19400,
+        "Bonus": 0.4648,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 12,
+        "Cost": 19800,
+        "Bonus": 0.5218,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 13,
+        "Cost": 20100,
+        "Bonus": 0.581,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 14,
+        "Cost": 20500,
+        "Bonus": 0.6426,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 15,
+        "Cost": 21300,
+        "Bonus": 0.7065,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 16,
+        "Cost": 22000,
+        "Bonus": 0.7729,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 17,
+        "Cost": 23100,
+        "Bonus": 0.8419,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 18,
+        "Cost": 24400,
+        "Bonus": 0.9135,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 19,
+        "Cost": 25800,
+        "Bonus": 0.988,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 20,
+        "Cost": 27400,
+        "Bonus": 1.0653,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 21,
+        "Cost": 29100,
+        "Bonus": 1.1457,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 22,
+        "Cost": 30900,
+        "Bonus": 1.2292,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 23,
+        "Cost": 32800,
+        "Bonus": 1.3159,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 24,
+        "Cost": 34900,
+        "Bonus": 1.4061,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 25,
+        "Cost": 37100,
+        "Bonus": 1.4997,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 26,
+        "Cost": 38800,
+        "Bonus": 1.597,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 27,
+        "Cost": 40500,
+        "Bonus": 1.698,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 28,
+        "Cost": 42400,
+        "Bonus": 1.803,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 29,
+        "Cost": 44300,
+        "Bonus": 1.9121,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 30,
+        "Cost": 47100,
+        "Bonus": 2.0254,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 31,
+        "Cost": 50000,
+        "Bonus": 2.1431,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 32,
+        "Cost": 53100,
+        "Bonus": 2.2654,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 33,
+        "Cost": 56400,
+        "Bonus": 2.3925,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 34,
+        "Cost": 59900,
+        "Bonus": 2.5245,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 35,
+        "Cost": 63600,
+        "Bonus": 2.6616,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 36,
+        "Cost": 67600,
+        "Bonus": 2.8041,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 37,
+        "Cost": 71800,
+        "Bonus": 2.9521,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 38,
+        "Cost": 76200,
+        "Bonus": 3.1059,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 39,
+        "Cost": 80900,
+        "Bonus": 3.2657,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 40,
+        "Cost": 85900,
+        "Bonus": 3.4316,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 41,
+        "Cost": 89800,
+        "Bonus": 3.6041,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 42,
+        "Cost": 93900,
+        "Bonus": 3.7832,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 43,
+        "Cost": 98100,
+        "Bonus": 3.9694,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 44,
+        "Cost": 103000,
+        "Bonus": 4.1627,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 45,
+        "Cost": 107000,
+        "Bonus": 4.3636,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 46,
+        "Cost": 112000,
+        "Bonus": 4.5723,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 47,
+        "Cost": 117000,
+        "Bonus": 4.7892,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 48,
+        "Cost": 122000,
+        "Bonus": 5.0144,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 49,
+        "Cost": 128000,
+        "Bonus": 5.2485,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 50,
+        "Cost": 136000,
+        "Bonus": 5.4916,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 51,
+        "Cost": 144000,
+        "Bonus": 5.7442,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 52,
+        "Cost": 152000,
+        "Bonus": 6.0066,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 53,
+        "Cost": 160000,
+        "Bonus": 6.2793,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 54,
+        "Cost": 168000,
+        "Bonus": 6.5625,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 55,
+        "Cost": 175000,
+        "Bonus": 6.8568,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 56,
+        "Cost": 182000,
+        "Bonus": 7.1625,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 57,
+        "Cost": 189000,
+        "Bonus": 7.4801,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 58,
+        "Cost": 195000,
+        "Bonus": 7.8101,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 59,
+        "Cost": 200000,
+        "Bonus": 8.1529,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 60,
+        "Cost": 205000,
+        "Bonus": 8.509,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 61,
+        "Cost": 206000,
+        "Bonus": 8.7448,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 62,
+        "Cost": 207000,
+        "Bonus": 8.9865,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 63,
+        "Cost": 208000,
+        "Bonus": 9.2341,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 64,
+        "Cost": 209000,
+        "Bonus": 9.4879,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 65,
+        "Cost": 210000,
+        "Bonus": 9.748,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 66,
+        "Cost": 211000,
+        "Bonus": 10.0145,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 67,
+        "Cost": 212000,
+        "Bonus": 10.2876,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 68,
+        "Cost": 213000,
+        "Bonus": 10.5675,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 69,
+        "Cost": 214000,
+        "Bonus": 10.8543,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 70,
+        "Cost": 217000,
+        "Bonus": 11.1483,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 71,
+        "Cost": 221000,
+        "Bonus": 11.4495,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 72,
+        "Cost": 225000,
+        "Bonus": 11.7583,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 73,
+        "Cost": 231000,
+        "Bonus": 12.0746,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 74,
+        "Cost": 236000,
+        "Bonus": 12.3988,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 75,
+        "Cost": 242000,
+        "Bonus": 12.7311,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 76,
+        "Cost": 247000,
+        "Bonus": 13.0716,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 77,
+        "Cost": 252000,
+        "Bonus": 13.4205,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 78,
+        "Cost": 256000,
+        "Bonus": 13.7781,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 79,
+        "Cost": 259000,
+        "Bonus": 14.1445,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 80,
+        "Cost": 262000,
+        "Bonus": 14.5201,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 81,
+        "Cost": 264000,
+        "Bonus": 14.9049,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 82,
+        "Cost": 265000,
+        "Bonus": 15.2993,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 83,
+        "Cost": 266000,
+        "Bonus": 15.7035,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 84,
+        "Cost": 267000,
+        "Bonus": 16.1177,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 85,
+        "Cost": 269000,
+        "Bonus": 16.5422,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 86,
+        "Cost": 272000,
+        "Bonus": 16.9772,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 87,
+        "Cost": 277000,
+        "Bonus": 17.423,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 88,
+        "Cost": 283000,
+        "Bonus": 17.8798,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 89,
+        "Cost": 291000,
+        "Bonus": 18.348,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 90,
+        "Cost": 300000,
+        "Bonus": 18.8277,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 91,
+        "Cost": 311000,
+        "Bonus": 19.3194,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 92,
+        "Cost": 324000,
+        "Bonus": 19.8233,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 93,
+        "Cost": 338000,
+        "Bonus": 20.3396,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 94,
+        "Cost": 355000,
+        "Bonus": 20.8688,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 95,
+        "Cost": 373000,
+        "Bonus": 21.4111,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 96,
+        "Cost": 391000,
+        "Bonus": 21.9668,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 97,
+        "Cost": 409000,
+        "Bonus": 22.5363,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 98,
+        "Cost": 426000,
+        "Bonus": 23.1199,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 99,
+        "Cost": 443000,
+        "Bonus": 23.718,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 100,
+        "Cost": 460000,
+        "Bonus": 24.331,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 101,
+        "Cost": 475000,
+        "Bonus": 24.9591,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 102,
+        "Cost": 489000,
+        "Bonus": 25.6028,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 103,
+        "Cost": 503000,
+        "Bonus": 26.2625,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 104,
+        "Cost": 515000,
+        "Bonus": 26.9385,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 105,
+        "Cost": 526000,
+        "Bonus": 27.6313,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 106,
+        "Cost": 536000,
+        "Bonus": 28.3413,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 107,
+        "Cost": 545000,
+        "Bonus": 29.0688,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 108,
+        "Cost": 554000,
+        "Bonus": 29.8145,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 109,
+        "Cost": 561000,
+        "Bonus": 30.5786,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 110,
+        "Cost": 568000,
+        "Bonus": 31.3616,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 111,
+        "Cost": 574000,
+        "Bonus": 32.1641,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 112,
+        "Cost": 579000,
+        "Bonus": 32.9865,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 113,
+        "Cost": 583000,
+        "Bonus": 33.8292,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 114,
+        "Cost": 586000,
+        "Bonus": 34.6929,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 115,
+        "Cost": 589000,
+        "Bonus": 35.578,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 116,
+        "Cost": 591000,
+        "Bonus": 36.485,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 117,
+        "Cost": 593000,
+        "Bonus": 37.4145,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 118,
+        "Cost": 595000,
+        "Bonus": 38.3671,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 119,
+        "Cost": 597000,
+        "Bonus": 39.3433,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 120,
+        "Cost": 599000,
+        "Bonus": 40.3437,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 121,
+        "Cost": 601000,
+        "Bonus": 40.9799,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 122,
+        "Cost": 603000,
+        "Bonus": 41.6259,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 123,
+        "Cost": 605000,
+        "Bonus": 42.2819,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 124,
+        "Cost": 607000,
+        "Bonus": 42.9479,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 125,
+        "Cost": 609000,
+        "Bonus": 43.6242,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 126,
+        "Cost": 611000,
+        "Bonus": 44.3109,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 127,
+        "Cost": 613000,
+        "Bonus": 45.0082,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 128,
+        "Cost": 615000,
+        "Bonus": 45.7162,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 129,
+        "Cost": 631000,
+        "Bonus": 46.4351,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 130,
+        "Cost": 653000,
+        "Bonus": 47.1651,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 131,
+        "Cost": 676000,
+        "Bonus": 47.9063,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 132,
+        "Cost": 702000,
+        "Bonus": 48.6589,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 133,
+        "Cost": 729000,
+        "Bonus": 49.4231,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 134,
+        "Cost": 760000,
+        "Bonus": 50.199,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 135,
+        "Cost": 793000,
+        "Bonus": 50.9869,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 136,
+        "Cost": 829000,
+        "Bonus": 51.7869,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 137,
+        "Cost": 869000,
+        "Bonus": 52.5992,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 138,
+        "Cost": 912000,
+        "Bonus": 53.4241,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 139,
+        "Cost": 931000,
+        "Bonus": 54.2616,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 140,
+        "Cost": 951000,
+        "Bonus": 55.112,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 141,
+        "Cost": 971000,
+        "Bonus": 55.9755,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 142,
+        "Cost": 991000,
+        "Bonus": 56.8523,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 143,
+        "Cost": 1012000,
+        "Bonus": 57.7425,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 144,
+        "Cost": 1033000,
+        "Bonus": 58.6465,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 145,
+        "Cost": 1054000,
+        "Bonus": 59.5644,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 146,
+        "Cost": 1076000,
+        "Bonus": 60.4964,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 147,
+        "Cost": 1099000,
+        "Bonus": 61.4428,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 148,
+        "Cost": 1121000,
+        "Bonus": 62.4037,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 149,
+        "Cost": 1145000,
+        "Bonus": 63.3794,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 150,
+        "Cost": 1168000,
+        "Bonus": 64.3701,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 151,
+        "Cost": 1193000,
+        "Bonus": 65.376,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 152,
+        "Cost": 1217000,
+        "Bonus": 66.3975,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 153,
+        "Cost": 1242000,
+        "Bonus": 67.4346,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 154,
+        "Cost": 1269000,
+        "Bonus": 68.4878,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 155,
+        "Cost": 1297000,
+        "Bonus": 69.5571,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 156,
+        "Cost": 1327000,
+        "Bonus": 70.6429,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 157,
+        "Cost": 1359000,
+        "Bonus": 71.7454,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 158,
+        "Cost": 1393000,
+        "Bonus": 72.8648,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 159,
+        "Cost": 1429000,
+        "Bonus": 74.0015,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 160,
+        "Cost": 1466000,
+        "Bonus": 75.1557,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 161,
+        "Cost": 1506000,
+        "Bonus": 76.3276,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 162,
+        "Cost": 1548000,
+        "Bonus": 77.5176,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 163,
+        "Cost": 1593000,
+        "Bonus": 78.7259,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 164,
+        "Cost": 1640000,
+        "Bonus": 79.9528,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 165,
+        "Cost": 1688000,
+        "Bonus": 81.1985,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 166,
+        "Cost": 1737000,
+        "Bonus": 82.4635,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 167,
+        "Cost": 1787000,
+        "Bonus": 83.7479,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 168,
+        "Cost": 1838000,
+        "Bonus": 85.052,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 169,
+        "Cost": 1890000,
+        "Bonus": 86.3762,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 170,
+        "Cost": 1944000,
+        "Bonus": 87.7208,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 171,
+        "Cost": 1999000,
+        "Bonus": 89.0861,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 172,
+        "Cost": 2055000,
+        "Bonus": 90.4725,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 173,
+        "Cost": 2112000,
+        "Bonus": 91.8801,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 174,
+        "Cost": 2171000,
+        "Bonus": 93.3094,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 175,
+        "Cost": 2231000,
+        "Bonus": 94.7607,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 176,
+        "Cost": 2292000,
+        "Bonus": 96.2343,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 177,
+        "Cost": 2353000,
+        "Bonus": 97.7307,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 178,
+        "Cost": 2413000,
+        "Bonus": 99.25,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 179,
+        "Cost": 2473000,
+        "Bonus": 100.7927,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 180,
+        "Cost": 2528000,
+        "Bonus": 102.3592,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 181,
+        "Cost": 2560000,
+        "Bonus": 103.9498,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 182,
+        "Cost": 2591000,
+        "Bonus": 105.5649,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 183,
+        "Cost": 2622000,
+        "Bonus": 107.2048,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 184,
+        "Cost": 2653000,
+        "Bonus": 108.87,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 185,
+        "Cost": 2682000,
+        "Bonus": 110.5608,
+        "FilePath": "Growth/GrowthLevelData",
+        "FolderPath": "Growth"
+    }
+]

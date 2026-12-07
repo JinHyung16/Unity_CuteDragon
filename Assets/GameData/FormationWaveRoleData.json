@@ -1,0 +1,92 @@
+[
+    {
+        "Id": 1,
+        "PhaseNumber": 1,
+        "WaveRole": "Release",
+        "MixKindOnOddStage": "Mass",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "PhaseNumber": 2,
+        "WaveRole": "Squeeze",
+        "MixKindOnOddStage": "Gunner",
+        "MixKindOnEvenStage": "Gunner",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "PhaseNumber": 3,
+        "WaveRole": "Release",
+        "MixKindOnOddStage": "Mass",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "PhaseNumber": 4,
+        "WaveRole": "Big",
+        "MixKindOnOddStage": "Mass",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "PhaseNumber": 5,
+        "WaveRole": "Rest",
+        "MixKindOnOddStage": "Mass",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "PhaseNumber": 6,
+        "WaveRole": "Squeeze",
+        "MixKindOnOddStage": "Gunner",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "PhaseNumber": 7,
+        "WaveRole": "Squeeze",
+        "MixKindOnOddStage": "Gunner",
+        "MixKindOnEvenStage": "Gunner",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "PhaseNumber": 8,
+        "WaveRole": "Big",
+        "MixKindOnOddStage": "Mass",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 9,
+        "PhaseNumber": 9,
+        "WaveRole": "Ambush",
+        "MixKindOnOddStage": "Gunner",
+        "MixKindOnEvenStage": "Gunner",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 10,
+        "PhaseNumber": 10,
+        "WaveRole": "Final",
+        "MixKindOnOddStage": "Gunner",
+        "MixKindOnEvenStage": "Mass",
+        "FilePath": "Stage/FormationWaveRoleData",
+        "FolderPath": "Stage"
+    }
+]

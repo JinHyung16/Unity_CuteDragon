@@ -1,0 +1,25 @@
+[
+    {
+        "Id": 1,
+        "StunRepeatSeconds": 2,
+        "EffectTickSeconds": 0.5,
+        "SplitShotArc": 45,
+        "BurstSeconds": 0.32,
+        "BurstScaleCurve": [
+            0.55,
+            1.08,
+            1.12,
+            1.06,
+            1,
+            0.96,
+            0.86,
+            0.6,
+            0
+        ],
+        "WetSpreadRadius": 220,
+        "TrailClearRadius": 168,
+        "SkillCooldownReductionMax": 0.6,
+        "FilePath": "Skill/SkillConfigData",
+        "FolderPath": "Skill"
+    }
+]

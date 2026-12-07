@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "Level": 1,
+        "RequiredPullCount": 0,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 2,
+        "Level": 2,
+        "RequiredPullCount": 10,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 3,
+        "Level": 3,
+        "RequiredPullCount": 30,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 4,
+        "Level": 4,
+        "RequiredPullCount": 60,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 5,
+        "Level": 5,
+        "RequiredPullCount": 100,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 6,
+        "Level": 6,
+        "RequiredPullCount": 150,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 7,
+        "Level": 7,
+        "RequiredPullCount": 220,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 8,
+        "Level": 8,
+        "RequiredPullCount": 300,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 9,
+        "Level": 9,
+        "RequiredPullCount": 400,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 10,
+        "Level": 10,
+        "RequiredPullCount": 520,
+        "FilePath": "Shop/ShopGachaLevelData",
+        "FolderPath": "Shop"
+    }
+]

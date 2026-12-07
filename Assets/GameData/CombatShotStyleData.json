@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "PulseAmplitude": 0.07,
+        "PulseRate": 9,
+        "SkillPulseAmplitude": 0.08,
+        "SkillPulseRate": 8,
+        "SkillPulsePhasePerPixel": 0.05,
+        "MineRingRadiusFraction": 1.2,
+        "MineRingBurstFraction": 0.22,
+        "MineRingRadiusMinimum": 120,
+        "BoltSpritePath": "Weapons/spirit_shot_blue_capsule_small",
+        "BoltMinimumHeight": 64,
+        "BoltBodyForward": 0,
+        "BoltBodyLengthFraction": 0.906,
+        "BoltWidthScale": 1,
+        "FilePath": "ClientScriptableObjectData/CombatShotStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

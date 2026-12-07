@@ -1,0 +1,33 @@
+[
+    {
+        "Id": 1,
+        "Name": "전투 공통 설정",
+        "PlayerEdgeMargin": 16,
+        "MainShotRadius": 11,
+        "ChainRange": 130,
+        "ExecuteSource": "처형",
+        "SpawnMargin": 44,
+        "ChartPlayerContactRadius": 16,
+        "VerticalAimLerp": 0.25,
+        "ArtGammaAlphaMatchEnabled": 1,
+        "ArtGammaAlphaBackgroundLuminance": 0.09,
+        "PlayerShotDamageBase": 7,
+        "PlayerShotDamageGrowthPerStage": 0.0248,
+        "PlayerBodyDamageMultiplier": 1,
+        "PlayerBeamDamageMultiplier": 4,
+        "PlayerApostleDamageMultiplier": 1.5,
+        "PlayerHitInvulnerableSeconds": 1,
+        "AllyFragmentFadeSeconds": 0.2,
+        "NearestBelowMargin": 40,
+        "NearestBelowPenalty": 9,
+        "BattleEdgeMargin": 110,
+        "DragMoveMultiplierX": 1,
+        "HitFlashVisualPath": "Weapon/Visual/Skill/Module/HitFlash",
+        "DamageDisplayScale": 1,
+        "RunLevelDisplayGrowth": 1.3,
+        "PurifyHitPenalty": 9,
+        "PurifyMissPenalty": 0.5,
+        "FilePath": "Combat/CombatConfigData",
+        "FolderPath": "Combat"
+    }
+]

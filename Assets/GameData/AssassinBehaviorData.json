@@ -1,0 +1,35 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "AssassinShooter",
+        "SpeedMultiplier": 1,
+        "ShiftStartPathFraction": 0,
+        "ShiftEndPathFraction": 0,
+        "ShiftSpeedMultiplier": 1,
+        "Fires": true,
+        "FilePath": "Enemy/AssassinBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "AssassinRammer",
+        "SpeedMultiplier": 1.6,
+        "ShiftStartPathFraction": 0,
+        "ShiftEndPathFraction": 0,
+        "ShiftSpeedMultiplier": 1,
+        "Fires": false,
+        "FilePath": "Enemy/AssassinBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "AssassinShifter",
+        "SpeedMultiplier": 0.7,
+        "ShiftStartPathFraction": 0.4,
+        "ShiftEndPathFraction": 0.7,
+        "ShiftSpeedMultiplier": 1.8,
+        "Fires": false,
+        "FilePath": "Enemy/AssassinBehaviorData",
+        "FolderPath": "Enemy"
+    }
+]

@@ -1,0 +1,551 @@
+[
+    {
+        "Id": 7,
+        "SkillBreakthroughType": "LightningCandyShock",
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Set",
+        "Value": 0.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 8,
+        "SkillBreakthroughType": "LightningCandyWideBounce",
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 10,
+        "SkillBreakthroughType": "CuttingWindSeries",
+        "AugmentValueType": "Amount",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 11,
+        "SkillBreakthroughType": "CuttingWindBigBlade",
+        "AugmentValueType": "AreaScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 15,
+        "SkillBreakthroughType": "DragonClawDouble",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 20,
+        "SkillBreakthroughType": "FireballGiant",
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 21,
+        "SkillBreakthroughType": "FireballBigExplosion",
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 23,
+        "SkillBreakthroughType": "FrostBreathTwinShot",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 24,
+        "SkillBreakthroughType": "FrostBreathBigShatter",
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 25,
+        "SkillBreakthroughType": "FrostBreathBounce",
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 27,
+        "SkillBreakthroughType": "LaserBeamTwin",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 29,
+        "SkillBreakthroughType": "LaserBeamLongRange",
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 32,
+        "SkillBreakthroughType": "LifeDrainTwoVines",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 34,
+        "SkillBreakthroughType": "LifeDrainThornVine",
+        "AugmentValueType": "SlowSeconds",
+        "ValueOperationType": "Set",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 36,
+        "SkillBreakthroughType": "LifeDrainEndlessVine",
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Set",
+        "Value": 3000,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 64,
+        "SkillBreakthroughType": "LifeDrainEndlessVine",
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 37,
+        "SkillBreakthroughType": "LightningDouble",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 38,
+        "SkillBreakthroughType": "LightningShock",
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Set",
+        "Value": 0.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 41,
+        "SkillBreakthroughType": "ShadowReleaseCount",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 42,
+        "SkillBreakthroughType": "ShadowReleaseBarrage",
+        "AugmentValueType": "Amount",
+        "ValueOperationType": "Add",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 43,
+        "SkillBreakthroughType": "ShadowReleaseShadowGuard",
+        "AugmentValueType": "MaxHp",
+        "ValueOperationType": "Set",
+        "Value": 0.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 45,
+        "SkillBreakthroughType": "ShadowReleaseHardClone",
+        "AugmentValueType": "MaxHp",
+        "ValueOperationType": "Set",
+        "Value": 0.8,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 46,
+        "SkillBreakthroughType": "TailSpinWideFan",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Add",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 47,
+        "SkillBreakthroughType": "TailSpinFastBurst",
+        "AugmentValueType": "StackCap",
+        "ValueOperationType": "Set",
+        "Value": 7,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 52,
+        "SkillBreakthroughType": "TidalWaveBigWave",
+        "AugmentValueType": "AreaScale",
+        "ValueOperationType": "Multiply",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 55,
+        "SkillBreakthroughType": "TidalWaveLeviathan",
+        "AugmentValueType": "AreaScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 56,
+        "SkillBreakthroughType": "TornadoTwin",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 60,
+        "SkillBreakthroughType": "WishPearlCount",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 61,
+        "SkillBreakthroughType": "WishPearlRange",
+        "AugmentValueType": "Range",
+        "ValueOperationType": "Multiply",
+        "Value": 1.3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 62,
+        "SkillBreakthroughType": "WishPearlCountFour",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 4,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 63,
+        "SkillBreakthroughType": "WishPearlEndless",
+        "AugmentValueType": "Interval",
+        "ValueOperationType": "Set",
+        "Value": 0,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 65,
+        "SkillBreakthroughType": "WishPearlBig",
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 66,
+        "SkillBreakthroughType": "WishPearlBig",
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 160,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 72,
+        "SkillBreakthroughType": "GoldShowerBounce",
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Set",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 73,
+        "SkillBreakthroughType": "GoldShowerIngot",
+        "AugmentValueType": "Chance",
+        "ValueOperationType": "Set",
+        "Value": 0.15,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 74,
+        "SkillBreakthroughType": "GoldShowerIngot",
+        "AugmentValueType": "BurstRatio",
+        "ValueOperationType": "Set",
+        "Value": 400,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 75,
+        "SkillBreakthroughType": "GoldShowerIngot",
+        "AugmentValueType": "BurstRadius",
+        "ValueOperationType": "Set",
+        "Value": 120,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 76,
+        "SkillBreakthroughType": "GoldShowerJackpot",
+        "AugmentValueType": "GoldGain",
+        "ValueOperationType": "Set",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 77,
+        "SkillBreakthroughType": "GoldShowerFirework",
+        "AugmentValueType": "BurstRadius",
+        "ValueOperationType": "Set",
+        "Value": 80,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 78,
+        "SkillBreakthroughType": "GoldShowerFirework",
+        "AugmentValueType": "BurstRatio",
+        "ValueOperationType": "Set",
+        "Value": 30,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 86,
+        "SkillBreakthroughType": "ApprovalStampRepeat",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 88,
+        "SkillBreakthroughType": "ApprovalStampBig",
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.6,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 89,
+        "SkillBreakthroughType": "ApprovalStampWall",
+        "AugmentValueType": "HoldSeconds",
+        "ValueOperationType": "Set",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 92,
+        "SkillBreakthroughType": "CuttingWindSeries",
+        "AugmentValueType": "Ratio",
+        "ValueOperationType": "Multiply",
+        "Value": 61,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 93,
+        "SkillBreakthroughType": "GoldShowerRain",
+        "AugmentValueType": "Chance",
+        "ValueOperationType": "Set",
+        "Value": 0.3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 94,
+        "SkillBreakthroughType": "BabyDragonChainRam",
+        "AugmentValueType": "TurnSpeed",
+        "ValueOperationType": "Multiply",
+        "Value": 1.6,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 95,
+        "SkillBreakthroughType": "BabyDragonChainRam",
+        "AugmentValueType": "ProjectileSpeed",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 96,
+        "SkillBreakthroughType": "BabyDragonKnockback",
+        "AugmentValueType": "LifeScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 97,
+        "SkillBreakthroughType": "BabyDragonKnockback",
+        "AugmentValueType": "MaxCount",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 98,
+        "SkillBreakthroughType": "CuttingWindIceBreak",
+        "AugmentValueType": "Bounce",
+        "ValueOperationType": "Add",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 99,
+        "SkillBreakthroughType": "DragonClawFrenzy",
+        "AugmentValueType": "AreaScale",
+        "ValueOperationType": "Multiply",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 100,
+        "SkillBreakthroughType": "LaserBeamAnnihilationCannon",
+        "AugmentValueType": "BodyScale",
+        "ValueOperationType": "Multiply",
+        "Value": 1.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 101,
+        "SkillBreakthroughType": "LaserBeamAnnihilationCannon",
+        "AugmentValueType": "DamageBonus",
+        "ValueOperationType": "Multiply",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 102,
+        "SkillBreakthroughType": "LaserBeamAnnihilationCannon",
+        "AugmentValueType": "StackCap",
+        "ValueOperationType": "Multiply",
+        "Value": 2,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 103,
+        "SkillBreakthroughType": "LightningFocus",
+        "AugmentValueType": "Count",
+        "ValueOperationType": "Set",
+        "Value": 3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 104,
+        "SkillBreakthroughType": "TornadoPoisonLeaf",
+        "AugmentValueType": "ProjectileSpeed",
+        "ValueOperationType": "Multiply",
+        "Value": 1.6,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 105,
+        "SkillBreakthroughType": "TornadoTwin",
+        "AugmentValueType": "Arc",
+        "ValueOperationType": "Set",
+        "Value": 0.9,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 106,
+        "SkillBreakthroughType": "ApprovalStampKnockback",
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Set",
+        "Value": 1,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 107,
+        "SkillBreakthroughType": "ApprovalStampFinal",
+        "AugmentValueType": "Radius",
+        "ValueOperationType": "Multiply",
+        "Value": 1.92,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 108,
+        "SkillBreakthroughType": "ApprovalStampFinal",
+        "AugmentValueType": "StunSeconds",
+        "ValueOperationType": "Set",
+        "Value": 0.5,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 109,
+        "SkillBreakthroughType": "ApprovalStampFinal",
+        "AugmentValueType": "DamageBonus",
+        "ValueOperationType": "Add",
+        "Value": 0.3,
+        "FilePath": "Augment/SkillBreakthroughValueData",
+        "FolderPath": "Augment"
+    }
+]

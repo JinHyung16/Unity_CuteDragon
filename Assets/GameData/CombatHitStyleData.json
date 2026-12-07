@@ -1,0 +1,24 @@
+[
+    {
+        "Id": 1,
+        "VignetteColorRgba": "#ff1414ff",
+        "VignettePeak": 0.45,
+        "VignetteSeconds": 0.2,
+        "VignetteInner": 0.6,
+        "BlinkPeriod": 0.12,
+        "BlinkAlpha": 0.3,
+        "ShakeSeconds": 0.22,
+        "ShakeAmplitude": 10,
+        "ShakeCycles": 3,
+        "VibrationMilliseconds": 40,
+        "VibrationAmplitude": 180,
+        "ShieldAlphaMin": 0.45,
+        "ShieldAlphaMax": 0.65,
+        "ShieldBreathSeconds": 1.6,
+        "ShieldBreakFlashSeconds": 0.2,
+        "ShieldPopFromScale": 0.8,
+        "ShieldPopSeconds": 0.2,
+        "FilePath": "ClientScriptableObjectData/CombatHitStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

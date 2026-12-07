@@ -1,0 +1,56 @@
+[
+    {
+        "Id": 1,
+        "NodeType": "Battle",
+        "WaveCount": 1,
+        "Name": "교전",
+        "EliteCount": 0,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 14,
+        "NodeType": "Meteor",
+        "WaveCount": 0,
+        "Name": "운석 지대",
+        "EliteCount": 0,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 15,
+        "NodeType": "Charge",
+        "WaveCount": 0,
+        "Name": "돌격 떼",
+        "EliteCount": 0,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "NodeType": "EliteDivision",
+        "WaveCount": 1,
+        "Name": "정예 사단장",
+        "EliteCount": 2,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 16,
+        "NodeType": "BossDivision",
+        "WaveCount": 0,
+        "Name": "수호신 사단장",
+        "EliteCount": 0,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 12,
+        "NodeType": "Legion",
+        "WaveCount": 0,
+        "Name": "군단장",
+        "EliteCount": 0,
+        "FilePath": "Stage/StagePhaseTypeData",
+        "FolderPath": "Stage"
+    }
+]

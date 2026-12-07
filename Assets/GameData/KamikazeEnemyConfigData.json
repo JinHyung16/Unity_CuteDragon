@@ -1,0 +1,16 @@
+[
+    {
+        "Id": 1,
+        "Name": "폭발형 병사",
+        "FirstStageId": 12,
+        "FirstWaveNumber": 2,
+        "WaveShareRatio": 0.1,
+        "BurstDelaySeconds": 0.4,
+        "BurstScale": 1.3,
+        "BulletSpeed": 300,
+        "BulletMaxCatchScreenY": 0.5,
+        "BurstVisualPath": "Weapon/Visual/Enemy/BombBurst",
+        "FilePath": "Enemy/KamikazeEnemyConfigData",
+        "FolderPath": "Enemy"
+    }
+]

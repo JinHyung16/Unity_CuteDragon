@@ -1,0 +1,458 @@
+[
+    {
+        "Id": 1,
+        "CoreEffectType": "AttackPercent",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "공격력 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "CoreEffectType": "AttackSpeed",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "공격 속도 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "CoreEffectType": "CriticalChance",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "치명타 확률 +{v}%p",
+        "MinValues": [
+            0,
+            0.3,
+            0.5,
+            0.8,
+            1.2,
+            1.6
+        ],
+        "MaxValues": [
+            0,
+            0.6,
+            1,
+            1.5,
+            2,
+            3
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "CoreEffectType": "CriticalDamage",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "치명타 피해 +{v}%",
+        "MinValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "MaxValues": [
+            0,
+            4,
+            6,
+            8,
+            12,
+            16
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "CoreEffectType": "EliteBossDamage",
+        "MinCoreGradeType": "Rare",
+        "Description": "사단장, 군단장에게 주는 피해 +{v}%",
+        "MinValues": [
+            0,
+            0,
+            2,
+            3,
+            4,
+            6
+        ],
+        "MaxValues": [
+            0,
+            0,
+            4,
+            6,
+            8,
+            12
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "CoreEffectType": "NormalEnemyDamage",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "병사에게 주는 피해 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "CoreEffectType": "SkillDamage",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "스킬 피해 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 8,
+        "CoreEffectType": "SkillCooldown",
+        "MinCoreGradeType": "Rare",
+        "Description": "스킬 쿨타임 -{v}%",
+        "MinValues": [
+            0,
+            0,
+            1,
+            1.5,
+            2,
+            3
+        ],
+        "MaxValues": [
+            0,
+            0,
+            2,
+            3,
+            4,
+            5
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "CoreEffectType": "SkillArea",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "스킬 범위 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 10,
+        "CoreEffectType": "SkillDuration",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "스킬 지속 시간 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 11,
+        "CoreEffectType": "SkillCountChance",
+        "MinCoreGradeType": "Epic",
+        "Description": "탄 개수가 늘어나는 스킬이 {v}% 확률로 하나 더 나간다",
+        "MinValues": [
+            0,
+            0,
+            0,
+            3,
+            4,
+            5
+        ],
+        "MaxValues": [
+            0,
+            0,
+            0,
+            6,
+            8,
+            10
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 12,
+        "CoreEffectType": "MaxHealthPercent",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "최대 체력 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 13,
+        "CoreEffectType": "HealAmount",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "체력 회복량 +{v}%",
+        "MinValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "MaxValues": [
+            0,
+            4,
+            6,
+            8,
+            12,
+            16
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 14,
+        "CoreEffectType": "DamageReduction",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "받는 피해 -{v}%",
+        "MinValues": [
+            0,
+            0.5,
+            0.8,
+            1,
+            1.5,
+            2
+        ],
+        "MaxValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 15,
+        "CoreEffectType": "HitInvincibleSeconds",
+        "MinCoreGradeType": "Epic",
+        "Description": "맞은 뒤 무적 시간 +{v}초",
+        "MinValues": [
+            0,
+            0,
+            0,
+            0.1,
+            0.15,
+            0.2
+        ],
+        "MaxValues": [
+            0,
+            0,
+            0,
+            0.2,
+            0.3,
+            0.4
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 16,
+        "CoreEffectType": "GoldGain",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "골드 획득 +{v}%",
+        "MinValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "MaxValues": [
+            0,
+            4,
+            6,
+            8,
+            12,
+            16
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 18,
+        "CoreEffectType": "UltimateCharge",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "필살기 충전 속도 +{v}%",
+        "MinValues": [
+            0,
+            1,
+            1.5,
+            2,
+            3,
+            4
+        ],
+        "MaxValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 19,
+        "CoreEffectType": "HealingCoreAmount",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "회복 코어 회복량 +{v}%",
+        "MinValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "MaxValues": [
+            0,
+            4,
+            6,
+            8,
+            12,
+            16
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 20,
+        "CoreEffectType": "HealingCoreDropChance",
+        "MinCoreGradeType": "Uncommon",
+        "Description": "회복 코어 확률 +{v}%",
+        "MinValues": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8
+        ],
+        "MaxValues": [
+            0,
+            4,
+            6,
+            8,
+            12,
+            16
+        ],
+        "FilePath": "Growth/CoreSubEffectData",
+        "FolderPath": "Growth"
+    }
+]

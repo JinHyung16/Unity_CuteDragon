@@ -1,0 +1,50 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "TankFormation",
+        "RollSideSpeedScreen": 0,
+        "RollDownSpeedMultiplier": 0,
+        "TremorSecondsMin": 0,
+        "TremorSecondsMax": 0,
+        "DashBodyWidthsMin": 0,
+        "DashBodyWidthsMax": 0,
+        "DashSeconds": 0,
+        "FirstHitStart": 1,
+        "RepeatMinSeconds": 0,
+        "RepeatMaxSeconds": 0,
+        "FilePath": "Enemy/TankBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "TankRoll",
+        "RollSideSpeedScreen": 0.5,
+        "RollDownSpeedMultiplier": 1.5,
+        "TremorSecondsMin": 0,
+        "TremorSecondsMax": 0,
+        "DashBodyWidthsMin": 0,
+        "DashBodyWidthsMax": 0,
+        "DashSeconds": 0,
+        "FirstHitStart": 1,
+        "RepeatMinSeconds": 1.8,
+        "RepeatMaxSeconds": 2.4,
+        "FilePath": "Enemy/TankBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "TankAccelerate",
+        "RollSideSpeedScreen": 0,
+        "RollDownSpeedMultiplier": 0,
+        "TremorSecondsMin": 0.3,
+        "TremorSecondsMax": 0.9,
+        "DashBodyWidthsMin": 3,
+        "DashBodyWidthsMax": 8,
+        "DashSeconds": 0.35,
+        "FirstHitStart": 1,
+        "RepeatMinSeconds": 1.8,
+        "RepeatMaxSeconds": 2.4,
+        "FilePath": "Enemy/TankBehaviorData",
+        "FolderPath": "Enemy"
+    }
+]

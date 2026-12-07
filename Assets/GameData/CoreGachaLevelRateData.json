@@ -1,0 +1,402 @@
+[
+    {
+        "Id": 1,
+        "Level": 1,
+        "CoreGradeType": "Common",
+        "Rate": 69,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 2,
+        "Level": 1,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 3,
+        "Level": 1,
+        "CoreGradeType": "Rare",
+        "Rate": 5,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 4,
+        "Level": 1,
+        "CoreGradeType": "Epic",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 5,
+        "Level": 1,
+        "CoreGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 6,
+        "Level": 2,
+        "CoreGradeType": "Common",
+        "Rate": 67.75,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 7,
+        "Level": 2,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 8,
+        "Level": 2,
+        "CoreGradeType": "Rare",
+        "Rate": 6.25,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 9,
+        "Level": 2,
+        "CoreGradeType": "Epic",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 10,
+        "Level": 2,
+        "CoreGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 11,
+        "Level": 3,
+        "CoreGradeType": "Common",
+        "Rate": 65.6,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 12,
+        "Level": 3,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 13,
+        "Level": 3,
+        "CoreGradeType": "Rare",
+        "Rate": 7.5,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 14,
+        "Level": 3,
+        "CoreGradeType": "Epic",
+        "Rate": 0.9,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 15,
+        "Level": 3,
+        "CoreGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 16,
+        "Level": 4,
+        "CoreGradeType": "Common",
+        "Rate": 63.9,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 17,
+        "Level": 4,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 18,
+        "Level": 4,
+        "CoreGradeType": "Rare",
+        "Rate": 8.75,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 19,
+        "Level": 4,
+        "CoreGradeType": "Epic",
+        "Rate": 1.35,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 20,
+        "Level": 4,
+        "CoreGradeType": "Legendary",
+        "Rate": 0,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 21,
+        "Level": 5,
+        "CoreGradeType": "Common",
+        "Rate": 62,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 22,
+        "Level": 5,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 23,
+        "Level": 5,
+        "CoreGradeType": "Rare",
+        "Rate": 10,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 24,
+        "Level": 5,
+        "CoreGradeType": "Epic",
+        "Rate": 1.8,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 25,
+        "Level": 5,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.2,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 26,
+        "Level": 6,
+        "CoreGradeType": "Common",
+        "Rate": 60.6,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 27,
+        "Level": 6,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 28,
+        "Level": 6,
+        "CoreGradeType": "Rare",
+        "Rate": 11,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 29,
+        "Level": 6,
+        "CoreGradeType": "Epic",
+        "Rate": 2.16,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 30,
+        "Level": 6,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.24,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 31,
+        "Level": 7,
+        "CoreGradeType": "Common",
+        "Rate": 59.2,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 32,
+        "Level": 7,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 33,
+        "Level": 7,
+        "CoreGradeType": "Rare",
+        "Rate": 12,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 34,
+        "Level": 7,
+        "CoreGradeType": "Epic",
+        "Rate": 2.52,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 35,
+        "Level": 7,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.28,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 36,
+        "Level": 8,
+        "CoreGradeType": "Common",
+        "Rate": 57.8,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 37,
+        "Level": 8,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 38,
+        "Level": 8,
+        "CoreGradeType": "Rare",
+        "Rate": 13,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 39,
+        "Level": 8,
+        "CoreGradeType": "Epic",
+        "Rate": 2.88,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 40,
+        "Level": 8,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.32,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 41,
+        "Level": 9,
+        "CoreGradeType": "Common",
+        "Rate": 56.4,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 42,
+        "Level": 9,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 43,
+        "Level": 9,
+        "CoreGradeType": "Rare",
+        "Rate": 14,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 44,
+        "Level": 9,
+        "CoreGradeType": "Epic",
+        "Rate": 3.24,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 45,
+        "Level": 9,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.36,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 46,
+        "Level": 10,
+        "CoreGradeType": "Common",
+        "Rate": 55,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 47,
+        "Level": 10,
+        "CoreGradeType": "Uncommon",
+        "Rate": 26,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 48,
+        "Level": 10,
+        "CoreGradeType": "Rare",
+        "Rate": 15,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 49,
+        "Level": 10,
+        "CoreGradeType": "Epic",
+        "Rate": 3.6,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 50,
+        "Level": 10,
+        "CoreGradeType": "Legendary",
+        "Rate": 0.4,
+        "FilePath": "Shop/CoreGachaLevelRateData",
+        "FolderPath": "Shop"
+    }
+]

@@ -1,0 +1,398 @@
+[
+    {
+        "Id": 1,
+        "StageId": 1,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 14,
+        "StageId": 14,
+        "DurationSeconds": 12,
+        "SpawnGapMin": 0.4,
+        "SpawnGapMax": 0.768,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 17,
+        "StageId": 17,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 19,
+        "StageId": 19,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 24,
+        "StageId": 24,
+        "DurationSeconds": 12,
+        "SpawnGapMin": 0.384,
+        "SpawnGapMax": 0.736,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 27,
+        "StageId": 27,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 29,
+        "StageId": 29,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 34,
+        "StageId": 34,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.352,
+        "SpawnGapMax": 0.688,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 37,
+        "StageId": 37,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 39,
+        "StageId": 39,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 44,
+        "StageId": 44,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 47,
+        "StageId": 47,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 49,
+        "StageId": 49,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 54,
+        "StageId": 54,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 57,
+        "StageId": 57,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 59,
+        "StageId": 59,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 64,
+        "StageId": 64,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 67,
+        "StageId": 67,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 69,
+        "StageId": 69,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 74,
+        "StageId": 74,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 77,
+        "StageId": 77,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 79,
+        "StageId": 79,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 84,
+        "StageId": 84,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 87,
+        "StageId": 87,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 89,
+        "StageId": 89,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 94,
+        "StageId": 94,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 97,
+        "StageId": 97,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 99,
+        "StageId": 99,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 104,
+        "StageId": 104,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 107,
+        "StageId": 107,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 109,
+        "StageId": 109,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 114,
+        "StageId": 114,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 117,
+        "StageId": 117,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 119,
+        "StageId": 119,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 124,
+        "StageId": 124,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 127,
+        "StageId": 127,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 129,
+        "StageId": 129,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 134,
+        "StageId": 134,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 137,
+        "StageId": 137,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 139,
+        "StageId": 139,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 144,
+        "StageId": 144,
+        "DurationSeconds": 13,
+        "SpawnGapMin": 0.32,
+        "SpawnGapMax": 0.64,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 147,
+        "StageId": 147,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 149,
+        "StageId": 149,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 150,
+        "StageId": 4,
+        "DurationSeconds": 10,
+        "SpawnGapMin": 0.544,
+        "SpawnGapMax": 0.992,
+        "FilePath": "Stage/StageMeteorWaveData",
+        "FolderPath": "Stage"
+    }
+]

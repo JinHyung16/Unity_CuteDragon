@@ -1,0 +1,1242 @@
+[
+    {
+        "Id": 1,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "지속 시간, 피해량 증가",
+        "Description": "지속 시간 <color=#2DA44E>+{LifeScale}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 11,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "튕김, 피해량 증가",
+        "Description": "튕김 <color=#2DA44E>+{Bounce}</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 16,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "관통, 피해량 증가",
+        "Description": "관통 <color=#2DA44E>+{Bounce}</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 21,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Width}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 26,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "크기, 피해량 증가",
+        "Description": "크기 <color=#2DA44E>+{BodyScale}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 31,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 36,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "지속 시간, 피해량 증가",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 41,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "지속 시간, 피해량 증가",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 46,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 51,
+        "AugmentKindType": "ShadowRelease",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 56,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "개수, 피해량 증가",
+        "Description": "개수 <color=#2DA44E>+{Count}</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 61,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "멈춤 시간, 피해량 증가",
+        "Description": "멈춤 시간 <color=#2DA44E>+{StunSeconds}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 66,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 71,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Range}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 81,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "개수, 피해량 증가",
+        "Description": "개수 <color=#2DA44E>+{Count}</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 91,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 2,
+        "ToCardOrder": 2,
+        "Name": "범위, 피해량 증가",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1000,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1001,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1002,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1003,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1004,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1005,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1006,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1007,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1008,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1009,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1010,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1011,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1012,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1013,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1014,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1015,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1016,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1017,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1018,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1019,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1020,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1021,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1022,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1023,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1024,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1025,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1026,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1027,
+        "AugmentKindType": "ShadowRelease",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1029,
+        "AugmentKindType": "ShadowRelease",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1030,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1031,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1032,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1033,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1034,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1035,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1036,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1037,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1038,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1039,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1040,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1041,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1042,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1043,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1044,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1045,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1046,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 2,
+        "ToCardOrder": 8,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1047,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1048,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{LifeScale}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1049,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "튕김 강화",
+        "Description": "튕김 <color=#2DA44E>+{Bounce}</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1050,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "관통 강화",
+        "Description": "관통 <color=#2DA44E>+{Bounce}</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1051,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Width}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1052,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "크기 강화",
+        "Description": "크기 <color=#2DA44E>+{BodyScale}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1053,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1054,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1055,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1056,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1058,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "개수 강화",
+        "Description": "개수 <color=#2DA44E>+{Count}</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1059,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "멈춤 시간 강화",
+        "Description": "멈춤 시간 <color=#2DA44E>+{StunSeconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1060,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1061,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Range}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1062,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "개수 강화",
+        "Description": "개수 <color=#2DA44E>+{Count}</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1063,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 4,
+        "ToCardOrder": 8,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1064,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1065,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1066,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1067,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1068,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1069,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1070,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1071,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1072,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1073,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1074,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1075,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1076,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1077,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1078,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1079,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1080,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1081,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1082,
+        "AugmentKindType": "ShadowRelease",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1084,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1085,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1086,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1087,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1088,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1089,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1090,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1091,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1092,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1093,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1094,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "피해량 증가",
+        "Description": "피해량 <color=#2DA44E>+{Ratio}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1095,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "쿨타임 감소",
+        "Description": "쿨타임 <color=#2DA44E>-{Interval}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1096,
+        "AugmentKindType": "BabyDragon",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{LifeScale}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1097,
+        "AugmentKindType": "LightningCandy",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "튕김 거리 강화",
+        "Description": "튕김 거리 <color=#2DA44E>+{Range}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1098,
+        "AugmentKindType": "CuttingWind",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "크기 강화",
+        "Description": "크기 <color=#2DA44E>+10%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1099,
+        "AugmentKindType": "DragonClaw",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Width}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1100,
+        "AugmentKindType": "Fireball",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "크기 강화",
+        "Description": "크기 <color=#2DA44E>+{BodyScale}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1101,
+        "AugmentKindType": "FrostBreath",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1102,
+        "AugmentKindType": "LaserBeam",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1103,
+        "AugmentKindType": "LifeDrain",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "지속 시간 강화",
+        "Description": "지속 시간 <color=#2DA44E>+{Seconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1104,
+        "AugmentKindType": "Lightning",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1106,
+        "AugmentKindType": "TailSpin",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Arc}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1107,
+        "AugmentKindType": "TidalWave",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "멈춤 시간 강화",
+        "Description": "멈춤 시간 <color=#2DA44E>+{StunSeconds}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1108,
+        "AugmentKindType": "Tornado",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1109,
+        "AugmentKindType": "WishPearl",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Range}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1110,
+        "AugmentKindType": "GoldShower",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Arc}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1111,
+        "AugmentKindType": "ApprovalStamp",
+        "FromCardOrder": 10,
+        "ToCardOrder": 99,
+        "Name": "범위 강화",
+        "Description": "범위 <color=#2DA44E>+{Radius}%</color>",
+        "FilePath": "Augment/SkillUpgradeData",
+        "FolderPath": "Augment"
+    }
+]

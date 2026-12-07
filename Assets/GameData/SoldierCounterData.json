@@ -1,0 +1,34 @@
+[
+    {
+        "Id": 1,
+        "EnemyType": "Tank",
+        "FirstSkillRoleType": "Area",
+        "SecondSkillRoleType": "None",
+        "FilePath": "Enemy/SoldierCounterData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "EnemyType": "Assassin",
+        "FirstSkillRoleType": "Bounce",
+        "SecondSkillRoleType": "Scatter",
+        "FilePath": "Enemy/SoldierCounterData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "EnemyType": "Gunner",
+        "FirstSkillRoleType": "Pierce",
+        "SecondSkillRoleType": "None",
+        "FilePath": "Enemy/SoldierCounterData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "EnemyType": "Bomber",
+        "FirstSkillRoleType": "Pierce",
+        "SecondSkillRoleType": "EraseShot",
+        "FilePath": "Enemy/SoldierCounterData",
+        "FolderPath": "Enemy"
+    }
+]

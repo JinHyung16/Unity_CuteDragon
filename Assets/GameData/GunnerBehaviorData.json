@@ -1,0 +1,35 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "GunnerSingle",
+        "ShotCount": 1,
+        "ShotIntervalSeconds": 0,
+        "VolleyIntervalSeconds": 1.6,
+        "SpreadDegrees": 0,
+        "BounceCount": 0,
+        "FilePath": "Enemy/GunnerBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "GunnerSpread",
+        "ShotCount": 2,
+        "ShotIntervalSeconds": 0,
+        "VolleyIntervalSeconds": 1.8,
+        "SpreadDegrees": 36,
+        "BounceCount": 0,
+        "FilePath": "Enemy/GunnerBehaviorData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "GunnerBounce",
+        "ShotCount": 1,
+        "ShotIntervalSeconds": 0,
+        "VolleyIntervalSeconds": 1.6,
+        "SpreadDegrees": 0,
+        "BounceCount": 1,
+        "FilePath": "Enemy/GunnerBehaviorData",
+        "FolderPath": "Enemy"
+    }
+]

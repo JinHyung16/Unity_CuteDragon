@@ -1,0 +1,26 @@
+[
+    {
+        "Id": 1,
+        "MapRegionType": "TownStreet",
+        "MapPrefabPaths": "Combat/StageMap/Maps/Chapter01/Map_TownStreet_01;Combat/StageMap/Maps/Chapter01/Map_TownStreet_02;Combat/StageMap/Maps/Chapter01/Map_TownStreet_03;Combat/StageMap/Maps/Chapter01/Map_TownStreet_04;Combat/StageMap/Maps/Chapter01/Map_TownStreet_05",
+        "MapsPerStage": 3,
+        "FilePath": "Stage/StageMapRegionData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "MapRegionType": "CoralSea",
+        "MapPrefabPaths": "Combat/StageMap/Maps/Chapter03/Map_MermaidKingdom_01;Combat/StageMap/Maps/Chapter03/Map_MermaidKingdom_02;Combat/StageMap/Maps/Chapter03/Map_MermaidKingdom_03;Combat/StageMap/Maps/Chapter03/Map_MermaidKingdom_04;Combat/StageMap/Maps/Chapter03/Map_MermaidKingdom_05",
+        "MapsPerStage": 3,
+        "FilePath": "Stage/StageMapRegionData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "MapRegionType": "WorldTreeForest",
+        "MapPrefabPaths": "Combat/StageMap/Maps/Chapter02/Map_WorldTreeKingdom_01;Combat/StageMap/Maps/Chapter02/Map_WorldTreeKingdom_02;Combat/StageMap/Maps/Chapter02/Map_WorldTreeKingdom_03;Combat/StageMap/Maps/Chapter02/Map_WorldTreeKingdom_04;Combat/StageMap/Maps/Chapter02/Map_WorldTreeKingdom_05",
+        "MapsPerStage": 3,
+        "FilePath": "Stage/StageMapRegionData",
+        "FolderPath": "Stage"
+    }
+]

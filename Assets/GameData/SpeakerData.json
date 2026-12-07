@@ -1,0 +1,38 @@
+[
+    {
+        "Id": 1,
+        "SpeakerType": "Scarlet",
+        "ElpisId": 1,
+        "LegionBossId": null,
+        "PortraitPath": null,
+        "FilePath": "Tutorial/SpeakerData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 2,
+        "SpeakerType": "Commander",
+        "ElpisId": null,
+        "LegionBossId": null,
+        "PortraitPath": null,
+        "FilePath": "Tutorial/SpeakerData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 3,
+        "SpeakerType": "Coros",
+        "ElpisId": null,
+        "LegionBossId": 4,
+        "PortraitPath": "EnemyBossGargoyle/boss_gargoyle_illust_0",
+        "FilePath": "Tutorial/SpeakerData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 4,
+        "SpeakerType": "Joiner",
+        "ElpisId": null,
+        "LegionBossId": null,
+        "PortraitPath": null,
+        "FilePath": "Tutorial/SpeakerData",
+        "FolderPath": "Tutorial"
+    }
+]

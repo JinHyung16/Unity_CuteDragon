@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "Name": "방식 움직임 공통",
+        "MoveStartHeightFraction": 0.2,
+        "MoveEndHeightFraction": 0.45,
+        "HeightJitterFraction": 0.04,
+        "FilePath": "Enemy/EnemyBehaviorConfigData",
+        "FolderPath": "Enemy"
+    }
+]

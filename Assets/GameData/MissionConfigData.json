@@ -1,0 +1,10 @@
+[
+    {
+        "Id": 1,
+        "Name": "미션 설정",
+        "DailyMissionCount": 7,
+        "WeeklyMissionCount": 6,
+        "FilePath": "Lobby/MissionConfigData",
+        "FolderPath": "Lobby"
+    }
+]

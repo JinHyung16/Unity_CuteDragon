@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: f28d70fe5d4538943b9ba895444c378a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2416063301028587559
+    second: fx_electric_fragments_4x2_0
+  - first:
+      213: 5961224252005132626
+    second: fx_electric_fragments_4x2_1
+  - first:
+      213: -4692004613714287611
+    second: fx_electric_fragments_4x2_2
+  - first:
+      213: -4578534065176481846
+    second: fx_electric_fragments_4x2_3
+  - first:
+      213: -5057943471162974590
+    second: fx_electric_fragments_4x2_4
+  - first:
+      213: 3301473144966118536
+    second: fx_electric_fragments_4x2_5
+  - first:
+      213: -5086691205398466103
+    second: fx_electric_fragments_4x2_6
+  - first:
+      213: -4554838027662986394
+    second: fx_electric_fragments_4x2_7
+  - first:
+      213: -5420769895407223421
+    second: fx_electric_fragments_4x2_8
+  - first:
+      213: -820952101128954110
+    second: fx_electric_fragments_4x2_9
+  - first:
+      213: 1223992840286116918
+    second: fx_electric_fragments_4x2_10
+  - first:
+      213: 7142990615504871551
+    second: fx_electric_fragments_4x2_11
+  - first:
+      213: -252794752122462680
+    second: fx_electric_fragments_4x2_12
+  - first:
+      213: -4566596728794351805
+    second: fx_electric_fragments_4x2_13
+  - first:
+      213: -8811976169934946862
+    second: fx_electric_fragments_4x2_14
+  - first:
+      213: -7933734125358838752
+    second: fx_electric_fragments_4x2_15
+  - first:
+      213: -5386749944723514122
+    second: fx_electric_fragments_4x2_16
+  - first:
+      213: 4427043859046396526
+    second: fx_electric_fragments_4x2_17
+  - first:
+      213: -619425878788828173
+    second: fx_electric_fragments_4x2_18
+  - first:
+      213: 7802742403248840494
+    second: fx_electric_fragments_4x2_19
+  - first:
+      213: -8718400303700819208
+    second: fx_electric_fragments_4x2_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 300
+        width: 128
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d755538a3b687ed0800000000000000
+      internalID: -2416063301028587559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 377
+        width: 24
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259a53f8fd58ab250800000000000000
+      internalID: 5961224252005132626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 401
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504e013c9a6a2eeb0800000000000000
+      internalID: -4692004613714287611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 395
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf612d9687c570c0800000000000000
+      internalID: -4578534065176481846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 404
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e135b06339ec9b0800000000000000
+      internalID: -5057943471162974590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 362
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c7239555031dd20800000000000000
+      internalID: 3301473144966118536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 343
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1fe149c417869b0800000000000000
+      internalID: -5086691205398466103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 321
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663f4b742f6f9c0c0800000000000000
+      internalID: -4554838027662986394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 358
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dfe17208e85c4b0800000000000000
+      internalID: -5420769895407223421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 354
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f1992e9646b94f0800000000000000
+      internalID: -820952101128954110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 301
+        width: 107
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c10e4d00f7cf010800000000000000
+      internalID: 1223992840286116918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 304
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70ed1f9e10012360800000000000000
+      internalID: 7142990615504871551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 297
+        width: 76
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e58a62384ed7cf0800000000000000
+      internalID: -252794752122462680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 299
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34770c3587030a0c0800000000000000
+      internalID: -4566596728794351805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 108
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddf1dd7c5295b580800000000000000
+      internalID: -8811976169934946862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 115
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c879309d6b5e190800000000000000
+      internalID: -7933734125358838752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 121
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc56ea277b6e35b0800000000000000
+      internalID: -5386749944723514122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 106
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f88f2fe4007d30800000000000000
+      internalID: 4427043859046396526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f39b12f17b5767f0800000000000000
+      internalID: -619425878788828173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 54
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f568300e8e84c60800000000000000
+      internalID: 7802742403248840494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_electric_fragments_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 35
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f24148ad15020780800000000000000
+      internalID: -8718400303700819208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_electric_fragments_4x2_0: -2416063301028587559
+      fx_electric_fragments_4x2_1: 5961224252005132626
+      fx_electric_fragments_4x2_10: 1223992840286116918
+      fx_electric_fragments_4x2_11: 7142990615504871551
+      fx_electric_fragments_4x2_12: -252794752122462680
+      fx_electric_fragments_4x2_13: -4566596728794351805
+      fx_electric_fragments_4x2_14: -8811976169934946862
+      fx_electric_fragments_4x2_15: -7933734125358838752
+      fx_electric_fragments_4x2_16: -5386749944723514122
+      fx_electric_fragments_4x2_17: 4427043859046396526
+      fx_electric_fragments_4x2_18: -619425878788828173
+      fx_electric_fragments_4x2_19: 7802742403248840494
+      fx_electric_fragments_4x2_2: -4692004613714287611
+      fx_electric_fragments_4x2_20: -8718400303700819208
+      fx_electric_fragments_4x2_3: -4578534065176481846
+      fx_electric_fragments_4x2_4: -5057943471162974590
+      fx_electric_fragments_4x2_5: 3301473144966118536
+      fx_electric_fragments_4x2_6: -5086691205398466103
+      fx_electric_fragments_4x2_7: -4554838027662986394
+      fx_electric_fragments_4x2_8: -5420769895407223421
+      fx_electric_fragments_4x2_9: -820952101128954110
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

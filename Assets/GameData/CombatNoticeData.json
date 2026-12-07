@@ -1,0 +1,110 @@
+[
+    {
+        "Id": 1,
+        "CombatNoticeType": "HealingCore",
+        "Text": "<color=#FFC233>회복 코어</color>는 먹으면 체력이 차는 거야!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenHealingCore",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 4,
+        "CombatNoticeType": "Combo",
+        "Text": "안 맞고 <color=#FFC233>연속 처치</color>를 이으면 보상이 늘어나!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenCombo",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 5,
+        "CombatNoticeType": "FirstKill",
+        "Text": "적을 잡을 때마다 <color=#FFC233>필살기</color>가 차올라!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenGraze",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 6,
+        "CombatNoticeType": "FirstEnemy",
+        "Text": "에레보스 수하가 왔다! <color=#FFC233>정화</color> 시작이야!",
+        "Repeat": false,
+        "TutorialType": "StageOneTalk",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 7,
+        "CombatNoticeType": "LevelUpDone",
+        "Text": "<color=#FFC233>꼬마 불꽃</color> 손에 넣었어!",
+        "Repeat": false,
+        "TutorialType": "FirstLevelUpDoneTalk",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 8,
+        "CombatNoticeType": "FirstSupplySlime",
+        "Text": "저 슬라임, 잡으면 좋은 증강이 나온다!",
+        "Repeat": false,
+        "TutorialType": "FirstSupplySlimeNotice",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 9,
+        "CombatNoticeType": "FirstGoldenSlime",
+        "Text": "저 슬라임은 놓치지 마! 잡으면 골드가 왕창 나와!",
+        "Repeat": false,
+        "TutorialType": "FirstGoldenSlimeNotice",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 10,
+        "CombatNoticeType": "FirstDivisionBoss",
+        "Text": "<color=#FFC233>사단장</color> 등장이다, 조심해!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenDivisionBoss",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 11,
+        "CombatNoticeType": "FirstLegionBoss",
+        "Text": "<color=#FFC233>군단장</color>이 왔다, 여기서 끝장내자!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenLegionBoss",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 13,
+        "CombatNoticeType": "FirstHurt",
+        "Text": "체력이 줄었어, <color=#FFC233>회복 코어</color>를 주워서 회복하자!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenHurt",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 15,
+        "CombatNoticeType": "LegionTimeLimit",
+        "Text": "<color=#FFC233>{0}초</color> 안에 군단장을 쓰러뜨리는 거야, 서두르자!",
+        "Repeat": true,
+        "TutorialType": null,
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 16,
+        "CombatNoticeType": "FirstWeakEnemy",
+        "Text": "약점 속성 적이 왔어! <color=#FFC233>속성 강화</color>로 그 속성 피해를 키워 보자!",
+        "Repeat": false,
+        "TutorialType": "FirstSeenWeakEnemy",
+        "FilePath": "Tutorial/CombatNoticeData",
+        "FolderPath": "Tutorial"
+    }
+]

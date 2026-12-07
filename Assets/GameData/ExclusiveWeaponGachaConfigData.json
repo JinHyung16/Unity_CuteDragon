@@ -1,0 +1,12 @@
+[
+    {
+        "Id": 1,
+        "Name": "전용 무기 뽑기",
+        "PullCost": 300,
+        "Pull10Cost": 2700,
+        "PickupChance": 0.2,
+        "Pull10PickupGuarantee": true,
+        "FilePath": "Elpis/ExclusiveWeaponGachaConfigData",
+        "FolderPath": "Elpis"
+    }
+]

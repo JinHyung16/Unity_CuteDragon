@@ -1,0 +1,341 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GameArt_Atlas
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: GameArt_Atlas
+  m_GUID: 3da0a50a19998b141832f9cad00da407
+  m_SerializeEntries:
+  - m_GUID: 022aed5fcac56244792e77e455db27d5
+    m_Address: art_atlas_enemy_elite_thunder_hawk_v2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04a3feb68e3ce0a458acfa4d92e074bd
+    m_Address: art_atlas_characters
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 096e6debfc9e2544f9b11032177728e9
+    m_Address: art_atlas_enemy_boombat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 184d47e759824391a77f9f80fad1b7b4
+    m_Address: art_atlas_character_celeste
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22d9375af68d4447be48159a5472c650
+    m_Address: art_atlas_enemy_assassin_dragon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29253778cca1ccb44b90358bef59e89a
+    m_Address: art_atlas_enemy_elite_manta_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c4e37bd9856403984485bd259c64ad5
+    m_Address: art_atlas_enemy_charge_dragon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 307e9366382f4cfa9090ab4a5eba9c3e
+    m_Address: art_atlas_enemy_boss_phthonos
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a613f2252d74149951f0461bdbe7952
+    m_Address: art_atlas_enemy_boss_thanatos
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ad366395c5bb0a4d9a235693f513ab2
+    m_Address: art_atlas_weapons
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44fc40354223482d9a9af90e8e5aeb68
+    m_Address: art_atlas_character_daisy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 298597cc315641e2857d904465c34d9d
+    m_Address: art_atlas_zone__black_flame_empire
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8abfd33490f42f5be6f8342eb694099
+    m_Address: art_atlas_zone__crystal_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acce94ac23344b439bb4d99be735144b
+    m_Address: art_atlas_zone__dawn_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 901c1421da0145fb95a4a3fc067fa103
+    m_Address: art_atlas_zone__desert_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b13dcab094484ba0b5e66dcad53bd13d
+    m_Address: art_atlas_zone__dragon_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1994b705e848404a85f875a907de8f05
+    m_Address: art_atlas_zone__fairy_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fabd223ee2904292a44b9bd21c4ad445
+    m_Address: art_atlas_zone__frost_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fa7c44d08d34fcf978fd0224d88293a
+    m_Address: art_atlas_zone__golden_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3046329d65d948fe81e80ec3f0cd83e4
+    m_Address: art_atlas_zone__mermaid_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28ee1522828e46488e7e417452e84ba0
+    m_Address: art_atlas_zone__moonlight_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6298ad0808c4e1cb9c5b9a39482c491
+    m_Address: art_atlas_zone__sky_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 821b55a9db5e4304a8117ba80542f23f
+    m_Address: art_atlas_zone__steel_empire
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdd495759eb944fd95acf02d4c13d6b9
+    m_Address: art_atlas_zone__storm_isles
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f29972efc6084002ace0b18225d6d602
+    m_Address: art_atlas_zone__volcano_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e170f0ddbaf14af4a0227273e8f40d40
+    m_Address: art_atlas_zone__world_tree_kingdom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5699d75032394ce4b7e40750f655a983
+    m_Address: art_atlas_character_glacia
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a7c0273525a1134bbaf62b25f693bb7
+    m_Address: art_atlas_enemy_elite_manta_pink
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c904dc834a43004a95688a635f52010
+    m_Address: art_atlas_enemy_elite_stone_sentinel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6347756ea2e44692b7b601a36af5eac0
+    m_Address: art_atlas_character_aster
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6527f9e5c6d548ae9f284e1696ffcbb2
+    m_Address: art_atlas_enemy_boss_limos
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6858d3fc14c745869494259cf117a747
+    m_Address: art_atlas_augment_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b67381d424ef494397c3dc81a8096ee
+    m_Address: art_atlas_fx
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c13ad09f22b49bc8ea9f34641e20a7b
+    m_Address: art_atlas_ui_lobby
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 812781189f351ae49bafffdca4ba7d19
+    m_Address: art_atlas_character_projectile
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84c0c4cf06854bdb90fbea2596b9302f
+    m_Address: art_atlas_enemy_elite_furnace_salamander
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a1d3c47b26e40f4b9c5e71f0d3a2c68
+    m_Address: art_atlas_enemy_sniper_dragon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a322636eebd74209820cf8ceb46b92d4
+    m_Address: art_atlas_enemy_boss_owl
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a66c8b4e2ee8490c8674aa96f9bc9530
+    m_Address: art_atlas_character_ginger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7ae7e9dd2344bc4b8f8f983ee0a2b42
+    m_Address: art_atlas_character_sylvia
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b20ce87864db411790cd085e9500570c
+    m_Address: art_atlas_enemy_explosive_dragon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b656b7abc9d87154ba0cdd9b1a8f2419
+    m_Address: art_atlas_character_spirit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8d0c04e34fbe4e4091eb8e546b842a4
+    m_Address: art_atlas_skill_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd9ed869aa4518841b256efbed0b74a7
+    m_Address: art_atlas_enemy_elite_plague_moth
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7b199be6e3f4be3b43db58c87dceeb9
+    m_Address: art_atlas_enemy_boss_hybris
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc45cfa0aa174b8989ab77ac85e2c71b
+    m_Address: art_atlas_character_hazel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce41f4e692456c344baa2cc466745e87
+    m_Address: art_atlas_enemy_boss_aergia
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2cff3742fe84a5a8b9782af4255a775
+    m_Address: art_atlas_enemy_boss_gargoyle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db119e48aa78d9842a54e091abf8c8de
+    m_Address: art_atlas_enemy_supply_slime_golden
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb96c34422a533b43a2e9797a37d82d5
+    m_Address: art_atlas_ui_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f05d8d26a4d8b2f45be93f25ad81f0d7
+    m_Address: art_atlas_enemy_supply_slime
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f43781db943f408cbc40c2dfaeb8cf90
+    m_Address: art_atlas_character_aurelia
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6945e12d946b03488182d9510a741aa
+    m_Address: art_atlas_exclusive_weapon_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_atlas
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 401c83a2d2638c9449a0547b406ed536, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 92749b131d8a7fa42882bfaabf0d4251, type: 2}
+    - {fileID: 11400000, guid: 9289a21858f612745b5323a0c0dbf763, type: 2}

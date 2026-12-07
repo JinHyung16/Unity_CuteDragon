@@ -1,0 +1,40 @@
+[
+    {
+        "Id": 1,
+        "BossTierType": "DivisionBoss",
+        "MoveDistanceFractionMin": 0.2,
+        "MoveDistanceFractionMax": 0.35,
+        "MoveSeconds": 0.8,
+        "EnrageMoveSeconds": 0.8,
+        "RestSecondsMin": 0.2,
+        "RestSecondsMax": 0.5,
+        "EnrageRestSecondsMin": 0.1,
+        "EnrageRestSecondsMax": 0.3,
+        "AvoidSeconds": 1.5,
+        "AvoidHalfWidth": 120,
+        "BandHalfHeight": 80,
+        "BreathY": 6,
+        "BreathSeconds": 1.6,
+        "FilePath": "Enemy/BossHoverData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BossTierType": "LegionBoss",
+        "MoveDistanceFractionMin": 0.35,
+        "MoveDistanceFractionMax": 0.7,
+        "MoveSeconds": 1.5,
+        "EnrageMoveSeconds": 1,
+        "RestSecondsMin": 0.2,
+        "RestSecondsMax": 0.6,
+        "EnrageRestSecondsMin": 0.1,
+        "EnrageRestSecondsMax": 0.3,
+        "AvoidSeconds": 2,
+        "AvoidHalfWidth": 160,
+        "BandHalfHeight": 60,
+        "BreathY": 14,
+        "BreathSeconds": 2.4,
+        "FilePath": "Enemy/BossHoverData",
+        "FolderPath": "Enemy"
+    }
+]

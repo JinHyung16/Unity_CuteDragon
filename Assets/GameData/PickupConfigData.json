@@ -1,0 +1,21 @@
+[
+    {
+        "Id": 1,
+        "Name": "떨어지는 것",
+        "PickupLatchStartSpeed": 900,
+        "PickupLatchMaxSpeed": 2600,
+        "PickupLatchAcceleration": 2600,
+        "PickupMagnetRadius": 828,
+        "CoinEnabled": 1,
+        "CoinFallSpeed": 273,
+        "HealingCoreRestHeight": 0.7,
+        "HealingCoreMinRestHeight": 0.06,
+        "HealingCoreBobPixels": 8,
+        "PickupCollectRadius": 100,
+        "PickupDropJitter": 34,
+        "HealingCoreDropBonusMaxRatio": 0.4,
+        "HealBurstRadius": 130,
+        "FilePath": "Combat/PickupConfigData",
+        "FolderPath": "Combat"
+    }
+]

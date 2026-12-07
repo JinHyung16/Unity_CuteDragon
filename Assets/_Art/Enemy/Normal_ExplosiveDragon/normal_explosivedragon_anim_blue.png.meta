@@ -1,0 +1,386 @@
+fileFormatVersion: 2
+guid: 13533bf58d868c74291665f09b6d070c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -361395267741130287
+    second: normal_explosivedragon_anim_blue_0
+  - first:
+      213: -7203095982468637715
+    second: normal_explosivedragon_anim_blue_1
+  - first:
+      213: -2527947920379952883
+    second: normal_explosivedragon_anim_blue_2
+  - first:
+      213: -8903976796517713572
+    second: normal_explosivedragon_anim_blue_3
+  - first:
+      213: 8158020363159867074
+    second: normal_explosivedragon_anim_blue_4
+  - first:
+      213: 6736944677239253232
+    second: normal_explosivedragon_anim_blue_5
+  - first:
+      213: 5150746840893565032
+    second: normal_explosivedragon_anim_blue_6
+  - first:
+      213: 253279080919154357
+    second: normal_explosivedragon_anim_blue_7
+  - first:
+      213: 8355294989767346588
+    second: normal_explosivedragon_anim_blue_8
+  - first:
+      213: -4459988257432503945
+    second: normal_explosivedragon_anim_blue_9
+  - first:
+      213: 8976920693716148789
+    second: normal_explosivedragon_anim_blue_10
+  - first:
+      213: -6540128161761100580
+    second: normal_explosivedragon_anim_blue_11
+  - first:
+      213: 8742955374313083601
+    second: normal_explosivedragon_anim_blue_12
+  - first:
+      213: 8814895596760320413
+    second: normal_explosivedragon_anim_blue_13
+  - first:
+      213: -3802084168610268854
+    second: normal_explosivedragon_anim_blue_14
+  - first:
+      213: -1940880667126636887
+    second: normal_explosivedragon_anim_blue_15
+  - first:
+      213: -8564814072232549675
+    second: normal_explosivedragon_anim_blue_16
+  - first:
+      213: -4651060570285297490
+    second: normal_explosivedragon_anim_blue_17
+  - first:
+      213: 5149408195667042013
+    second: normal_explosivedragon_anim_blue_18
+  - first:
+      213: 5734641946465379399
+    second: normal_explosivedragon_anim_blue_19
+  - first:
+      213: 3723003709172404610
+    second: normal_explosivedragon_anim_blue_20
+  - first:
+      213: -3251352060069193488
+    second: normal_explosivedragon_anim_blue_21
+  - first:
+      213: -1192591326771777703
+    second: normal_explosivedragon_anim_blue_22
+  - first:
+      213: 1758470224813451559
+    second: normal_explosivedragon_anim_blue_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d168c23be01cfaf0800000000000000
+      internalID: -361395267741130287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debd9e91e56790c90800000000000000
+      internalID: -7203095982468637715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01c01392cceaecd0800000000000000
+      internalID: -2527947920379952883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59bd336748be6480800000000000000
+      internalID: -8903976796517713572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce0c881c4c173170800000000000000
+      internalID: 8158020363159867074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8ed467d7f6e7d50800000000000000
+      internalID: 6736944677239253232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8682d6346f02b7740800000000000000
+      internalID: 5150746840893565032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_explosivedragon_anim_blue_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be393f6bf3d38300800000000000000
+      internalID: 253279080919154357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      normal_explosivedragon_anim_blue_0: -361395267741130287
+      normal_explosivedragon_anim_blue_1: -7203095982468637715
+      normal_explosivedragon_anim_blue_2: -2527947920379952883
+      normal_explosivedragon_anim_blue_3: -8903976796517713572
+      normal_explosivedragon_anim_blue_4: 8158020363159867074
+      normal_explosivedragon_anim_blue_5: 6736944677239253232
+      normal_explosivedragon_anim_blue_6: 5150746840893565032
+      normal_explosivedragon_anim_blue_7: 253279080919154357
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

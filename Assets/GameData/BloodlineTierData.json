@@ -1,0 +1,102 @@
+[
+    {
+        "Id": 1,
+        "Tier": 1,
+        "Title": "초보용",
+        "LevelCount": 20,
+        "RewardItemType": "Gold",
+        "RewardAmount": 22000,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "Tier": 2,
+        "Title": "견습용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 100,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "Tier": 3,
+        "Title": "중급용",
+        "LevelCount": 20,
+        "RewardItemType": "Gold",
+        "RewardAmount": 32800,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "Tier": 4,
+        "Title": "숙련용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 200,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "Tier": 5,
+        "Title": "상급용",
+        "LevelCount": 20,
+        "RewardItemType": "Gold",
+        "RewardAmount": 48800,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "Tier": 6,
+        "Title": "정예용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 300,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "Tier": 7,
+        "Title": "고수용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 350,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 8,
+        "Tier": 8,
+        "Title": "달인용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 400,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "Tier": 9,
+        "Title": "전설용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 450,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 10,
+        "Tier": 10,
+        "Title": "신화용",
+        "LevelCount": 20,
+        "RewardItemType": "Diamond",
+        "RewardAmount": 500,
+        "FilePath": "Growth/BloodlineTierData",
+        "FolderPath": "Growth"
+    }
+]

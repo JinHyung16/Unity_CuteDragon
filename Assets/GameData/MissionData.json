@@ -1,0 +1,1106 @@
+[
+    {
+        "Id": 1,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "Login",
+        "Step": 1,
+        "GoalCount": 1,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "게임에 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 2,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "StageEnter",
+        "Step": 1,
+        "GoalCount": 3,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "스테이지 {0}회 출전",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 3,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "MonsterKill",
+        "Step": 1,
+        "GoalCount": 500,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "몬스터 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 4,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "DivisionBossKill",
+        "Step": 1,
+        "GoalCount": 5,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "사단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 5,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "IdleRewardClaim",
+        "Step": 1,
+        "GoalCount": 1,
+        "Point": 10,
+        "SystemUnlockType": "Supply",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "빠른 정화 보상 받기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 6,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "BloodlineAwaken",
+        "Step": 1,
+        "GoalCount": 3,
+        "Point": 10,
+        "SystemUnlockType": "Research",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "특성 각성 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 7,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "SkillLevelUp",
+        "Step": 1,
+        "GoalCount": 2,
+        "Point": 20,
+        "SystemUnlockType": "Skill",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "스킬 레벨 {0}회 올리기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 8,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "ShopFreeClaim",
+        "Step": 1,
+        "GoalCount": 1,
+        "Point": 10,
+        "SystemUnlockType": "Shop",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "상점 무료 상품 받기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 9,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "AdWatch",
+        "Step": 1,
+        "GoalCount": 3,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "광고 {0}회 보기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 10,
+        "MissionCategoryType": "Daily",
+        "MissionGoalType": "DungeonEnter",
+        "Step": 1,
+        "GoalCount": 1,
+        "Point": 20,
+        "SystemUnlockType": "Dungeon",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "기록의 서 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 11,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "MonsterKill",
+        "Step": 1,
+        "GoalCount": 5000,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "몬스터 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 12,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "StageEnter",
+        "Step": 1,
+        "GoalCount": 30,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "스테이지 {0}회 출전",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 13,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "DivisionBossKill",
+        "Step": 1,
+        "GoalCount": 40,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "사단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 14,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 1,
+        "GoalCount": 5,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 15,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "GoldSpend",
+        "Step": 1,
+        "GoalCount": 500000,
+        "Point": 20,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "골드 {0} 쓰기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 16,
+        "MissionCategoryType": "Weekly",
+        "MissionGoalType": "GachaPull",
+        "Step": 1,
+        "GoalCount": 20,
+        "Point": 20,
+        "SystemUnlockType": "Shop",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "뽑기 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 17,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LoginDays",
+        "Step": 1,
+        "GoalCount": 7,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "누적 {0}일 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 18,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LoginDays",
+        "Step": 2,
+        "GoalCount": 14,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "누적 {0}일 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 19,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LoginDays",
+        "Step": 3,
+        "GoalCount": 30,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "누적 {0}일 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 20,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LoginDays",
+        "Step": 4,
+        "GoalCount": 60,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "누적 {0}일 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 21,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LoginDays",
+        "Step": 5,
+        "GoalCount": 100,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "Name": "누적 {0}일 들어오기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 22,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "AccountLevel",
+        "Step": 1,
+        "GoalCount": 10,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "계정 레벨 {0} 달성",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 23,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "AccountLevel",
+        "Step": 2,
+        "GoalCount": 20,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "계정 레벨 {0} 달성",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 24,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "AccountLevel",
+        "Step": 3,
+        "GoalCount": 30,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "계정 레벨 {0} 달성",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 25,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "AccountLevel",
+        "Step": 4,
+        "GoalCount": 40,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "계정 레벨 {0} 달성",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 26,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "AccountLevel",
+        "Step": 5,
+        "GoalCount": 50,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "Name": "계정 레벨 {0} 달성",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 27,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "StageFirstClear",
+        "Step": 1,
+        "GoalCount": 10,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "스테이지 {0}개 첫 클리어",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 28,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "StageFirstClear",
+        "Step": 2,
+        "GoalCount": 30,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "스테이지 {0}개 첫 클리어",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 29,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "StageFirstClear",
+        "Step": 3,
+        "GoalCount": 50,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "스테이지 {0}개 첫 클리어",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 30,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "StageFirstClear",
+        "Step": 4,
+        "GoalCount": 70,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "스테이지 {0}개 첫 클리어",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 31,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "StageFirstClear",
+        "Step": 5,
+        "GoalCount": 100,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "Name": "스테이지 {0}개 첫 클리어",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 32,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "ElpisOwn",
+        "Step": 1,
+        "GoalCount": 2,
+        "Point": 0,
+        "SystemUnlockType": "Elpis",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "엘피스 {0}명 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 33,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "ElpisOwn",
+        "Step": 2,
+        "GoalCount": 4,
+        "Point": 0,
+        "SystemUnlockType": "Elpis",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "엘피스 {0}명 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 34,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "ElpisOwn",
+        "Step": 3,
+        "GoalCount": 6,
+        "Point": 0,
+        "SystemUnlockType": "Elpis",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "엘피스 {0}명 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 35,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "ElpisOwn",
+        "Step": 4,
+        "GoalCount": 8,
+        "Point": 0,
+        "SystemUnlockType": "Elpis",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "엘피스 {0}명 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 36,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "ElpisOwn",
+        "Step": 5,
+        "GoalCount": 12,
+        "Point": 0,
+        "SystemUnlockType": "Elpis",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "Name": "엘피스 {0}명 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 37,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "SkillOwn",
+        "Step": 1,
+        "GoalCount": 6,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "스킬 {0}개 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 38,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "SkillOwn",
+        "Step": 2,
+        "GoalCount": 9,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "스킬 {0}개 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 39,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "SkillOwn",
+        "Step": 3,
+        "GoalCount": 12,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "스킬 {0}개 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 40,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "SkillOwn",
+        "Step": 4,
+        "GoalCount": 15,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "스킬 {0}개 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 41,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 1,
+        "GoalCount": 1,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 42,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 2,
+        "GoalCount": 3,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 43,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 3,
+        "GoalCount": 5,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 44,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 4,
+        "GoalCount": 10,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 45,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "LegionBossKill",
+        "Step": 5,
+        "GoalCount": 20,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "Name": "군단장 {0}마리 처치",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 46,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "MonsterCollectionOpen",
+        "Step": 1,
+        "GoalCount": 5,
+        "Point": 0,
+        "SystemUnlockType": "MonsterCollection",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "Name": "도감 {0}칸 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 47,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "MonsterCollectionOpen",
+        "Step": 2,
+        "GoalCount": 10,
+        "Point": 0,
+        "SystemUnlockType": "MonsterCollection",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "Name": "도감 {0}칸 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 48,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "MonsterCollectionOpen",
+        "Step": 3,
+        "GoalCount": 15,
+        "Point": 0,
+        "SystemUnlockType": "MonsterCollection",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            150
+        ],
+        "Name": "도감 {0}칸 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 49,
+        "MissionCategoryType": "Achievement",
+        "MissionGoalType": "MonsterCollectionOpen",
+        "Step": 4,
+        "GoalCount": 23,
+        "Point": 0,
+        "SystemUnlockType": "MonsterCollection",
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            200
+        ],
+        "Name": "도감 {0}칸 모으기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 50,
+        "MissionCategoryType": "Repeat",
+        "MissionGoalType": "StageEnter",
+        "Step": 1,
+        "GoalCount": 3,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            500
+        ],
+        "Name": "스테이지 {0}회 출전",
+        "RepeatMaxPerDay": 5,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 51,
+        "MissionCategoryType": "Repeat",
+        "MissionGoalType": "MonsterKill",
+        "Step": 1,
+        "GoalCount": 300,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "몬스터 {0}마리 처치",
+        "RepeatMaxPerDay": 3,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 2,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 52,
+        "MissionCategoryType": "Repeat",
+        "MissionGoalType": "DivisionBossKill",
+        "Step": 1,
+        "GoalCount": 2,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            1000
+        ],
+        "Name": "사단장 {0}마리 처치",
+        "RepeatMaxPerDay": 3,
+        "FirstUseTutorialType": null,
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 53,
+        "MissionCategoryType": "FirstUse",
+        "MissionGoalType": "ElpisLevelUp",
+        "Step": 1,
+        "GoalCount": 5,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            1000
+        ],
+        "Name": "엘피스 강화 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": "RecruitGuide",
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 54,
+        "MissionCategoryType": "FirstUse",
+        "MissionGoalType": "BloodlineAwaken",
+        "Step": 1,
+        "GoalCount": 3,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            1000
+        ],
+        "Name": "특성 각성 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": "ElpisLevelGuide",
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 55,
+        "MissionCategoryType": "FirstUse",
+        "MissionGoalType": "SkillLevelUp",
+        "Step": 1,
+        "GoalCount": 2,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": null,
+        "RewardAmounts": null,
+        "Name": "스킬 레벨 {0}회 올리기",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": "SkillLevelGuide",
+        "RewardSkillShardAmount": 2,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 56,
+        "MissionCategoryType": "FirstUse",
+        "MissionGoalType": "EquipmentEnhance",
+        "Step": 1,
+        "GoalCount": 5,
+        "Point": 0,
+        "SystemUnlockType": "None",
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            2000
+        ],
+        "Name": "장비 강화 {0}회",
+        "RepeatMaxPerDay": 0,
+        "FirstUseTutorialType": "EquipmentGuide",
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionData",
+        "FolderPath": "Lobby"
+    }
+]

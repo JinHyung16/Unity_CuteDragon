@@ -1,0 +1,21 @@
+[
+    {
+        "Id": 1,
+        "Name": "특성 설정",
+        "FirstAwakenCost": 1200,
+        "AwakenBaseCost": 8000,
+        "AwakenCostGrowth": 1.008,
+        "StonePerAwakenCount": 10,
+        "SpecialPityCount": 30,
+        "NormalCommonRate": 0.8,
+        "NormalUncommonRate": 0.17,
+        "NormalRareRate": 0.03,
+        "SpecialRareRate": 0.7,
+        "SpecialEpicRate": 0.25,
+        "SpecialLegendaryRate": 0.05,
+        "FirstNormalDrawBloodlineId": 1,
+        "FirstAwakenAttackGain": 3,
+        "FilePath": "Growth/BloodlineConfigData",
+        "FolderPath": "Growth"
+    }
+]

@@ -1,0 +1,522 @@
+[
+    {
+        "Id": 1,
+        "ElementType": "Fire",
+        "Tier": 1,
+        "SkillId": 4,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "ElementType": "Fire",
+        "Tier": 3,
+        "SkillId": 4,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "ElementType": "Fire",
+        "Tier": 5,
+        "SkillId": 4,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "ElementType": "Fire",
+        "Tier": 7,
+        "SkillId": 4,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "ElementType": "Fire",
+        "Tier": 9,
+        "SkillId": 4,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 11,
+        "ElementType": "Water",
+        "Tier": 1,
+        "SkillId": 2,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 12,
+        "ElementType": "Water",
+        "Tier": 2,
+        "SkillId": 7,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 13,
+        "ElementType": "Water",
+        "Tier": 3,
+        "SkillId": 2,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 14,
+        "ElementType": "Water",
+        "Tier": 4,
+        "SkillId": 7,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 15,
+        "ElementType": "Water",
+        "Tier": 5,
+        "SkillId": 2,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 16,
+        "ElementType": "Water",
+        "Tier": 6,
+        "SkillId": 7,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 17,
+        "ElementType": "Water",
+        "Tier": 7,
+        "SkillId": 2,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 18,
+        "ElementType": "Water",
+        "Tier": 8,
+        "SkillId": 7,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 19,
+        "ElementType": "Water",
+        "Tier": 9,
+        "SkillId": 2,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 20,
+        "ElementType": "Water",
+        "Tier": 10,
+        "SkillId": 7,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 21,
+        "ElementType": "Grass",
+        "Tier": 1,
+        "SkillId": 11,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 22,
+        "ElementType": "Grass",
+        "Tier": 2,
+        "SkillId": 13,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 23,
+        "ElementType": "Grass",
+        "Tier": 3,
+        "SkillId": 11,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 24,
+        "ElementType": "Grass",
+        "Tier": 4,
+        "SkillId": 13,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 25,
+        "ElementType": "Grass",
+        "Tier": 5,
+        "SkillId": 11,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 26,
+        "ElementType": "Grass",
+        "Tier": 6,
+        "SkillId": 13,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 27,
+        "ElementType": "Grass",
+        "Tier": 7,
+        "SkillId": 11,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 28,
+        "ElementType": "Grass",
+        "Tier": 8,
+        "SkillId": 13,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 29,
+        "ElementType": "Grass",
+        "Tier": 9,
+        "SkillId": 11,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 30,
+        "ElementType": "Grass",
+        "Tier": 10,
+        "SkillId": 13,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 31,
+        "ElementType": "Earth",
+        "Tier": 1,
+        "SkillId": 14,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 32,
+        "ElementType": "Earth",
+        "Tier": 2,
+        "SkillId": 9,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 33,
+        "ElementType": "Earth",
+        "Tier": 3,
+        "SkillId": 14,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 34,
+        "ElementType": "Earth",
+        "Tier": 4,
+        "SkillId": 9,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 35,
+        "ElementType": "Earth",
+        "Tier": 5,
+        "SkillId": 14,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 36,
+        "ElementType": "Earth",
+        "Tier": 6,
+        "SkillId": 9,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 37,
+        "ElementType": "Earth",
+        "Tier": 7,
+        "SkillId": 14,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 38,
+        "ElementType": "Earth",
+        "Tier": 8,
+        "SkillId": 9,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 39,
+        "ElementType": "Earth",
+        "Tier": 9,
+        "SkillId": 14,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 40,
+        "ElementType": "Earth",
+        "Tier": 10,
+        "SkillId": 9,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 41,
+        "ElementType": "Lightning",
+        "Tier": 1,
+        "SkillId": 6,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 42,
+        "ElementType": "Lightning",
+        "Tier": 2,
+        "SkillId": 5,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 43,
+        "ElementType": "Lightning",
+        "Tier": 3,
+        "SkillId": 6,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 44,
+        "ElementType": "Lightning",
+        "Tier": 4,
+        "SkillId": 5,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 45,
+        "ElementType": "Lightning",
+        "Tier": 5,
+        "SkillId": 6,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 46,
+        "ElementType": "Lightning",
+        "Tier": 6,
+        "SkillId": 5,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 47,
+        "ElementType": "Lightning",
+        "Tier": 7,
+        "SkillId": 6,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 48,
+        "ElementType": "Lightning",
+        "Tier": 8,
+        "SkillId": 5,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 49,
+        "ElementType": "Lightning",
+        "Tier": 9,
+        "SkillId": 6,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 50,
+        "ElementType": "Lightning",
+        "Tier": 10,
+        "SkillId": 5,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 51,
+        "ElementType": "Dark",
+        "Tier": 1,
+        "SkillId": 8,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 52,
+        "ElementType": "Dark",
+        "Tier": 2,
+        "SkillId": 15,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 53,
+        "ElementType": "Dark",
+        "Tier": 3,
+        "SkillId": 8,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 54,
+        "ElementType": "Dark",
+        "Tier": 4,
+        "SkillId": 15,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 55,
+        "ElementType": "Dark",
+        "Tier": 5,
+        "SkillId": 8,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 56,
+        "ElementType": "Dark",
+        "Tier": 6,
+        "SkillId": 15,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 57,
+        "ElementType": "Dark",
+        "Tier": 7,
+        "SkillId": 8,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 58,
+        "ElementType": "Dark",
+        "Tier": 8,
+        "SkillId": 15,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 59,
+        "ElementType": "Dark",
+        "Tier": 9,
+        "SkillId": 8,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 60,
+        "ElementType": "Dark",
+        "Tier": 10,
+        "SkillId": 15,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 61,
+        "ElementType": "Light",
+        "Tier": 1,
+        "SkillId": 12,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 62,
+        "ElementType": "Light",
+        "Tier": 2,
+        "SkillId": 3,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 63,
+        "ElementType": "Light",
+        "Tier": 3,
+        "SkillId": 12,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 64,
+        "ElementType": "Light",
+        "Tier": 4,
+        "SkillId": 3,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 65,
+        "ElementType": "Light",
+        "Tier": 5,
+        "SkillId": 12,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 66,
+        "ElementType": "Light",
+        "Tier": 6,
+        "SkillId": 3,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 67,
+        "ElementType": "Light",
+        "Tier": 7,
+        "SkillId": 12,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 68,
+        "ElementType": "Light",
+        "Tier": 8,
+        "SkillId": 3,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 69,
+        "ElementType": "Light",
+        "Tier": 9,
+        "SkillId": 12,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 70,
+        "ElementType": "Light",
+        "Tier": 10,
+        "SkillId": 3,
+        "FilePath": "Growth/ElementEnhanceSkillData",
+        "FolderPath": "Growth"
+    }
+]

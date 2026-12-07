@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GameArt_Audio
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: GameArt_Audio
+  m_GUID: 807cbf65a068ba84798861ea47c58285
+  m_SerializeEntries:
+  - m_GUID: 093d4aa05ce0430e8456a468086f79b7
+    m_Address: art_audio_bgm_bgm_lobby_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a0d2f26126093d439d92b917006254d
+    m_Address: art_audio_bgm_bgm_lobby
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 228c93869a16d314f90f3a2114a31af9
+    m_Address: art_audio_sfx_sfx_result_defeat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 470162695e164a046919f978161bd43e
+    m_Address: art_audio_sfx_sfx_player_death
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5003f1de753447944a61273675b6942c
+    m_Address: art_audio_sfx_sfx_enemy_hit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54cdb40d08e7def43853ae2b71845c6b
+    m_Address: art_audio_sfx_sfx_hp_recover
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72e0a23f27d34e259f99ebc28bf31af1
+    m_Address: art_audio_sfx_sfx_level_up
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73450d059d577e84494e068eaa9f247e
+    m_Address: art_audio_sfx_sfx_result_victory
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95d8927ede5fb6941a09bfb7e3e7e446
+    m_Address: art_audio_sfx_sfx_enemy_kill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a127571cdab15de478dbf9a5e0409894
+    m_Address: art_audio_sfx_sfx_enemy_wing_flap
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a859dd7afe9647f7a557ee9a023982cc
+    m_Address: art_audio_sfx_sfx_coin_pickup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b54a91dafaa6cc3469ac693f526d9781
+    m_Address: art_audio_sfx_sfx_player_hit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c70cbedb8d414ce46b2affdcedfc5114
+    m_Address: art_audio_sfx_sfx_btn_back
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca48af2ff04d4bfc9c81282c4c35e062
+    m_Address: art_audio_bgm_bgm_battle_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d86a151a9747f4649afef852d9892b47
+    m_Address: art_audio_sfx_sfx_btn_normal
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eefd69dd024e56a43bd32b422e3d317d
+    m_Address: art_audio_sfx_sfx_item_pickup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4f52066ec294983ba6b1960eb6bcda7
+    m_Address: art_audio_bgm_bgm_lobby_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_audio
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 401c83a2d2638c9449a0547b406ed536, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 94a8a22604e7e784f89c90b4afbdb3c7, type: 2}
+    - {fileID: 11400000, guid: a771b07e3225fe34cabfdc56958d2899, type: 2}

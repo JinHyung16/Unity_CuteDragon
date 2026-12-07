@@ -1,0 +1,21 @@
+[
+    {
+        "Id": 1,
+        "StageFilledColorRgba": "#ffc233ff",
+        "StageEmptyColorRgba": "#9e99b2ff",
+        "CardStageFilledColorRgba": "#ffffffff",
+        "CardStageEmptyColorRgba": "#ffffff59",
+        "SlotFilledColorRgba": "#ffc233ff",
+        "SlotEmptyColorRgba": "#11111159",
+        "PipBlinkSeconds": 0.9,
+        "BookOpenSeconds": 0.45,
+        "BookOpenEaseType": "OutBack",
+        "CardEnterIntervalSeconds": 0.22,
+        "CardEnterSeconds": 0.3,
+        "CardEnterRise": 240,
+        "CardEnterEaseType": "OutBack",
+        "CardEnterPopScale": 1.12,
+        "FilePath": "ClientScriptableObjectData/AugmentCardStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

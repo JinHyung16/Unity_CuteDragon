@@ -1,0 +1,42 @@
+[
+    {
+        "Id": 1,
+        "Name": "vee_packet 자리1",
+        "ForwardOffset": -60,
+        "LateralOffset": -48,
+        "FilePath": "Move/MoveFormationData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 2,
+        "Name": "vee_packet 자리2",
+        "ForwardOffset": -30,
+        "LateralOffset": -24,
+        "FilePath": "Move/MoveFormationData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 3,
+        "Name": "vee_packet 자리3",
+        "ForwardOffset": 0,
+        "LateralOffset": 0,
+        "FilePath": "Move/MoveFormationData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 4,
+        "Name": "vee_packet 자리4",
+        "ForwardOffset": -30,
+        "LateralOffset": 24,
+        "FilePath": "Move/MoveFormationData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 5,
+        "Name": "vee_packet 자리5",
+        "ForwardOffset": -60,
+        "LateralOffset": 48,
+        "FilePath": "Move/MoveFormationData",
+        "FolderPath": "Move"
+    }
+]

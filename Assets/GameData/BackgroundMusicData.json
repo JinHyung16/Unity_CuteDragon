@@ -1,0 +1,46 @@
+[
+    {
+        "Id": 1,
+        "BackgroundMusicType": "Lobby",
+        "Name": "로비",
+        "ClipPath": "Audio/BGM/bgm_lobby",
+        "Loop": false,
+        "NextBackgroundMusicType": "None",
+        "PlaylistGroup": "LobbyMix",
+        "FilePath": "Sound/BackgroundMusicData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 2,
+        "BackgroundMusicType": "Lobby2",
+        "Name": "로비 2",
+        "ClipPath": "Audio/BGM/bgm_lobby_2",
+        "Loop": false,
+        "NextBackgroundMusicType": "None",
+        "PlaylistGroup": "LobbyMix",
+        "FilePath": "Sound/BackgroundMusicData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 3,
+        "BackgroundMusicType": "Lobby3",
+        "Name": "로비 3",
+        "ClipPath": "Audio/BGM/bgm_lobby_3",
+        "Loop": false,
+        "NextBackgroundMusicType": "None",
+        "PlaylistGroup": "LobbyMix",
+        "FilePath": "Sound/BackgroundMusicData",
+        "FolderPath": "Sound"
+    },
+    {
+        "Id": 4,
+        "BackgroundMusicType": "Battle",
+        "Name": "전투",
+        "ClipPath": "Audio/BGM/bgm_battle_1",
+        "Loop": true,
+        "NextBackgroundMusicType": "None",
+        "PlaylistGroup": null,
+        "FilePath": "Sound/BackgroundMusicData",
+        "FolderPath": "Sound"
+    }
+]

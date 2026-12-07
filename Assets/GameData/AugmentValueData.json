@@ -1,0 +1,312 @@
+[
+    {
+        "Id": 78,
+        "AugmentKindType": "Heartbeat",
+        "AugmentValueType": "AttackSpeed",
+        "BaseValue": 0.245,
+        "StageValue": 0.245,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 79,
+        "AugmentKindType": "DragonEye",
+        "AugmentValueType": "CriticalChance",
+        "BaseValue": 0.2,
+        "StageValue": 0.1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 83,
+        "AugmentKindType": "DragonHeart",
+        "AugmentValueType": "MaxHp",
+        "BaseValue": 0.25,
+        "StageValue": 0.1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 85,
+        "AugmentKindType": "HardScale",
+        "AugmentValueType": "DamageReduction",
+        "BaseValue": 0.15,
+        "StageValue": 0.1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 226,
+        "AugmentKindType": "Vitality",
+        "AugmentValueType": "HealAmount",
+        "BaseValue": 0.3,
+        "StageValue": 0.15,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 229,
+        "AugmentKindType": "DragonForce",
+        "AugmentValueType": "Count",
+        "BaseValue": 100,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 230,
+        "AugmentKindType": "DragonForce",
+        "AugmentValueType": "Seconds",
+        "BaseValue": 8,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 231,
+        "AugmentKindType": "DragonForce",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 0.3,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 232,
+        "AugmentKindType": "DragonForce",
+        "AugmentValueType": "AttackSpeed",
+        "BaseValue": 0.3,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 233,
+        "AugmentKindType": "BerserkBlood",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 0.4,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 234,
+        "AugmentKindType": "BerserkBlood",
+        "AugmentValueType": "DamageTaken",
+        "BaseValue": 0.3,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 235,
+        "AugmentKindType": "GlassScale",
+        "AugmentValueType": "AttackSpeed",
+        "BaseValue": 0.4,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 236,
+        "AugmentKindType": "GlassScale",
+        "AugmentValueType": "MaxHp",
+        "BaseValue": -0.25,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 237,
+        "AugmentKindType": "GoldenOath",
+        "AugmentValueType": "GoldGain",
+        "BaseValue": 0.6,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 238,
+        "AugmentKindType": "GoldenOath",
+        "AugmentValueType": "EnemyHp",
+        "BaseValue": 0.15,
+        "StageValue": 0,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 239,
+        "AugmentKindType": "Feast",
+        "AugmentValueType": "Chance",
+        "BaseValue": 0.5,
+        "StageValue": 0.25,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 240,
+        "AugmentKindType": "Feast",
+        "AugmentValueType": "HealAmount",
+        "BaseValue": 0.3,
+        "StageValue": 0.15,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 241,
+        "AugmentKindType": "Shrink",
+        "AugmentValueType": "BodyScale",
+        "BaseValue": 0.15,
+        "StageValue": 0.05,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 242,
+        "AugmentKindType": "DragonEye",
+        "AugmentValueType": "CriticalDamage",
+        "BaseValue": 0.4,
+        "StageValue": 0.2,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 243,
+        "AugmentKindType": "LeftStrength",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 1,
+        "StageValue": 1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 244,
+        "AugmentKindType": "RightStrength",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 1,
+        "StageValue": 1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 245,
+        "AugmentKindType": "SubStrength",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 0.33,
+        "StageValue": 0.33,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 246,
+        "AugmentKindType": "SubHeartbeat",
+        "AugmentValueType": "AttackSpeed",
+        "BaseValue": 0.24,
+        "StageValue": 0.24,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 247,
+        "AugmentKindType": "SubShield",
+        "AugmentValueType": "RechargeSeconds",
+        "BaseValue": 6,
+        "StageValue": -2,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 248,
+        "AugmentKindType": "SubSpread",
+        "AugmentValueType": "AreaScale",
+        "BaseValue": 0.3,
+        "StageValue": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 249,
+        "AugmentKindType": "SubSpread",
+        "AugmentValueType": "LifeScale",
+        "BaseValue": 0.3,
+        "StageValue": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 250,
+        "AugmentKindType": "SubResonance",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 0.5,
+        "StageValue": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 251,
+        "AugmentKindType": "MainGun",
+        "AugmentValueType": "Count",
+        "BaseValue": 1,
+        "StageValue": 1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 252,
+        "AugmentKindType": "LeftMainGun",
+        "AugmentValueType": "Count",
+        "BaseValue": 1,
+        "StageValue": 1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 253,
+        "AugmentKindType": "RightMainGun",
+        "AugmentValueType": "Count",
+        "BaseValue": 1,
+        "StageValue": 1,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 254,
+        "AugmentKindType": "MainGun",
+        "AugmentValueType": "DamageBonus",
+        "BaseValue": 0.3,
+        "StageValue": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Augment/AugmentValueData",
+        "FolderPath": "Augment"
+    }
+]

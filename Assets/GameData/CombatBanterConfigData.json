@@ -1,0 +1,13 @@
+[
+    {
+        "Id": 1,
+        "Name": "판 안 대사",
+        "MinSquadSize": 2,
+        "FirstStageId": 3,
+        "MaxPerRun": 2,
+        "ShowSeconds": 3.5,
+        "EventDelaySeconds": 1,
+        "FilePath": "Tutorial/CombatBanterConfigData",
+        "FolderPath": "Tutorial"
+    }
+]

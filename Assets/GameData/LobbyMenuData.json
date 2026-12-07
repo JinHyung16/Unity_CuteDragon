@@ -1,0 +1,62 @@
+[
+    {
+        "Id": 1,
+        "LobbyMenuType": "Lobby",
+        "SystemUnlockType": "Lobby",
+        "Name": "메인",
+        "IconPath": "UIIcon/ui_icon_home_0",
+        "IconActivePath": "UIIcon/ui_icon_home_0",
+        "Order": 3,
+        "SelectedIconTint": false,
+        "FilePath": "Lobby/LobbyMenuData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 3,
+        "LobbyMenuType": "Shop",
+        "SystemUnlockType": "Shop",
+        "Name": "상점",
+        "IconPath": "UIIcon/ui_icon_shop_0",
+        "IconActivePath": "UIIcon/ui_icon_shop_0",
+        "Order": 1,
+        "SelectedIconTint": false,
+        "FilePath": "Lobby/LobbyMenuData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 5,
+        "LobbyMenuType": "Elpis",
+        "SystemUnlockType": "Elpis",
+        "Name": "엘피스",
+        "IconPath": "UIIcon/ui_icon_elpis_crest",
+        "IconActivePath": "UIIcon/ui_icon_elpis_crest",
+        "Order": 2,
+        "SelectedIconTint": true,
+        "FilePath": "Lobby/LobbyMenuData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 7,
+        "LobbyMenuType": "Headquarters",
+        "SystemUnlockType": "MonsterCollection",
+        "Name": "도감",
+        "IconPath": "UIIcon/ui_icon_monster_collection",
+        "IconActivePath": "UIIcon/ui_icon_monster_collection",
+        "Order": 5,
+        "SelectedIconTint": false,
+        "FilePath": "Lobby/LobbyMenuData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 8,
+        "LobbyMenuType": "Research",
+        "SystemUnlockType": "Research",
+        "Name": "연구",
+        "IconPath": "UIIcon/ui_icon_research",
+        "IconActivePath": "UIIcon/ui_icon_research",
+        "Order": 4,
+        "SelectedIconTint": false,
+        "FilePath": "Lobby/LobbyMenuData",
+        "FolderPath": "Lobby"
+    }
+]

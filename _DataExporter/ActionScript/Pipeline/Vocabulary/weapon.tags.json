@@ -1,0 +1,361 @@
+{
+    "category": "weapon",
+    "note": "무기 전용 어휘. 무기 하나 = 파일 하나이고 발사 파라미터는 전부 fire 안에 있다 (표를 거치지 않는다).",
+    "tags": [
+        {
+            "name": "fire",
+            "kind": "block",
+            "in": ["@body"],
+            "emit": "Fire",
+            "requiresOneOf": ["visual", "weapon"],
+            "requiresOneOfMessage": "visual 이나 weapon 중 하나는 줘야 한다",
+            "summary": "쏜다. 발사 파라미터가 전부 여기 있다",
+            "emitFields": [
+                { "child": "visual", "arg": 0, "field": "Visual" },
+                { "child": "weapon", "field": "Weapon" },
+                { "child": "count", "field": "ShotCount" },
+                { "child": "spread", "field": "SpreadAngle" },
+                { "child": "spread grow", "field": "SpreadGrowPerShot" },
+                { "child": "angle offset", "field": "AimOffsetAngle" },
+                { "child": "angle step", "field": "AngleStepPerShot" },
+                { "child": "sweep angle", "field": "SweepAngle" },
+                { "child": "sweep speed", "field": "SweepSpeed" },
+                { "child": "barrel pairs", "field": "BarrelPairs" },
+                { "child": "barrel gap", "field": "BarrelGap" },
+                { "child": "barrel step", "field": "BarrelStep" },
+                { "child": "barrel phase", "field": "BarrelPhaseStep" },
+                { "child": "origin", "field": "OriginMode" },
+                { "child": "origin spread", "field": "OriginSpread" },
+                { "child": "origin inset", "field": "OriginInset" },
+                { "child": "converge", "field": "OriginConvergeDistance" },
+                { "child": "target", "field": "AimMode" },
+                { "child": "aim lead", "field": "AimLeadSeconds" },
+                { "child": "aim range", "field": "AimRange" },
+                { "child": "aim line", "field": "AimLineLength" },
+                { "child": "emit", "field": "EmitKind" },
+                { "child": "emit width", "field": "EmitWidth" },
+                { "child": "emit angle", "field": "EmitAngle" },
+                { "child": "emit length", "field": "EmitLength" },
+                { "child": "emit duration", "field": "EmitDuration" },
+                { "child": "emit grow speed", "field": "EmitGrowSpeed" },
+                { "child": "emit noise amplitude", "field": "EmitNoiseAmplitude" },
+                { "child": "emit noise frequency", "field": "EmitNoiseFrequency" },
+                { "child": "life", "field": "LifeSeconds" },
+                { "child": "on death", "field": "OnDeathWeaponCode" },
+                { "child": "carry", "field": "CarryWeaponCode" },
+                { "child": "carry interval", "field": "CarryInterval" },
+                { "child": "handler", "field": "Handler" }
+            ],
+            "args": [
+                { "name": "visual", "type": "name", "hint": "Weapon/Visual 의 시트 이름. [visual] 로 따로 적어도 된다" }
+            ]
+        },
+        {
+            "name": "visual",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "Weapon/Visual 의 시트 이름",
+            "args": [
+                { "name": "visual", "type": "name", "required": true, "hint": "Shot · Beam · Seeker" }
+            ]
+        },
+        {
+            "name": "weapon",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "자식 무기를 쏠 때만 (분열·운반)",
+            "args": [
+                { "name": "weaponCode", "type": "code", "required": true }
+            ]
+        },
+        {
+            "name": "count",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "한 번에 몇 발",
+            "args": [
+                { "name": "count", "type": "int", "required": true, "hint": "1~9" }
+            ]
+        },
+        {
+            "name": "spread",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "부채꼴 전체 각. 완전한 고리는 (발수-1) x 360 / 발수",
+            "args": [
+                { "name": "spread", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "spread grow",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "회를 거듭할수록 넓어지는 양",
+            "args": [
+                { "name": "grow", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "angle offset",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "기준각 보정",
+            "args": [
+                { "name": "offset", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "angle step",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "발사마다 도는 각 (회전 포탑)",
+            "args": [
+                { "name": "step", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "sweep angle",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "좌우로 훑는 폭. 0 이면 왕복하지 않고 계속 돈다",
+            "args": [
+                { "name": "angle", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "sweep speed",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "훑는 속도",
+            "args": [
+                { "name": "speed", "type": "float", "unit": "deg/s", "required": true }
+            ]
+        },
+        {
+            "name": "barrel pairs",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "총구 쌍. 0 이면 발사 요청 수를 쓴다",
+            "args": [
+                { "name": "pairs", "type": "int", "required": true }
+            ]
+        },
+        {
+            "name": "barrel gap",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "첫 총구 간격",
+            "args": [
+                { "name": "gap", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "barrel step",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "총구당 증가분",
+            "args": [
+                { "name": "step", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "barrel phase",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "총구마다 흔들림 위상을 벌린다",
+            "args": [
+                { "name": "phase", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "origin",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "어디서 나가나",
+            "args": [
+                { "name": "origin", "type": "name", "required": true, "enum": ["Muzzle", "Rack", "Offscreen"] }
+            ]
+        },
+        {
+            "name": "origin spread",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "원점이 벌어지는 전체 폭",
+            "args": [
+                { "name": "spread", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "origin inset",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "발사각 반대로 밀어 내는 거리",
+            "args": [
+                { "name": "inset", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "converge",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "앞 이만큼의 한 점을 겨눠 X 로 교차한다",
+            "args": [
+                { "name": "distance", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "target",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "누구를 겨누나",
+            "args": [
+                { "name": "target", "type": "name", "required": true, "enum": ["Fixed", "Nearest", "Predict"] }
+            ]
+        },
+        {
+            "name": "aim lead",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "적 이동을 앞질러 겨누는 양",
+            "args": [
+                { "name": "lead", "type": "float", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "aim range",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "조준할 거리",
+            "args": [
+                { "name": "range", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "aim line",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "조준선 길이. 판정은 없다",
+            "args": [
+                { "name": "length", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "emit",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "판정체 종류",
+            "args": [
+                { "name": "emit", "type": "name", "required": true, "enum": ["Bullet", "Beam", "Ring", "Field", "Cone"] }
+            ]
+        },
+        {
+            "name": "emit width",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "판정체 폭 (Field 는 맥동 간격)",
+            "args": [
+                { "name": "width", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "emit angle",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "부채꼴 판정체의 반각",
+            "args": [
+                { "name": "angle", "type": "float", "unit": "deg", "required": true }
+            ]
+        },
+        {
+            "name": "emit length",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "길이 (Field 는 반지름)",
+            "args": [
+                { "name": "length", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "emit duration",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "지속 시간",
+            "args": [
+                { "name": "duration", "type": "float", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "emit grow speed",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "Ring 이 퍼지는 속도",
+            "args": [
+                { "name": "speed", "type": "float", "unit": "px/s", "required": true }
+            ]
+        },
+        {
+            "name": "emit noise amplitude",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "기둥이 좌우로 굽이치는 폭",
+            "args": [
+                { "name": "amplitude", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "emit noise frequency",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "굽이치는 잦기",
+            "args": [
+                { "name": "frequency", "type": "float", "required": true }
+            ]
+        },
+        {
+            "name": "life",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "수명",
+            "args": [
+                { "name": "life", "type": "float", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "on death",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "죽을 때 쏘는 자식 무기",
+            "args": [
+                { "name": "weaponCode", "type": "code", "required": true }
+            ]
+        },
+        {
+            "name": "carry",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "날아가며 쏘는 자식 무기",
+            "args": [
+                { "name": "weaponCode", "type": "code", "required": true }
+            ]
+        },
+        {
+            "name": "carry interval",
+            "kind": "line",
+            "in": ["fire"],
+            "summary": "날아가며 쏘는 간격",
+            "args": [
+                { "name": "interval", "type": "float", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "handler",
+            "kind": "line",
+            "in": ["fire"],
+            "deprecated": true,
+            "summary": "아직 항으로 못 옮긴 레거시 계통. 흡수가 끝나면 없어진다",
+            "args": [
+                { "name": "handler", "type": "name", "required": true }
+            ]
+        }
+    ]
+}

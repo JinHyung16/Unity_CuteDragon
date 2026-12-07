@@ -1,0 +1,128 @@
+[
+    {
+        "Id": 1,
+        "DeckKey": "Deck_BodyGuard",
+        "SkillId": 12,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 2,
+        "DeckKey": "Deck_BodyGuard",
+        "SkillId": 13,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 3,
+        "DeckKey": "Deck_BodyGuard",
+        "SkillId": 9,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 4,
+        "DeckKey": "Deck_Melt",
+        "SkillId": 3,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 5,
+        "DeckKey": "Deck_Melt",
+        "SkillId": 5,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 6,
+        "DeckKey": "Deck_Melt",
+        "SkillId": 4,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 7,
+        "DeckKey": "Deck_Sweep",
+        "SkillId": 11,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 8,
+        "DeckKey": "Deck_Sweep",
+        "SkillId": 2,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 9,
+        "DeckKey": "Deck_Sweep",
+        "SkillId": 7,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 10,
+        "DeckKey": "Deck_Sweep",
+        "SkillId": 19,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 11,
+        "DeckKey": "Deck_Chase",
+        "SkillId": 8,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 12,
+        "DeckKey": "Deck_Chase",
+        "SkillId": 10,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 13,
+        "DeckKey": "Deck_Chase",
+        "SkillId": 14,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 14,
+        "DeckKey": "Deck_Chain",
+        "SkillId": 6,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 15,
+        "DeckKey": "Deck_Chain",
+        "SkillId": 5,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 16,
+        "DeckKey": "Deck_Chain",
+        "SkillId": 17,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 17,
+        "DeckKey": "Deck_Summon",
+        "SkillId": 10,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 18,
+        "DeckKey": "Deck_Summon",
+        "SkillId": 15,
+        "FilePath": "Skill/SkillDeckData",
+        "FolderPath": "Skill"
+    }
+]

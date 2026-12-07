@@ -1,0 +1,50 @@
+[
+    {
+        "Id": 1,
+        "ShopGachaType": "Skill",
+        "Order": 1,
+        "SystemUnlockType": "Shop",
+        "PityCount": 50,
+        "FreePullPerDay": 1,
+        "Name": "스킬 뽑기",
+        "ArtPath": "UILobby/ui_gacha_skill",
+        "FilePath": "Shop/ShopGachaData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 2,
+        "ShopGachaType": "Elpis",
+        "Order": 3,
+        "SystemUnlockType": "ElpisRecruit",
+        "PityCount": 50,
+        "FreePullPerDay": 1,
+        "Name": "엘피스 모집",
+        "ArtPath": "UILobby/ui_gacha_elpis",
+        "FilePath": "Shop/ShopGachaData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 4,
+        "ShopGachaType": "Core",
+        "Order": 4,
+        "SystemUnlockType": "CoreGacha",
+        "PityCount": 50,
+        "FreePullPerDay": 1,
+        "Name": "코어 뽑기",
+        "ArtPath": "UILobby/ui_gacha_core",
+        "FilePath": "Shop/ShopGachaData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 5,
+        "ShopGachaType": "ExclusiveWeapon",
+        "Order": 2,
+        "SystemUnlockType": "ExclusiveWeapon",
+        "PityCount": 50,
+        "FreePullPerDay": 1,
+        "Name": "전용 무기 뽑기",
+        "ArtPath": "UILobby/ui_gacha_weapon",
+        "FilePath": "Shop/ShopGachaData",
+        "FolderPath": "Shop"
+    }
+]

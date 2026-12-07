@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "Name": "편대 부품",
+        "PartFromStageNumber": 1,
+        "FirstStageFromPhaseNumber": 4,
+        "ScatterFillFraction": 0.5,
+        "FilePath": "Stage/FormationPartConfigData",
+        "FolderPath": "Stage"
+    }
+]

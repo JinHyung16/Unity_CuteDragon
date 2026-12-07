@@ -1,0 +1,17 @@
+[
+    {
+        "Id": 1,
+        "Name": "편대 설정",
+        "SubScale": 0.8,
+        "SubFollowSeconds": 0.15,
+        "SubOffsetX": 160,
+        "SubOffsetY": 80,
+        "SubBasicDamageScale": 0.2,
+        "SubCombatPowerScale": 0.3,
+        "WingGestureSeconds": 0.5,
+        "SubStartRatioLeft": 0.33,
+        "SubStartRatioRight": 0.67,
+        "FilePath": "Elpis/SquadConfigData",
+        "FolderPath": "Elpis"
+    }
+]

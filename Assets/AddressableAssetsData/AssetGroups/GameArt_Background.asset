@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GameArt_Background
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: GameArt_Background
+  m_GUID: f792d5374ebc4f44aa741a2623ba8414
+  m_SerializeEntries:
+  - m_GUID: 1c7af3547cdc466d9f4d3473a9fa0609
+    m_Address: art_terrain_dark_rock_fragment_128
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - game_art_background
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 401c83a2d2638c9449a0547b406ed536, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 3c91ca190534e384a8a07931d14da6e5, type: 2}
+    - {fileID: 11400000, guid: 442a3bc80a1915548b2b6705adbd920f, type: 2}

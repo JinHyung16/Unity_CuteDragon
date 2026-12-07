@@ -1,0 +1,38 @@
+[
+    {
+        "Id": 1,
+        "CoreSetType": "Assault",
+        "Order": 1,
+        "Name": "돌격",
+        "IconPath": "UIIcon/ui_icon_core_set_assault",
+        "FilePath": "Growth/CoreSetData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "CoreSetType": "Endurance",
+        "Order": 2,
+        "Name": "인내",
+        "IconPath": "UIIcon/ui_icon_core_set_endurance",
+        "FilePath": "Growth/CoreSetData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "CoreSetType": "Supply",
+        "Order": 3,
+        "Name": "보급",
+        "IconPath": "UIIcon/ui_icon_core_set_supply",
+        "FilePath": "Growth/CoreSetData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "CoreSetType": "Haste",
+        "Order": 4,
+        "Name": "가속",
+        "IconPath": "UIIcon/ui_icon_core_set_haste",
+        "FilePath": "Growth/CoreSetData",
+        "FolderPath": "Growth"
+    }
+]

@@ -1,0 +1,138 @@
+[
+    {
+        "Id": 10,
+        "ElpisId": 2,
+        "LineType": "FirstMeet",
+        "Text": "네가 마스터이구나! 사람은 처음 봐. 신기하다… 조금만 더 가까이 가 봐도 돼? 난 실비아야!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 15,
+        "ElpisId": 3,
+        "LineType": "FirstMeet",
+        "Text": "네가 새 마스터이구나. 얼굴이 핼쑥하네. 일단 이거 먹어. 오늘부터 네 앞은 내가 지킨다. 대신 다치면 혼날 줄 알아. 헤이즐이야.",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 20,
+        "ElpisId": 4,
+        "LineType": "FirstMeet",
+        "Text": "긴 잠에서 깨어 처음 본 얼굴이 당신입니다. 이 감정의 이름은 아직 모릅니다. 알 때까지 곁에 있겠습니다. 글라시아입니다.",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 25,
+        "ElpisId": 5,
+        "LineType": "FirstMeet",
+        "Text": "불의 거인 아저씨 정신 차리게 해 준 거 봤어! 멋있었어! 이제 내가 따라다닐래. 싫다고 해도 따라갈 거야! 진저야, 잘 부탁해!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 35,
+        "ElpisId": 7,
+        "LineType": "FirstMeet",
+        "Text": "데이지다! 때릴 놈 있는 데로 데려가라! 네 등 뒤는 내가 맡는다.",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 40,
+        "ElpisId": 8,
+        "LineType": "FirstMeet",
+        "Text": "코로스 따위에게 우리 도시를 빼앗기다니, 부끄러운 일이죠. 함께 되찾아야겠죠. 아우라예요. 오늘부터 당신 곁이 제 자리예요.",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 45,
+        "ElpisId": 9,
+        "LineType": "FirstMeet",
+        "Text": "셀레스트예요. 당신, 아주 흥미로운 표본이네요. 아, 실례. 흥미로운 마스터님이요. 오래 지켜봐도 될까요?",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 55,
+        "ElpisId": 11,
+        "LineType": "FirstMeet",
+        "Text": "당신이 올 줄 알았어요. 별이 그렇게 말했거든요. …사실 사흘 늦게 오실 줄 알았지만요. 그래도 기다린 보람은 있었어요.",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 61,
+        "ElpisId": 1,
+        "LineType": "Shout",
+        "Text": "받아라! 꼬마불꽃!!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 62,
+        "ElpisId": 2,
+        "LineType": "Shout",
+        "Text": "꽃잎아, 휘몰아쳐!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 63,
+        "ElpisId": 3,
+        "LineType": "Shout",
+        "Text": "결재 완료!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 64,
+        "ElpisId": 4,
+        "LineType": "Shout",
+        "Text": "서리 영혼, 가!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 65,
+        "ElpisId": 5,
+        "LineType": "Shout",
+        "Text": "번개 사탕, 튕겨라!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 67,
+        "ElpisId": 7,
+        "LineType": "Shout",
+        "Text": "낙뢰 떨어진다!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 68,
+        "ElpisId": 8,
+        "LineType": "Shout",
+        "Text": "금화 세례!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 69,
+        "ElpisId": 9,
+        "LineType": "Shout",
+        "Text": "해일이에요, 아마도요!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 71,
+        "ElpisId": 11,
+        "LineType": "Shout",
+        "Text": "덩굴아, 물어!",
+        "FilePath": "Elpis/ElpisLineData",
+        "FolderPath": "Elpis"
+    }
+]

@@ -1,0 +1,51 @@
+[
+    {
+        "Id": 1,
+        "AttackElementType": "Water",
+        "TargetElementType": "Fire",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "AttackElementType": "Fire",
+        "TargetElementType": "Grass",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "AttackElementType": "Grass",
+        "TargetElementType": "Earth",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "AttackElementType": "Earth",
+        "TargetElementType": "Lightning",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "AttackElementType": "Lightning",
+        "TargetElementType": "Water",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 6,
+        "AttackElementType": "Light",
+        "TargetElementType": "Dark",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "AttackElementType": "Dark",
+        "TargetElementType": "Light",
+        "FilePath": "Elpis/ElementMatchupData",
+        "FolderPath": "Elpis"
+    }
+]

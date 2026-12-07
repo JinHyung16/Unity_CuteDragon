@@ -1,0 +1,9 @@
+[
+    {
+        "Id": 1,
+        "BulletType": "Player",
+        "HeightMultiplier": 6,
+        "FilePath": "Combat/CombatBulletData",
+        "FolderPath": "Combat"
+    }
+]

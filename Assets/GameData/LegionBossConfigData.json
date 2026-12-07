@@ -1,0 +1,13 @@
+[
+    {
+        "Id": 1,
+        "CooldownMultiplier": 1,
+        "RateMultiplier": 1,
+        "DeathRingVisualPath": "Weapon/Visual/Enemy/DeathRing",
+        "DeathRingColorType": "White",
+        "SequenceCycleMinSeconds": 15,
+        "SequenceCycleMaxSeconds": 20,
+        "FilePath": "Enemy/LegionBoss/LegionBossConfigData",
+        "FolderPath": "Enemy/LegionBoss"
+    }
+]

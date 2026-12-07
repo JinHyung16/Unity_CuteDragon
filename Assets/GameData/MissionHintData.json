@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "MissionHintType": "EmptyEquipSlot",
+        "SystemUnlockType": "Equipment",
+        "LobbyMenuType": "Elpis",
+        "Name": "장비 칸이 비어 있어요",
+        "FilePath": "Lobby/MissionHintData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 2,
+        "MissionHintType": "UpgradeGoldReady",
+        "SystemUnlockType": "Elpis",
+        "LobbyMenuType": "Elpis",
+        "Name": "강화할 골드가 쌓였어요",
+        "FilePath": "Lobby/MissionHintData",
+        "FolderPath": "Lobby"
+    }
+]

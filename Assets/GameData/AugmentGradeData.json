@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "AugmentGradeType": "Common",
+        "Name": "일반",
+        "ColorType": "AugmentGradeCommon",
+        "AfterEliteMultiplier": 1,
+        "FilePath": "Augment/AugmentGradeData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2,
+        "AugmentGradeType": "Rare",
+        "Name": "희귀",
+        "ColorType": "AugmentGradeRare",
+        "AfterEliteMultiplier": 2,
+        "FilePath": "Augment/AugmentGradeData",
+        "FolderPath": "Augment"
+    }
+]

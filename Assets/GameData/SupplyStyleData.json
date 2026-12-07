@@ -1,0 +1,24 @@
+[
+    {
+        "Id": 1,
+        "FlySeconds": 0.35,
+        "FlyEaseType": "InQuad",
+        "PinFlySeconds": 0.4,
+        "SpinSeconds": 3.4,
+        "SpinTurns": 2,
+        "SpinEaseType": "OutCubic",
+        "GlowIntervalSeconds": 0.35,
+        "CardIntervalSeconds": 0.3,
+        "CardPopScale": 1.12,
+        "CardPopSeconds": 0.2,
+        "CardFadeSeconds": 0.08,
+        "NearMissCount": 2,
+        "NearMissHoldSeconds": 0.45,
+        "SparkleCountPerStep": 6,
+        "SparkleLifeSeconds": 0.6,
+        "SparkleRadius": 70,
+        "SparkleSize": 64,
+        "FilePath": "ClientScriptableObjectData/SupplyStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

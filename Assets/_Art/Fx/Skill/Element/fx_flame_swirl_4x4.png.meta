@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 201e43cd12870c04b9ad368293a4c586
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7999542326614118726
+    second: fx_flame_swirl_4x4_0
+  - first:
+      213: -5781979082217526100
+    second: fx_flame_swirl_4x4_1
+  - first:
+      213: 534372726452652000
+    second: fx_flame_swirl_4x4_2
+  - first:
+      213: 2153024722401139137
+    second: fx_flame_swirl_4x4_3
+  - first:
+      213: -851514844797416368
+    second: fx_flame_swirl_4x4_4
+  - first:
+      213: -4183653372859938191
+    second: fx_flame_swirl_4x4_5
+  - first:
+      213: 5571199386268371946
+    second: fx_flame_swirl_4x4_6
+  - first:
+      213: 5004423992305720175
+    second: fx_flame_swirl_4x4_7
+  - first:
+      213: -7311766519176432769
+    second: fx_flame_swirl_4x4_8
+  - first:
+      213: 2861874654630158929
+    second: fx_flame_swirl_4x4_9
+  - first:
+      213: 4134332052837044405
+    second: fx_flame_swirl_4x4_10
+  - first:
+      213: 7558035188425326344
+    second: fx_flame_swirl_4x4_11
+  - first:
+      213: 8362971655082501644
+    second: fx_flame_swirl_4x4_12
+  - first:
+      213: 306417505690196104
+    second: fx_flame_swirl_4x4_13
+  - first:
+      213: -3252036321853580728
+    second: fx_flame_swirl_4x4_14
+  - first:
+      213: 4476938143520304602
+    second: fx_flame_swirl_4x4_15
+  - first:
+      213: -2786935585889825794
+    second: fx_flame_swirl_4x4_16
+  - first:
+      213: 8201959844167059166
+    second: fx_flame_swirl_4x4_17
+  - first:
+      213: -7072728874618351332
+    second: fx_flame_swirl_4x4_18
+  - first:
+      213: -2186042455979935277
+    second: fx_flame_swirl_4x4_19
+  - first:
+      213: -5473285009370348951
+    second: fx_flame_swirl_4x4_20
+  - first:
+      213: -3246014522183895292
+    second: fx_flame_swirl_4x4_21
+  - first:
+      213: 6002330977208222562
+    second: fx_flame_swirl_4x4_22
+  - first:
+      213: 7654963586055872116
+    second: fx_flame_swirl_4x4_23
+  - first:
+      213: 6481642174771323602
+    second: fx_flame_swirl_4x4_24
+  - first:
+      213: 543144916389214581
+    second: fx_flame_swirl_4x4_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 402
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abea67823aaebf090800000000000000
+      internalID: -7999542326614118726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 400
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac6fa1b8a842cfa0800000000000000
+      internalID: -5781979082217526100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 400
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e70ed9d9297a6700800000000000000
+      internalID: 534372726452652000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 399
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c99a5be39411ed10800000000000000
+      internalID: 2153024722401139137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cc0ea92cfce24f0800000000000000
+      internalID: -851514844797416368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 272
+        width: 93
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a815f5c6da0f5c0800000000000000
+      internalID: -4183653372859938191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 276
+        width: 95
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb86670350e05d40800000000000000
+      internalID: 5571199386268371946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 274
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b13de3b19437540800000000000000
+      internalID: 5004423992305720175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 312
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73f4e71713678a90800000000000000
+      internalID: -7311766519176432769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 271
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152ace4e5db67b720800000000000000
+      internalID: 2861874654630158929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 187
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b01dd0f819106930800000000000000
+      internalID: 4134332052837044405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 224
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f7efda5f883e860800000000000000
+      internalID: 7558035188425326344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 187
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c066adf496e3f0470800000000000000
+      internalID: 8362971655082501644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 145
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88810a3191d904400800000000000000
+      internalID: 306417505690196104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 143
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84adf3ff1327ed2d0800000000000000
+      internalID: -3252036321853580728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 187
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addaced8587412e30800000000000000
+      internalID: 4476938143520304602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 143
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb4427b9d0d259d0800000000000000
+      internalID: -2786935585889825794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 162
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6889db50733d170800000000000000
+      internalID: 8201959844167059166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 188
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1199bbbf8e98dd90800000000000000
+      internalID: -7072728874618351332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 143
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9b46be7fd99a1e0800000000000000
+      internalID: -2186042455979935277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 41
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962820e584cfa04b0800000000000000
+      internalID: -5473285009370348951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 18
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407387d7df6d3f2d0800000000000000
+      internalID: -3246014522183895292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_22
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 18
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c1d8d8309c4350800000000000000
+      internalID: 6002330977208222562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_23
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 72
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e1963e2d4eb3a60800000000000000
+      internalID: 7654963586055872116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_24
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 60
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d26f6c773b63f950800000000000000
+      internalID: 6481642174771323602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flame_swirl_4x4_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 16
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57930fa7c63a98700800000000000000
+      internalID: 543144916389214581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flame_swirl_4x4_0: -7999542326614118726
+      fx_flame_swirl_4x4_1: -5781979082217526100
+      fx_flame_swirl_4x4_10: 4134332052837044405
+      fx_flame_swirl_4x4_11: 7558035188425326344
+      fx_flame_swirl_4x4_12: 8362971655082501644
+      fx_flame_swirl_4x4_13: 306417505690196104
+      fx_flame_swirl_4x4_14: -3252036321853580728
+      fx_flame_swirl_4x4_15: 4476938143520304602
+      fx_flame_swirl_4x4_16: -2786935585889825794
+      fx_flame_swirl_4x4_17: 8201959844167059166
+      fx_flame_swirl_4x4_18: -7072728874618351332
+      fx_flame_swirl_4x4_19: -2186042455979935277
+      fx_flame_swirl_4x4_2: 534372726452652000
+      fx_flame_swirl_4x4_20: -5473285009370348951
+      fx_flame_swirl_4x4_21: -3246014522183895292
+      fx_flame_swirl_4x4_22: 6002330977208222562
+      fx_flame_swirl_4x4_23: 7654963586055872116
+      fx_flame_swirl_4x4_24: 6481642174771323602
+      fx_flame_swirl_4x4_25: 543144916389214581
+      fx_flame_swirl_4x4_3: 2153024722401139137
+      fx_flame_swirl_4x4_4: -851514844797416368
+      fx_flame_swirl_4x4_5: -4183653372859938191
+      fx_flame_swirl_4x4_6: 5571199386268371946
+      fx_flame_swirl_4x4_7: 5004423992305720175
+      fx_flame_swirl_4x4_8: -7311766519176432769
+      fx_flame_swirl_4x4_9: 2861874654630158929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

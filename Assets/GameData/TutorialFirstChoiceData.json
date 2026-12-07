@@ -1,0 +1,58 @@
+[
+    {
+        "Id": 1,
+        "AugmentKindType": "Fireball",
+        "Guided": true,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 2,
+        "AugmentKindType": "BabyDragon",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 3,
+        "AugmentKindType": "CuttingWind",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 4,
+        "AugmentKindType": "LaserBeam",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 5,
+        "AugmentKindType": "DragonClaw",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 6,
+        "AugmentKindType": "TailSpin",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 7,
+        "AugmentKindType": "ShadowRelease",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    },
+    {
+        "Id": 8,
+        "AugmentKindType": "WishPearl",
+        "Guided": false,
+        "FilePath": "Tutorial/TutorialFirstChoiceData",
+        "FolderPath": "Tutorial"
+    }
+]

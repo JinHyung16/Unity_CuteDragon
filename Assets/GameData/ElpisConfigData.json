@@ -1,0 +1,19 @@
+[
+    {
+        "Id": 1,
+        "Name": "히어로 설정",
+        "ExtraLineDamageRatio": 0.4,
+        "BounceSearchRange": 500,
+        "ProjectileColumnOffset": 22,
+        "ElpisScale": 2,
+        "ElpisMoveSpeedMultiplier": 1.8,
+        "ProjectileSweepEnabled": 1,
+        "ElpisScreenPositionY": 0.8,
+        "ElpisBodyWidth": 200,
+        "ProjectileRadius": 13.5,
+        "ProjectileLength": 103.5,
+        "SubProjectileScale": 0.7,
+        "FilePath": "Elpis/ElpisConfigData",
+        "FolderPath": "Elpis"
+    }
+]

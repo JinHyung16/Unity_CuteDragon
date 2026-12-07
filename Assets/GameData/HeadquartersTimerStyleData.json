@@ -1,0 +1,10 @@
+[
+    {
+        "Id": 1,
+        "TimerSeconds": 3,
+        "LabelSeconds": 1.5,
+        "FadeSeconds": 0.4,
+        "FilePath": "ClientScriptableObjectData/HeadquartersTimerStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "Id": 1,
+        "PathType": "DoubleLoop",
+        "Closed": 0,
+        "PointCount": 14,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 2,
+        "PathType": "Snake",
+        "Closed": 0,
+        "PointCount": 11,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 3,
+        "PathType": "Sweep",
+        "Closed": 1,
+        "PointCount": 10,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 4,
+        "PathType": "Wedge",
+        "Closed": 0,
+        "PointCount": 9,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 5,
+        "PathType": "Rain",
+        "Closed": 0,
+        "PointCount": 4,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 6,
+        "PathType": "Solo",
+        "Closed": 0,
+        "PointCount": 10,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 7,
+        "PathType": "Peel",
+        "Closed": 0,
+        "PointCount": 9,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 8,
+        "PathType": "AssassinS",
+        "Closed": 0,
+        "PointCount": 6,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 9,
+        "PathType": "AssassinMirrorS",
+        "Closed": 0,
+        "PointCount": 6,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 10,
+        "PathType": "AssassinLine",
+        "Closed": 0,
+        "PointCount": 5,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 11,
+        "PathType": "AssassinSquare",
+        "Closed": 0,
+        "PointCount": 7,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    },
+    {
+        "Id": 12,
+        "PathType": "AssassinZ",
+        "Closed": 0,
+        "PointCount": 6,
+        "FilePath": "Move/MovePathData",
+        "FolderPath": "Move"
+    }
+]

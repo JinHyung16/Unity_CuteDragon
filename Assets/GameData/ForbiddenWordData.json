@@ -1,0 +1,110 @@
+[
+    {
+        "Id": 1,
+        "Word": "운영자",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 2,
+        "Word": "관리자",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 3,
+        "Word": "운영진",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 4,
+        "Word": "개발자",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 5,
+        "Word": "GM",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 6,
+        "Word": "Admin",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 7,
+        "Word": "Operator",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 9,
+        "Word": "시발",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 10,
+        "Word": "씨발",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 11,
+        "Word": "병신",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 12,
+        "Word": "개새끼",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 13,
+        "Word": "좆",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 14,
+        "Word": "지랄",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 15,
+        "Word": "니미",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 16,
+        "Word": "느금",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 17,
+        "Word": "fuck",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 18,
+        "Word": "shit",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 19,
+        "Word": "bitch",
+        "FilePath": "Common/ForbiddenWordData",
+        "FolderPath": "Common"
+    }
+]

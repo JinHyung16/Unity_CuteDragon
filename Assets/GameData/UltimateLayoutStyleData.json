@@ -1,0 +1,12 @@
+[
+    {
+        "Id": 1,
+        "ElpisX": 0.02,
+        "ElpisY": 0.14,
+        "ElpisRightX": 0.98,
+        "ElpisRightY": 0.14,
+        "FrameGlowThickness": 2,
+        "FilePath": "ClientScriptableObjectData/UltimateLayoutStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

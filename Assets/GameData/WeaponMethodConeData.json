@@ -1,0 +1,18 @@
+[
+    {
+        "Id": 2,
+        "Name": "작열 브레스",
+        "Range": null,
+        "Arc": null,
+        "DurationSeconds": null,
+        "BurnSeconds": 0,
+        "BurnFraction": 0,
+        "IntroSeconds": 0.16,
+        "OutroSeconds": 0.2,
+        "FlickerAmount": 0.045,
+        "FlickerSpeed": 26,
+        "StartOffset": 120,
+        "FilePath": "Weapon/Method/Skill/Breath",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

@@ -1,0 +1,33 @@
+[
+    {
+        "Id": 1,
+        "FirstMilestoneGoldPerStage": 35,
+        "ClearDiamond": 30,
+        "UpperModeMultiplier": 2.5,
+        "ClearShard": 2,
+        "MiddleClearGoldPerChapter": 2300,
+        "MiddleClearDiamond": 50,
+        "EndClearGoldPerChapter": 2900,
+        "EndClearDiamond": 100,
+        "KillGoldScale": 0.56,
+        "MeteorBonusGoldBase": 150,
+        "MeteorBonusGoldPerStage": 45,
+        "ClearGoldBase": 60,
+        "ClearGoldPerStage": 40,
+        "ClearEquipmentTicket": 3,
+        "ClearCore": 1,
+        "ClearBloodStone": 0,
+        "SecondMilestoneGoldPerStage": 70,
+        "SecondMilestoneDiamond": 10,
+        "FirstMilestoneWave": 4,
+        "SkillGuideStageNumber": 3,
+        "SecondMilestoneWave": 8,
+        "RewardGoldReference": 5000,
+        "CorruptedCoreHitCount": 8,
+        "CorruptedCoreAutoPurifySeconds": 8,
+        "CorruptedCoreAcquirePopupSeconds": 2,
+        "CorruptedCoreDescendSeconds": 1.5,
+        "FilePath": "Stage/StageRewardConfigData",
+        "FolderPath": "Stage"
+    }
+]

@@ -1,0 +1,142 @@
+[
+    {
+        "Id": 1,
+        "MissionCategoryType": "Daily",
+        "Point": 20,
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            2500
+        ],
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 2,
+        "MissionCategoryType": "Daily",
+        "Point": 40,
+        "RewardCurrencyIds": [
+            3
+        ],
+        "RewardAmounts": [
+            10
+        ],
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 3,
+        "MissionCategoryType": "Daily",
+        "Point": 60,
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            5000
+        ],
+        "RewardSkillShardAmount": 3,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 4,
+        "MissionCategoryType": "Daily",
+        "Point": 80,
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            20
+        ],
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 5,
+        "MissionCategoryType": "Daily",
+        "Point": 100,
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            50
+        ],
+        "RewardSkillShardAmount": 5,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 6,
+        "MissionCategoryType": "Weekly",
+        "Point": 20,
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            2000
+        ],
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 7,
+        "MissionCategoryType": "Weekly",
+        "Point": 40,
+        "RewardCurrencyIds": [
+            3
+        ],
+        "RewardAmounts": [
+            30
+        ],
+        "RewardSkillShardAmount": 10,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 8,
+        "MissionCategoryType": "Weekly",
+        "Point": 60,
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            100
+        ],
+        "RewardSkillShardAmount": 0,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 9,
+        "MissionCategoryType": "Weekly",
+        "Point": 80,
+        "RewardCurrencyIds": [
+            1
+        ],
+        "RewardAmounts": [
+            5000
+        ],
+        "RewardSkillShardAmount": 20,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    },
+    {
+        "Id": 10,
+        "MissionCategoryType": "Weekly",
+        "Point": 100,
+        "RewardCurrencyIds": [
+            2
+        ],
+        "RewardAmounts": [
+            300
+        ],
+        "RewardSkillShardAmount": 30,
+        "FilePath": "Lobby/MissionPointRewardData",
+        "FolderPath": "Lobby"
+    }
+]

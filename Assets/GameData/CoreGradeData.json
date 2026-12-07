@@ -1,0 +1,62 @@
+[
+    {
+        "Id": 1,
+        "CoreGradeType": "Common",
+        "Name": "일반",
+        "MergeCount": 5,
+        "SubLineCount": 0,
+        "ActionLineCount": 0,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "CoreGradeType": "Uncommon",
+        "Name": "고급",
+        "MergeCount": 5,
+        "SubLineCount": 1,
+        "ActionLineCount": 0,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "CoreGradeType": "Rare",
+        "Name": "희귀",
+        "MergeCount": 4,
+        "SubLineCount": 2,
+        "ActionLineCount": 0,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "CoreGradeType": "Epic",
+        "Name": "영웅",
+        "MergeCount": 4,
+        "SubLineCount": 2,
+        "ActionLineCount": 1,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "CoreGradeType": "Legendary",
+        "Name": "전설",
+        "MergeCount": 3,
+        "SubLineCount": 3,
+        "ActionLineCount": 1,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "CoreGradeType": "Mythic",
+        "Name": "신화",
+        "MergeCount": 0,
+        "SubLineCount": 3,
+        "ActionLineCount": 2,
+        "FilePath": "Growth/CoreGradeData",
+        "FolderPath": "Growth"
+    }
+]

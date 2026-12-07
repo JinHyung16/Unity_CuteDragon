@@ -1,0 +1,1906 @@
+fileFormatVersion: 2
+guid: af1cc8fea9c94fa429b39abce331774a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2716486160327259132
+    second: fx_flipbook_stamp_dust_4x2_0
+  - first:
+      213: 9066471200328561151
+    second: fx_flipbook_stamp_dust_4x2_1
+  - first:
+      213: 5265425648981490200
+    second: fx_flipbook_stamp_dust_4x2_2
+  - first:
+      213: -7027191010391897608
+    second: fx_flipbook_stamp_dust_4x2_3
+  - first:
+      213: 7346145306934788074
+    second: fx_flipbook_stamp_dust_4x2_4
+  - first:
+      213: -1906520374881562478
+    second: fx_flipbook_stamp_dust_4x2_5
+  - first:
+      213: -8471752593816945196
+    second: fx_flipbook_stamp_dust_4x2_6
+  - first:
+      213: -6443053149915078233
+    second: fx_flipbook_stamp_dust_4x2_7
+  - first:
+      213: -8080899961861146956
+    second: fx_flipbook_stamp_dust_4x2_8
+  - first:
+      213: -2669978883459773578
+    second: fx_flipbook_stamp_dust_4x2_9
+  - first:
+      213: 2661008760484735090
+    second: fx_flipbook_stamp_dust_4x2_10
+  - first:
+      213: 4382912417678260056
+    second: fx_flipbook_stamp_dust_4x2_11
+  - first:
+      213: -3089639597675589298
+    second: fx_flipbook_stamp_dust_4x2_12
+  - first:
+      213: -3855408638513781326
+    second: fx_flipbook_stamp_dust_4x2_13
+  - first:
+      213: -9169606020439350501
+    second: fx_flipbook_stamp_dust_4x2_14
+  - first:
+      213: -7630270105901643625
+    second: fx_flipbook_stamp_dust_4x2_15
+  - first:
+      213: -452886450208383172
+    second: fx_flipbook_stamp_dust_4x2_16
+  - first:
+      213: 6069462830623304911
+    second: fx_flipbook_stamp_dust_4x2_17
+  - first:
+      213: 7155352108921843170
+    second: fx_flipbook_stamp_dust_4x2_18
+  - first:
+      213: 134788172559877496
+    second: fx_flipbook_stamp_dust_4x2_19
+  - first:
+      213: 3250235618127289828
+    second: fx_flipbook_stamp_dust_4x2_20
+  - first:
+      213: -5438768091250347833
+    second: fx_flipbook_stamp_dust_4x2_21
+  - first:
+      213: 3167576465785386981
+    second: fx_flipbook_stamp_dust_4x2_22
+  - first:
+      213: -1575493962562445779
+    second: fx_flipbook_stamp_dust_4x2_23
+  - first:
+      213: -7395053896327791947
+    second: fx_flipbook_stamp_dust_4x2_24
+  - first:
+      213: -8159316780191476328
+    second: fx_flipbook_stamp_dust_4x2_25
+  - first:
+      213: -2790105109144871028
+    second: fx_flipbook_stamp_dust_4x2_26
+  - first:
+      213: 8432093183805450128
+    second: fx_flipbook_stamp_dust_4x2_27
+  - first:
+      213: -302023385072918236
+    second: fx_flipbook_stamp_dust_4x2_28
+  - first:
+      213: 4177333196180567955
+    second: fx_flipbook_stamp_dust_4x2_29
+  - first:
+      213: 3495694809095360078
+    second: fx_flipbook_stamp_dust_4x2_30
+  - first:
+      213: -7938905564862903
+    second: fx_flipbook_stamp_dust_4x2_31
+  - first:
+      213: 2579788318275086008
+    second: fx_flipbook_stamp_dust_4x2_32
+  - first:
+      213: 6964861145516960601
+    second: fx_flipbook_stamp_dust_4x2_33
+  - first:
+      213: -7861248006583533098
+    second: fx_flipbook_stamp_dust_4x2_34
+  - first:
+      213: 7444905393845596068
+    second: fx_flipbook_stamp_dust_4x2_35
+  - first:
+      213: 3015237687374753790
+    second: fx_flipbook_stamp_dust_4x2_36
+  - first:
+      213: -3911792343688455102
+    second: fx_flipbook_stamp_dust_4x2_37
+  - first:
+      213: 637388173314254343
+    second: fx_flipbook_stamp_dust_4x2_38
+  - first:
+      213: -1178205284617431069
+    second: fx_flipbook_stamp_dust_4x2_39
+  - first:
+      213: -1550759144581887635
+    second: fx_flipbook_stamp_dust_4x2_40
+  - first:
+      213: -9140026362827522169
+    second: fx_flipbook_stamp_dust_4x2_41
+  - first:
+      213: -7507185726116996234
+    second: fx_flipbook_stamp_dust_4x2_42
+  - first:
+      213: 7604653675884101925
+    second: fx_flipbook_stamp_dust_4x2_43
+  - first:
+      213: 619238826221480553
+    second: fx_flipbook_stamp_dust_4x2_44
+  - first:
+      213: -5840133319589216345
+    second: fx_flipbook_stamp_dust_4x2_45
+  - first:
+      213: 8146974105117659842
+    second: fx_flipbook_stamp_dust_4x2_46
+  - first:
+      213: 9039122179986143904
+    second: fx_flipbook_stamp_dust_4x2_47
+  - first:
+      213: -8218897801787399714
+    second: fx_flipbook_stamp_dust_4x2_48
+  - first:
+      213: -7497866743939517671
+    second: fx_flipbook_stamp_dust_4x2_49
+  - first:
+      213: 7493158411987379728
+    second: fx_flipbook_stamp_dust_4x2_50
+  - first:
+      213: 4043926313427028063
+    second: fx_flipbook_stamp_dust_4x2_51
+  - first:
+      213: 187694930644203265
+    second: fx_flipbook_stamp_dust_4x2_52
+  - first:
+      213: -2548093312103817972
+    second: fx_flipbook_stamp_dust_4x2_53
+  - first:
+      213: -9171003493203856374
+    second: fx_flipbook_stamp_dust_4x2_54
+  - first:
+      213: 4652780480960508709
+    second: fx_flipbook_stamp_dust_4x2_55
+  - first:
+      213: 4951192948161244505
+    second: fx_flipbook_stamp_dust_4x2_56
+  - first:
+      213: -4385542778642955164
+    second: fx_flipbook_stamp_dust_4x2_57
+  - first:
+      213: 6375897784621275125
+    second: fx_flipbook_stamp_dust_4x2_58
+  - first:
+      213: 2687411886491598497
+    second: fx_flipbook_stamp_dust_4x2_59
+  - first:
+      213: 2494304833425966972
+    second: fx_flipbook_stamp_dust_4x2_60
+  - first:
+      213: 5869141775677792950
+    second: fx_flipbook_stamp_dust_4x2_61
+  - first:
+      213: 2610497997839368530
+    second: fx_flipbook_stamp_dust_4x2_62
+  - first:
+      213: 1689399565792320911
+    second: fx_flipbook_stamp_dust_4x2_63
+  - first:
+      213: -4493829898861342306
+    second: fx_flipbook_stamp_dust_4x2_64
+  - first:
+      213: 6585830720560028174
+    second: fx_flipbook_stamp_dust_4x2_65
+  - first:
+      213: -7528031265340593129
+    second: fx_flipbook_stamp_dust_4x2_66
+  - first:
+      213: 8065717682051822754
+    second: fx_flipbook_stamp_dust_4x2_67
+  - first:
+      213: -9089112900063667543
+    second: fx_flipbook_stamp_dust_4x2_68
+  - first:
+      213: 371464250308988714
+    second: fx_flipbook_stamp_dust_4x2_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 468
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3329f25c5e2b520800000000000000
+      internalID: 2716486160327259132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 456
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1b4ed358392dd70800000000000000
+      internalID: 9066471200328561151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 419
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ab5c6fabc821940800000000000000
+      internalID: 5265425648981490200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 481
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9c5c8f1076a7e90800000000000000
+      internalID: -7027191010391897608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 475
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef30403c30c2f560800000000000000
+      internalID: 7346145306934788074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 433
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290d32af1ddaa85e0800000000000000
+      internalID: -1906520374881562478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 310
+        width: 143
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddfb84b6e94e6a80800000000000000
+      internalID: -8471752593816945196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 298
+        width: 197
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1a9520c4da596a0800000000000000
+      internalID: -6443053149915078233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 369
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b67cc39c40eadf80800000000000000
+      internalID: -8080899961861146956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 447
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b06950a5452fad0800000000000000
+      internalID: -2669978883459773578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 406
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27825e87e5dcde420800000000000000
+      internalID: 2661008760484735090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 446
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8577c594f9b33dc30800000000000000
+      internalID: 4382912417678260056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 361
+        width: 70
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41d090d7256f15d0800000000000000
+      internalID: -3089639597675589298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 379
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5e9652546de7ac0800000000000000
+      internalID: -3855408638513781326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 387
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13ed6538e30fb080800000000000000
+      internalID: -9169606020439350501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 293
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798437df3c5db1690800000000000000
+      internalID: -7630270105901643625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 350
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fddbb4c2607b9f0800000000000000
+      internalID: -452886450208383172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 303
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc2dbc79401b3450800000000000000
+      internalID: 6069462830623304911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 368
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ede02715daec4360800000000000000
+      internalID: 7155352108921843170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 353
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8750b59f02dded100800000000000000
+      internalID: 134788172559877496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 333
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed9ccef2182b1d20800000000000000
+      internalID: 3250235618127289828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_21
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 305
+        width: 76
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c03b41ac3d9584b0800000000000000
+      internalID: -5438768091250347833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_22
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 310
+        width: 68
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7760a530e75fb20800000000000000
+      internalID: 3167576465785386981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_23
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 287
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e51bf9698b22ae0800000000000000
+      internalID: -1575493962562445779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_24
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 284
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba738679ad7f5990800000000000000
+      internalID: -7395053896327791947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_25
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 282
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8959dca4e9844ce80800000000000000
+      internalID: -8159316780191476328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_26
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 290
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fda639f2e8749d0800000000000000
+      internalID: -2790105109144871028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_27
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 280
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09767b55310d40570800000000000000
+      internalID: 8432093183805450128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_28
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 215
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4212edad45ffecbf0800000000000000
+      internalID: -302023385072918236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 176
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3973ac2d86ed8f930800000000000000
+      internalID: 4177333196180567955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_30
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 206
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e4e4b68e3338030800000000000000
+      internalID: 3495694809095360078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_31
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 180
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946a6e18b9bc3eff0800000000000000
+      internalID: -7938905564862903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_32
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 199
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b62d72aecf3dc320800000000000000
+      internalID: 2579788318275086008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_33
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 173
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b65787f4828a060800000000000000
+      internalID: 6964861145516960601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 154
+        width: 70
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d14754b69c37e290800000000000000
+      internalID: -7861248006583533098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_35
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 175
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af6e8ac20e915760800000000000000
+      internalID: 7444905393845596068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_36
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 155
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effa75583b648d920800000000000000
+      internalID: 3015237687374753790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_37
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 187
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c5b57c69586b9c0800000000000000
+      internalID: -3911792343688455102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_38
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 171
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7066e66aa2578d800800000000000000
+      internalID: 637388173314254343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_39
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 171
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7d3e9398c26afe0800000000000000
+      internalID: -1178205284617431069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_40
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 145
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69020736c89a7ae0800000000000000
+      internalID: -1550759144581887635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_41
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 120
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fb5fde27a182180800000000000000
+      internalID: -9140026362827522169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_42
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 124
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bd9eb5b5e11d790800000000000000
+      internalID: -7507185726116996234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_43
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 157
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521c0fe1a38298960800000000000000
+      internalID: 7604653675884101925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_44
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 151
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aaf0c7e6af79800800000000000000
+      internalID: 619238826221480553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_45
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 124
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af36fc20bda3fea0800000000000000
+      internalID: -5840133319589216345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_46
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 138
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c218d9b8cddf0170800000000000000
+      internalID: 8146974105117659842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_47
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 134
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aabd6b3bb9617d70800000000000000
+      internalID: 9039122179986143904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_48
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 133
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1293faefb90fd80800000000000000
+      internalID: -8218897801787399714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_49
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 131
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913354afbe932f790800000000000000
+      internalID: -7497866743939517671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_50
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 98
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016ec3010eb0df760800000000000000
+      internalID: 7493158411987379728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_51
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 121
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f584ca17e89ee1830800000000000000
+      internalID: 4043926313427028063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_52
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 96
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10770338b83da9200800000000000000
+      internalID: 187694930644203265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_53
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 51
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dd08d02aa53acd0800000000000000
+      internalID: -2548093312103817972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_54
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 52
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04b7b9b9ec0ab080800000000000000
+      internalID: -9171003493203856374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_55
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 88
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523b589223ff19040800000000000000
+      internalID: 4652780480960508709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_56
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 63
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de199f0cb26b440800000000000000
+      internalID: 4951192948161244505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_57
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46405b3141c6323c0800000000000000
+      internalID: -4385542778642955164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_58
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 62
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f71d80114dbb7850800000000000000
+      internalID: 6375897784621275125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_59
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 82
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae7e7b4fda9b4520800000000000000
+      internalID: 2687411886491598497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_60
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 71
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7705e5d70d8d9220800000000000000
+      internalID: 2494304833425966972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_61
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 81
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b22ea35951637150800000000000000
+      internalID: 5869141775677792950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_62
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 51
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2518518191a5a3420800000000000000
+      internalID: 2610497997839368530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_63
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 51
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d10ca44f3f17710800000000000000
+      internalID: 1689399565792320911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_64
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 58
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91175d2485b2a1c0800000000000000
+      internalID: -4493829898861342306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_65
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 55
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ad5d9a522956b50800000000000000
+      internalID: 6585830720560028174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_66
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 64
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ce65b037f078790800000000000000
+      internalID: -7528031265340593129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_67
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 37
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a439417f7f2fef60800000000000000
+      internalID: 8065717682051822754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_68
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 28
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aad84c39fbfcd180800000000000000
+      internalID: -9089112900063667543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_stamp_dust_4x2_69
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 51
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f8c6e74c4b72500800000000000000
+      internalID: 371464250308988714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

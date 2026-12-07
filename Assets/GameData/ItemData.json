@@ -1,0 +1,218 @@
+[
+    {
+        "Id": 1,
+        "ItemType": "Wing",
+        "IconPath": null,
+        "UsageText": "스테이지 입장",
+        "SourceText": "시간이 지나면 차오름, 계정 레벨업, 보상, 광고, 미션, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 2,
+        "ItemType": "Gold",
+        "IconPath": null,
+        "UsageText": "엘피스 레벨과 별, 스킬 레벨, 특성 각성, 장비 강화, 속성 강화",
+        "SourceText": "전투, 정산, 빠른 정화, 기록의 서, 미션",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 3,
+        "ItemType": "Diamond",
+        "IconPath": null,
+        "UsageText": "닉네임 바꾸기, 뽑기, 골드 구매, 용발톱 조각 구매, 책갈피 더 사기, 날개 사기",
+        "SourceText": "전투에서 드물게, 제10웨이브 보상, 스테이지 첫 클리어, 특성 칭호, 기록의 서 첫 클리어, 미션, 몬스터 도감, 본부 생산, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 4,
+        "ItemType": "RerollTicket",
+        "IconPath": null,
+        "UsageText": "판 안 레벨업에서 카드 다시 뽑기",
+        "SourceText": "상점 패키지",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 5,
+        "ItemType": "SkillShard",
+        "IconPath": "UIIcon/ui_icon_skill_shard_random",
+        "UsageText": "없는 스킬 얻기, 스킬 레벨 올리기",
+        "SourceText": "스킬 뽑기, 첫 클리어 보상, 기록의 서, 미션, 구역 패키지",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 6,
+        "ItemType": "Bookmark",
+        "IconPath": "UIIcon/ui_icon_record_ticket",
+        "UsageText": "기록의 서 한 판",
+        "SourceText": "날마다 채워짐, 레드다이아로 더 사기",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 7,
+        "ItemType": "ElpisShard",
+        "IconPath": null,
+        "UsageText": "없는 엘피스 얻기, 엘피스 별 올리기",
+        "SourceText": "엘피스 모집",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 8,
+        "ItemType": "RecruitTicket",
+        "IconPath": "UIIcon/ui_icon_recruit_ticket",
+        "UsageText": "엘피스 모집 한 번",
+        "SourceText": "엘피스 탭이 처음 열릴 때",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 9,
+        "ItemType": "FireClawShard",
+        "IconPath": null,
+        "UsageText": "불 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 10,
+        "ItemType": "HornTicket",
+        "IconPath": null,
+        "UsageText": "뿔 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 11,
+        "ItemType": "DragonHeartTicket",
+        "IconPath": null,
+        "UsageText": "드래곤하트 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 12,
+        "ItemType": "DragonEyeTicket",
+        "IconPath": null,
+        "UsageText": "용안 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 13,
+        "ItemType": "WingTicket",
+        "IconPath": null,
+        "UsageText": "날개 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 14,
+        "ItemType": "TailTicket",
+        "IconPath": null,
+        "UsageText": "꼬리 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 15,
+        "ItemType": "ScaleTicket",
+        "IconPath": null,
+        "UsageText": "비늘 강화",
+        "SourceText": "빠른 정화, 첫 클리어 보상, 상점",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 16,
+        "ItemType": "WaterClawShard",
+        "IconPath": null,
+        "UsageText": "물 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 17,
+        "ItemType": "GrassClawShard",
+        "IconPath": null,
+        "UsageText": "풀 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 18,
+        "ItemType": "EarthClawShard",
+        "IconPath": null,
+        "UsageText": "땅 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 19,
+        "ItemType": "LightningClawShard",
+        "IconPath": null,
+        "UsageText": "번개 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 20,
+        "ItemType": "DarkClawShard",
+        "IconPath": null,
+        "UsageText": "어둠 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 21,
+        "ItemType": "LightClawShard",
+        "IconPath": null,
+        "UsageText": "빛 속성 강화",
+        "SourceText": "상점, 전투에서 가끔, 스킬의 기록",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 22,
+        "ItemType": "DragonBloodStone",
+        "IconPath": null,
+        "UsageText": "특성 특수 각성",
+        "SourceText": "특성 일반 각성을 정한 횟수 할 때마다",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 23,
+        "ItemType": "ExclusiveWeaponShard",
+        "IconPath": "UIIcon/ui_icon_weapon_shard",
+        "UsageText": "전용 무기 강화",
+        "SourceText": "전용 무기 뽑기, 스테이지 첫 클리어",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 24,
+        "ItemType": "ExclusiveWeaponTicket",
+        "IconPath": "UIIcon/ui_icon_weapon_ticket",
+        "UsageText": "전용 무기 뽑기 한 번",
+        "SourceText": "스테이지 첫 클리어",
+        "FilePath": "Common/ItemData",
+        "FolderPath": "Common"
+    }
+]

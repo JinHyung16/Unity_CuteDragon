@@ -1,0 +1,47 @@
+[
+    {
+        "Id": 2,
+        "BombType": "Burn",
+        "DragonColorType": "Red",
+        "SpritePath": "EnemyBoombat/bomb_burn",
+        "SkillEffectType": "Burn",
+        "FilePath": "Enemy/BombData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 5,
+        "BombType": "Slow",
+        "DragonColorType": "Blue",
+        "SpritePath": "EnemyBoombat/bomb_slow",
+        "SkillEffectType": "Slow",
+        "FilePath": "Enemy/BombData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BombType": "Poison",
+        "DragonColorType": "Green",
+        "SpritePath": "EnemyBoombat/bomb_poison",
+        "SkillEffectType": "Poison",
+        "FilePath": "Enemy/BombData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "BombType": "Stun",
+        "DragonColorType": "Yellow",
+        "SpritePath": "EnemyBoombat/bomb_stun",
+        "SkillEffectType": "Stun",
+        "FilePath": "Enemy/BombData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 6,
+        "BombType": "Faint",
+        "DragonColorType": "Brown",
+        "SpritePath": "EnemyBoombat/bomb_stun",
+        "SkillEffectType": "Faint",
+        "FilePath": "Enemy/BombData",
+        "FolderPath": "Enemy"
+    }
+]

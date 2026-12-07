@@ -1,0 +1,271 @@
+{
+    "category": "common",
+    "note": "자동 생성 파일이다. 직접 고치지 않는다 — 진실 소스는 C# 의 태그 카탈로그고, Tools/ActionScript/Generate Tags 가 이 파일을 쓴다.",
+    "comment": "#",
+    "indent": 4,
+    "scopeAliases": {
+        "@body": ["behavior", "action", "if", "else if", "else", "repeat", "on attack"]
+    },
+    "units": {
+        "ms": "밀리초 정수",
+        "deg": "도. 한 바퀴 360",
+        "deg/s": "초당 도",
+        "px": "화면 픽셀. 전투 화면은 1208 x 2160",
+        "px/s": "초당 픽셀",
+        "px/s2": "초당 픽셀의 초당 증가",
+        "ratio": "0~1 정규화 비율. 픽셀이 아니다",
+        "percent": "퍼센트. 100 이면 두 배",
+        "int": "정수",
+        "float": "실수",
+        "name": "이름",
+        "code": "DB 의 Code 값"
+    },
+    "tags": [
+        {
+            "name": "action",
+            "kind": "block",
+            "in": ["root"],
+            "summary": "상태 기계의 국면. 첫 것이 시작 국면",
+            "args": [
+                { "name": "actionName", "type": "name", "required": true }
+            ]
+        },
+        {
+            "name": "behavior",
+            "kind": "block",
+            "in": ["root"],
+            "summary": "실제 행동. 파일 전체가 공유하는 부품이다",
+            "args": [
+                { "name": "number", "type": "int", "required": true }
+            ]
+        },
+        {
+            "name": "initial",
+            "kind": "line",
+            "in": ["root"],
+            "summary": "시작 국면을 따로 지정한다. 없으면 첫 action 이 시작이다",
+            "args": [
+                { "name": "actionName", "type": "name", "required": true }
+            ]
+        },
+        {
+            "name": "length",
+            "kind": "line",
+            "in": ["action"],
+            "summary": "이 국면의 길이. 끝나면 to 를 본다",
+            "args": [
+                { "name": "time", "type": "int", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "loop",
+            "kind": "line",
+            "in": ["action"],
+            "summary": "길이만큼 돌고 되감는다",
+            "args": []
+        },
+        {
+            "name": "to",
+            "kind": "line",
+            "in": ["action"],
+            "modifiers": ["when"],
+            "summary": "다음 국면. 이 국면이 끝난 뒤 간다",
+            "args": [
+                { "name": "actionName", "type": "name", "required": true }
+            ]
+        },
+        {
+            "name": "when",
+            "kind": "value",
+            "in": ["to"],
+            "summary": "국면이 끝난 뒤 이 조건이면 간다",
+            "args": [
+                { "name": "condition", "type": "condition", "required": true }
+            ]
+        },
+        {
+            "name": "at",
+            "kind": "line",
+            "in": ["@body", "stage"],
+            "summary": "그 시각으로 옮긴다. 국면·행동이 시작한 때부터 센 절대 시각이다",
+            "args": [
+                { "name": "time", "type": "int", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "delay",
+            "kind": "line",
+            "in": ["@body"],
+            "summary": "그만큼 지난 뒤 다음 줄이 돈다. 앞의 delay 에 누적된다",
+            "args": [
+                { "name": "time", "type": "int", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "do behavior",
+            "kind": "line",
+            "in": ["@body"],
+            "summary": "그 번호 behavior 를 그 자리에서 실행하고 돌아온다. 안쪽 delay 는 안쪽 일정이다",
+            "args": [
+                { "name": "number", "type": "int", "required": true }
+            ]
+        },
+        {
+            "name": "slot",
+            "kind": "line",
+            "in": ["fire"],
+            "planned": true,
+            "summary": "장착 위치 번호. 프리팹이 자리를 갖고 스크립트는 번호만 던진다",
+            "args": [
+                { "name": "slot", "type": "int", "required": true, "keywords": ["next", "all"], "hint": "next 는 쏠 때마다 다음 자리, all 은 전부 동시에" }
+            ]
+        },
+        {
+            "name": "if",
+            "kind": "block",
+            "in": ["@body"],
+            "summary": "런타임 조건 분기. 체인 끝에만 [/if] 를 적는다",
+            "args": [
+                { "name": "condition", "type": "condition", "required": true }
+            ]
+        },
+        {
+            "name": "else if",
+            "kind": "block",
+            "in": ["@body"],
+            "closesPrevious": true,
+            "summary": "앞 가지를 닫고 다음 조건을 본다",
+            "args": [
+                { "name": "condition", "type": "condition", "required": true }
+            ]
+        },
+        {
+            "name": "else",
+            "kind": "block",
+            "in": ["@body"],
+            "closesPrevious": true,
+            "summary": "앞 가지를 닫는다. 체인의 맨 끝",
+            "args": []
+        },
+        {
+            "name": "repeat",
+            "kind": "block",
+            "in": ["@body"],
+            "summary": "정해진 횟수만큼 되풀이한다. 간격은 every 로 준다",
+            "args": [
+                { "name": "count", "type": "int", "required": true }
+            ]
+        },
+        {
+            "name": "every",
+            "kind": "line",
+            "in": ["repeat"],
+            "summary": "되풀이 간격",
+            "args": [
+                { "name": "interval", "type": "int", "unit": "ms", "required": true }
+            ]
+        },
+        {
+            "name": "on attack",
+            "kind": "block",
+            "in": ["@body"],
+            "planned": true,
+            "summary": "공격 묶음",
+            "args": []
+        },
+        {
+            "name": "skill",
+            "kind": "block",
+            "in": ["on attack", "@body"],
+            "planned": true,
+            "summary": "스킬을 쓴다",
+            "args": [
+                { "name": "skillCode", "type": "code", "required": true }
+            ]
+        },
+        {
+            "name": "id",
+            "kind": "line",
+            "in": ["behavior"],
+            "planned": true,
+            "summary": "DB 행을 가리키는 Id. 굽는 시점에 그 표에 있는지 검사한다",
+            "args": [
+                { "name": "id", "type": "int", "required": true }
+            ]
+        },
+        {
+            "name": "change",
+            "kind": "line",
+            "in": ["fire"],
+            "suffix": "free",
+            "suffixHint": "무엇을 바꾸나 — damage · size · speed …",
+            "emitPrefix": "Change",
+            "summary": "DB 값에 퍼센트로 더한다. 여럿이면 합한다. 안 쓰면 DB 값 그대로다",
+            "targets": [
+                { "name": "damage", "field": "Damage" },
+                { "name": "count", "field": "Count" },
+                { "name": "speed", "field": "Speed", "unit": "px/s" },
+                { "name": "size", "field": "Size", "unit": "px" },
+                { "name": "life", "field": "Life", "unit": "ms" }
+            ],
+            "args": [
+                { "name": "percent", "type": "float", "unit": "percent", "required": true }
+            ]
+        },
+        {
+            "name": "fix",
+            "kind": "line",
+            "in": ["fire"],
+            "suffix": "free",
+            "suffixHint": "무엇을 고정하나",
+            "emitPrefix": "Fix",
+            "summary": "그 값으로 고정한다. DB 를 무시한다. 같은 대상에 change 와 같이 쓰면 에러다",
+            "targets": [
+                { "name": "damage", "field": "Damage" },
+                { "name": "count", "field": "Count" },
+                { "name": "speed", "field": "Speed", "unit": "px/s" },
+                { "name": "size", "field": "Size", "unit": "px" },
+                { "name": "life", "field": "Life", "unit": "ms" }
+            ],
+            "args": [
+                { "name": "value", "type": "float", "required": true }
+            ]
+        },
+        {
+            "name": "random",
+            "kind": "value",
+            "in": ["@value"],
+            "summary": "두 값 사이에서 뽑는다. 발사할 때마다 다시 뽑는다 (RandomUtil)",
+            "args": [
+                { "name": "min", "type": "float", "required": true },
+                { "name": "max", "type": "float", "required": true }
+            ]
+        }
+    ],
+    "subjects": [
+        { "name": "player", "summary": "내 함선" },
+        { "name": "enemy", "summary": "전장에 살아 있는 적" },
+        { "name": "weapon", "summary": "이 무기" }
+    ],
+    "properties": [
+        { "name": "hp", "unit": "percent", "summary": "남은 내구 비율" },
+        { "name": "count", "unit": "int", "summary": "마릿수" },
+        { "name": "level", "unit": "int", "summary": "강화 단계" }
+    ],
+    "subjectModifiers": [
+        { "name": "within", "unit": "px", "summary": "그 반경 안으로 좁힌다" }
+    ],
+    "comparators": [
+        { "name": "more", "op": ">", "summary": "그 값보다 크다" },
+        { "name": "less", "op": "<", "summary": "그 값보다 작다" },
+        { "name": "equal", "op": "==", "summary": "그 값과 같다" },
+        { "name": "more equal", "op": ">=", "summary": "그 값 이상이다" },
+        { "name": "less equal", "op": "<=", "summary": "그 값 이하다" },
+        { "name": "not equal", "op": "!=", "summary": "그 값과 다르다" }
+    ],
+    "conditionMap": [
+        { "subject": "enemy", "modifier": "within", "property": "count", "op": ">=", "csharp": "EnemiesInRange", "args": ["modifier", "value"], "summary": "그 반경 안에 그만큼 이상 살아 있나" },
+        { "subject": "player", "property": "hp", "op": "<", "csharp": "PlayerHpBelow", "args": ["value"], "summary": "내구가 그 아래인가" },
+        { "subject": "weapon", "property": "level", "op": ">=", "csharp": "WeaponLevel", "args": ["value"], "summary": "강화 단계가 그 이상인가" }
+    ]
+}

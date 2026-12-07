@@ -1,0 +1,68 @@
+[
+    {
+        "Id": 1,
+        "SkillGradeType": "Common",
+        "Name": "일반",
+        "ColorType": "SkillGradeCommon",
+        "ObtainShards": 10,
+        "LevelCostMultiplier": 1,
+        "RandomShardWeight": 40,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 2,
+        "SkillGradeType": "Uncommon",
+        "Name": "고급",
+        "ColorType": "SkillGradeUncommon",
+        "ObtainShards": 15,
+        "LevelCostMultiplier": 1.25,
+        "RandomShardWeight": 30,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 3,
+        "SkillGradeType": "Rare",
+        "Name": "희귀",
+        "ColorType": "SkillGradeRare",
+        "ObtainShards": 20,
+        "LevelCostMultiplier": 1.5,
+        "RandomShardWeight": 18,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 4,
+        "SkillGradeType": "Epic",
+        "Name": "영웅",
+        "ColorType": "SkillGradeEpic",
+        "ObtainShards": 30,
+        "LevelCostMultiplier": 2,
+        "RandomShardWeight": 9,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 5,
+        "SkillGradeType": "Legendary",
+        "Name": "전설",
+        "ColorType": "SkillGradeLegendary",
+        "ObtainShards": 50,
+        "LevelCostMultiplier": 3,
+        "RandomShardWeight": 3,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 6,
+        "SkillGradeType": "Exclusive",
+        "Name": "전용",
+        "ColorType": "SkillGradeCommon",
+        "ObtainShards": 0,
+        "LevelCostMultiplier": 1,
+        "RandomShardWeight": 0,
+        "FilePath": "Skill/SkillGradeData",
+        "FolderPath": "Skill"
+    }
+]

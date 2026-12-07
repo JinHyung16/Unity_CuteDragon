@@ -1,0 +1,57 @@
+[
+    {
+        "Id": 1,
+        "Name": "강화 탄두",
+        "Color": "#ff4040",
+        "SpecialAttackType": "Warn",
+        "SpecialCooldown": 4.6,
+        "NormalSpriteType": "Grade1Normal",
+        "SpecialSpriteType": "Grade1Special",
+        "FilePath": "Enemy/EnemyBulletGradeData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "Name": "자기장 탄환",
+        "Color": "#ff4040",
+        "SpecialAttackType": "ElectroMagneticPulse",
+        "SpecialCooldown": 6.2,
+        "NormalSpriteType": "Grade2Normal",
+        "SpecialSpriteType": "Grade2Special",
+        "FilePath": "Enemy/EnemyBulletGradeData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "Name": "미사일 탄환",
+        "Color": "#ff4040",
+        "SpecialAttackType": "Missile",
+        "SpecialCooldown": 6.8,
+        "NormalSpriteType": "Grade3Normal",
+        "SpecialSpriteType": "Grade3Special",
+        "FilePath": "Enemy/EnemyBulletGradeData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "Name": "탄막 탄환",
+        "Color": "#ff4040",
+        "SpecialAttackType": "Curtain",
+        "SpecialCooldown": 7.4,
+        "NormalSpriteType": "Grade4Normal",
+        "SpecialSpriteType": "Grade4Special",
+        "FilePath": "Enemy/EnemyBulletGradeData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 5,
+        "Name": "철갑 탄환",
+        "Color": "#ff4040",
+        "SpecialAttackType": "Armor",
+        "SpecialCooldown": 8,
+        "NormalSpriteType": "Grade5Normal",
+        "SpecialSpriteType": "Grade5Special",
+        "FilePath": "Enemy/EnemyBulletGradeData",
+        "FolderPath": "Enemy"
+    }
+]

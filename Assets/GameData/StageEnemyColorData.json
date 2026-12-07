@@ -1,0 +1,5986 @@
+[
+    {
+        "Id": 1,
+        "StageId": 1,
+        "DragonColorType": "Green",
+        "Weight": 1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "StageId": 1,
+        "DragonColorType": "Blue",
+        "Weight": 0,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "StageId": 1,
+        "DragonColorType": "Red",
+        "Weight": 0,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "StageId": 2,
+        "DragonColorType": "Green",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "StageId": 2,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "StageId": 2,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "StageId": 3,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "StageId": 3,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 9,
+        "StageId": 3,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 10,
+        "StageId": 4,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 11,
+        "StageId": 4,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 12,
+        "StageId": 4,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 13,
+        "StageId": 5,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 14,
+        "StageId": 5,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 15,
+        "StageId": 5,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 16,
+        "StageId": 6,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 17,
+        "StageId": 6,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 18,
+        "StageId": 6,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 19,
+        "StageId": 7,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 20,
+        "StageId": 7,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 21,
+        "StageId": 7,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 22,
+        "StageId": 8,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 23,
+        "StageId": 8,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 24,
+        "StageId": 8,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 25,
+        "StageId": 9,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 26,
+        "StageId": 9,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 27,
+        "StageId": 9,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 28,
+        "StageId": 10,
+        "DragonColorType": "Green",
+        "Weight": 0.2898,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 29,
+        "StageId": 10,
+        "DragonColorType": "Blue",
+        "Weight": 0.1925,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 30,
+        "StageId": 10,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 31,
+        "StageId": 11,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 32,
+        "StageId": 11,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 33,
+        "StageId": 11,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 34,
+        "StageId": 11,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 35,
+        "StageId": 12,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 36,
+        "StageId": 12,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 37,
+        "StageId": 12,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 38,
+        "StageId": 12,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 39,
+        "StageId": 13,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 40,
+        "StageId": 13,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 41,
+        "StageId": 13,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 42,
+        "StageId": 13,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 43,
+        "StageId": 14,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 44,
+        "StageId": 14,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 45,
+        "StageId": 14,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 46,
+        "StageId": 14,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 47,
+        "StageId": 15,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 48,
+        "StageId": 15,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 49,
+        "StageId": 15,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 50,
+        "StageId": 15,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 51,
+        "StageId": 16,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 52,
+        "StageId": 16,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 53,
+        "StageId": 16,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 54,
+        "StageId": 16,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 55,
+        "StageId": 17,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 56,
+        "StageId": 17,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 57,
+        "StageId": 17,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 58,
+        "StageId": 17,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 59,
+        "StageId": 18,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 60,
+        "StageId": 18,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 61,
+        "StageId": 18,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 62,
+        "StageId": 18,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 63,
+        "StageId": 19,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 64,
+        "StageId": 19,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 65,
+        "StageId": 19,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 66,
+        "StageId": 19,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 67,
+        "StageId": 20,
+        "DragonColorType": "Green",
+        "Weight": 0.26,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 68,
+        "StageId": 20,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 69,
+        "StageId": 20,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 70,
+        "StageId": 20,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 71,
+        "StageId": 21,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 72,
+        "StageId": 21,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 73,
+        "StageId": 21,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 74,
+        "StageId": 21,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 75,
+        "StageId": 22,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 76,
+        "StageId": 22,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 77,
+        "StageId": 22,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 78,
+        "StageId": 22,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 79,
+        "StageId": 23,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 80,
+        "StageId": 23,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 81,
+        "StageId": 23,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 82,
+        "StageId": 23,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 83,
+        "StageId": 24,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 84,
+        "StageId": 24,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 85,
+        "StageId": 24,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 86,
+        "StageId": 24,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 87,
+        "StageId": 25,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 88,
+        "StageId": 25,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 89,
+        "StageId": 25,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 90,
+        "StageId": 25,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 91,
+        "StageId": 26,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 92,
+        "StageId": 26,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 93,
+        "StageId": 26,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 94,
+        "StageId": 26,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 95,
+        "StageId": 27,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 96,
+        "StageId": 27,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 97,
+        "StageId": 27,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 98,
+        "StageId": 27,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 99,
+        "StageId": 28,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 100,
+        "StageId": 28,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 101,
+        "StageId": 28,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 102,
+        "StageId": 28,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 103,
+        "StageId": 29,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 104,
+        "StageId": 29,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 105,
+        "StageId": 29,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 106,
+        "StageId": 29,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 107,
+        "StageId": 30,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 108,
+        "StageId": 30,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 109,
+        "StageId": 30,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 110,
+        "StageId": 30,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 111,
+        "StageId": 31,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 112,
+        "StageId": 31,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 113,
+        "StageId": 31,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 114,
+        "StageId": 31,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 115,
+        "StageId": 32,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 116,
+        "StageId": 32,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 117,
+        "StageId": 32,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 118,
+        "StageId": 32,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 119,
+        "StageId": 33,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 120,
+        "StageId": 33,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 121,
+        "StageId": 33,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 122,
+        "StageId": 33,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 123,
+        "StageId": 34,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 124,
+        "StageId": 34,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 125,
+        "StageId": 34,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 126,
+        "StageId": 34,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 127,
+        "StageId": 35,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 128,
+        "StageId": 35,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 129,
+        "StageId": 35,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 130,
+        "StageId": 35,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 131,
+        "StageId": 36,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 132,
+        "StageId": 36,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 133,
+        "StageId": 36,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 134,
+        "StageId": 36,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 135,
+        "StageId": 37,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 136,
+        "StageId": 37,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 137,
+        "StageId": 37,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 138,
+        "StageId": 37,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 139,
+        "StageId": 38,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 140,
+        "StageId": 38,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 141,
+        "StageId": 38,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 142,
+        "StageId": 38,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 143,
+        "StageId": 39,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 144,
+        "StageId": 39,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 145,
+        "StageId": 39,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 146,
+        "StageId": 39,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 147,
+        "StageId": 40,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 148,
+        "StageId": 40,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 149,
+        "StageId": 40,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 150,
+        "StageId": 40,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 151,
+        "StageId": 41,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 152,
+        "StageId": 41,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 153,
+        "StageId": 41,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 154,
+        "StageId": 41,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 155,
+        "StageId": 42,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 156,
+        "StageId": 42,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 157,
+        "StageId": 42,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 158,
+        "StageId": 42,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 159,
+        "StageId": 43,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 160,
+        "StageId": 43,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 161,
+        "StageId": 43,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 162,
+        "StageId": 43,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 163,
+        "StageId": 44,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 164,
+        "StageId": 44,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 165,
+        "StageId": 44,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 166,
+        "StageId": 44,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 167,
+        "StageId": 45,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 168,
+        "StageId": 45,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 169,
+        "StageId": 45,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 170,
+        "StageId": 45,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 171,
+        "StageId": 46,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 172,
+        "StageId": 46,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 173,
+        "StageId": 46,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 174,
+        "StageId": 46,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 175,
+        "StageId": 47,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 176,
+        "StageId": 47,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 177,
+        "StageId": 47,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 178,
+        "StageId": 47,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 179,
+        "StageId": 48,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 180,
+        "StageId": 48,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 181,
+        "StageId": 48,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 182,
+        "StageId": 48,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 183,
+        "StageId": 49,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 184,
+        "StageId": 49,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 185,
+        "StageId": 49,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 186,
+        "StageId": 49,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 187,
+        "StageId": 50,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 188,
+        "StageId": 50,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 189,
+        "StageId": 50,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 190,
+        "StageId": 50,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 191,
+        "StageId": 51,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 192,
+        "StageId": 51,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 193,
+        "StageId": 51,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 194,
+        "StageId": 51,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 195,
+        "StageId": 52,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 196,
+        "StageId": 52,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 197,
+        "StageId": 52,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 198,
+        "StageId": 52,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 199,
+        "StageId": 53,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 200,
+        "StageId": 53,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 201,
+        "StageId": 53,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 202,
+        "StageId": 53,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 203,
+        "StageId": 54,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 204,
+        "StageId": 54,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 205,
+        "StageId": 54,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 206,
+        "StageId": 54,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 207,
+        "StageId": 55,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 208,
+        "StageId": 55,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 209,
+        "StageId": 55,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 210,
+        "StageId": 55,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 211,
+        "StageId": 56,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 212,
+        "StageId": 56,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 213,
+        "StageId": 56,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 214,
+        "StageId": 56,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 215,
+        "StageId": 57,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 216,
+        "StageId": 57,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 217,
+        "StageId": 57,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 218,
+        "StageId": 57,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 219,
+        "StageId": 58,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 220,
+        "StageId": 58,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 221,
+        "StageId": 58,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 222,
+        "StageId": 58,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 223,
+        "StageId": 59,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 224,
+        "StageId": 59,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 225,
+        "StageId": 59,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 226,
+        "StageId": 59,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 227,
+        "StageId": 60,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 228,
+        "StageId": 60,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 229,
+        "StageId": 60,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 230,
+        "StageId": 60,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 231,
+        "StageId": 61,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 232,
+        "StageId": 61,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 233,
+        "StageId": 61,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 234,
+        "StageId": 61,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 235,
+        "StageId": 62,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 236,
+        "StageId": 62,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 237,
+        "StageId": 62,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 238,
+        "StageId": 62,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 239,
+        "StageId": 63,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 240,
+        "StageId": 63,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 241,
+        "StageId": 63,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 242,
+        "StageId": 63,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 243,
+        "StageId": 64,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 244,
+        "StageId": 64,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 245,
+        "StageId": 64,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 246,
+        "StageId": 64,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 247,
+        "StageId": 65,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 248,
+        "StageId": 65,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 249,
+        "StageId": 65,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 250,
+        "StageId": 65,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 251,
+        "StageId": 66,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 252,
+        "StageId": 66,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 253,
+        "StageId": 66,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 254,
+        "StageId": 66,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 255,
+        "StageId": 67,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 256,
+        "StageId": 67,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 257,
+        "StageId": 67,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 258,
+        "StageId": 67,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 259,
+        "StageId": 68,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 260,
+        "StageId": 68,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 261,
+        "StageId": 68,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 262,
+        "StageId": 68,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 263,
+        "StageId": 69,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 264,
+        "StageId": 69,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 265,
+        "StageId": 69,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 266,
+        "StageId": 69,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 267,
+        "StageId": 70,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 268,
+        "StageId": 70,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 269,
+        "StageId": 70,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 270,
+        "StageId": 70,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 271,
+        "StageId": 71,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 272,
+        "StageId": 71,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 273,
+        "StageId": 71,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 274,
+        "StageId": 71,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 275,
+        "StageId": 72,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 276,
+        "StageId": 72,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 277,
+        "StageId": 72,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 278,
+        "StageId": 72,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 279,
+        "StageId": 73,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 280,
+        "StageId": 73,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 281,
+        "StageId": 73,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 282,
+        "StageId": 73,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 283,
+        "StageId": 74,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 284,
+        "StageId": 74,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 285,
+        "StageId": 74,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 286,
+        "StageId": 74,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 287,
+        "StageId": 75,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 288,
+        "StageId": 75,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 289,
+        "StageId": 75,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 290,
+        "StageId": 75,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 291,
+        "StageId": 76,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 292,
+        "StageId": 76,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 293,
+        "StageId": 76,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 294,
+        "StageId": 76,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 295,
+        "StageId": 77,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 296,
+        "StageId": 77,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 297,
+        "StageId": 77,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 298,
+        "StageId": 77,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 299,
+        "StageId": 78,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 300,
+        "StageId": 78,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 301,
+        "StageId": 78,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 302,
+        "StageId": 78,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 303,
+        "StageId": 79,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 304,
+        "StageId": 79,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 305,
+        "StageId": 79,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 306,
+        "StageId": 79,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 307,
+        "StageId": 80,
+        "DragonColorType": "Blue",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 308,
+        "StageId": 80,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 309,
+        "StageId": 80,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 310,
+        "StageId": 80,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 311,
+        "StageId": 81,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 312,
+        "StageId": 81,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 313,
+        "StageId": 81,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 314,
+        "StageId": 81,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 315,
+        "StageId": 82,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 316,
+        "StageId": 82,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 317,
+        "StageId": 82,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 318,
+        "StageId": 82,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 319,
+        "StageId": 83,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 320,
+        "StageId": 83,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 321,
+        "StageId": 83,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 322,
+        "StageId": 83,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 323,
+        "StageId": 84,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 324,
+        "StageId": 84,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 325,
+        "StageId": 84,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 326,
+        "StageId": 84,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 327,
+        "StageId": 85,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 328,
+        "StageId": 85,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 329,
+        "StageId": 85,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 330,
+        "StageId": 85,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 331,
+        "StageId": 86,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 332,
+        "StageId": 86,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 333,
+        "StageId": 86,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 334,
+        "StageId": 86,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 335,
+        "StageId": 87,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 336,
+        "StageId": 87,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 337,
+        "StageId": 87,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 338,
+        "StageId": 87,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 339,
+        "StageId": 88,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 340,
+        "StageId": 88,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 341,
+        "StageId": 88,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 342,
+        "StageId": 88,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 343,
+        "StageId": 89,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 344,
+        "StageId": 89,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 345,
+        "StageId": 89,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 346,
+        "StageId": 89,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 347,
+        "StageId": 90,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 348,
+        "StageId": 90,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 349,
+        "StageId": 90,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 350,
+        "StageId": 90,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 351,
+        "StageId": 91,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 352,
+        "StageId": 91,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 353,
+        "StageId": 91,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 354,
+        "StageId": 91,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 355,
+        "StageId": 92,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 356,
+        "StageId": 92,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 357,
+        "StageId": 92,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 358,
+        "StageId": 92,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 359,
+        "StageId": 93,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 360,
+        "StageId": 93,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 361,
+        "StageId": 93,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 362,
+        "StageId": 93,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 363,
+        "StageId": 94,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 364,
+        "StageId": 94,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 365,
+        "StageId": 94,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 366,
+        "StageId": 94,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 367,
+        "StageId": 95,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 368,
+        "StageId": 95,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 369,
+        "StageId": 95,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 370,
+        "StageId": 95,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 371,
+        "StageId": 96,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 372,
+        "StageId": 96,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 373,
+        "StageId": 96,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 374,
+        "StageId": 96,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 375,
+        "StageId": 97,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 376,
+        "StageId": 97,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 377,
+        "StageId": 97,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 378,
+        "StageId": 97,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 379,
+        "StageId": 98,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 380,
+        "StageId": 98,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 381,
+        "StageId": 98,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 382,
+        "StageId": 98,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 383,
+        "StageId": 99,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 384,
+        "StageId": 99,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 385,
+        "StageId": 99,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 386,
+        "StageId": 99,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 387,
+        "StageId": 100,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 388,
+        "StageId": 100,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 389,
+        "StageId": 100,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 390,
+        "StageId": 100,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 391,
+        "StageId": 101,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 392,
+        "StageId": 101,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 393,
+        "StageId": 101,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 394,
+        "StageId": 101,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 395,
+        "StageId": 102,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 396,
+        "StageId": 102,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 397,
+        "StageId": 102,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 398,
+        "StageId": 102,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 399,
+        "StageId": 103,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 400,
+        "StageId": 103,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 401,
+        "StageId": 103,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 402,
+        "StageId": 103,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 403,
+        "StageId": 104,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 404,
+        "StageId": 104,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 405,
+        "StageId": 104,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 406,
+        "StageId": 104,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 407,
+        "StageId": 105,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 408,
+        "StageId": 105,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 409,
+        "StageId": 105,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 410,
+        "StageId": 105,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 411,
+        "StageId": 106,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 412,
+        "StageId": 106,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 413,
+        "StageId": 106,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 414,
+        "StageId": 106,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 415,
+        "StageId": 107,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 416,
+        "StageId": 107,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 417,
+        "StageId": 107,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 418,
+        "StageId": 107,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 419,
+        "StageId": 108,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 420,
+        "StageId": 108,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 421,
+        "StageId": 108,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 422,
+        "StageId": 108,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 423,
+        "StageId": 109,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 424,
+        "StageId": 109,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 425,
+        "StageId": 109,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 426,
+        "StageId": 109,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 427,
+        "StageId": 110,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 428,
+        "StageId": 110,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 429,
+        "StageId": 110,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 430,
+        "StageId": 110,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 431,
+        "StageId": 111,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 432,
+        "StageId": 111,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 433,
+        "StageId": 111,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 434,
+        "StageId": 111,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 435,
+        "StageId": 112,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 436,
+        "StageId": 112,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 437,
+        "StageId": 112,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 438,
+        "StageId": 112,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 439,
+        "StageId": 113,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 440,
+        "StageId": 113,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 441,
+        "StageId": 113,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 442,
+        "StageId": 113,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 443,
+        "StageId": 114,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 444,
+        "StageId": 114,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 445,
+        "StageId": 114,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 446,
+        "StageId": 114,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 447,
+        "StageId": 115,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 448,
+        "StageId": 115,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 449,
+        "StageId": 115,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 450,
+        "StageId": 115,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 451,
+        "StageId": 116,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 452,
+        "StageId": 116,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 453,
+        "StageId": 116,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 454,
+        "StageId": 116,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 455,
+        "StageId": 117,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 456,
+        "StageId": 117,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 457,
+        "StageId": 117,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 458,
+        "StageId": 117,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 459,
+        "StageId": 118,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 460,
+        "StageId": 118,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 461,
+        "StageId": 118,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 462,
+        "StageId": 118,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 463,
+        "StageId": 119,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 464,
+        "StageId": 119,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 465,
+        "StageId": 119,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 466,
+        "StageId": 119,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 467,
+        "StageId": 120,
+        "DragonColorType": "Red",
+        "Weight": 0.4,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 468,
+        "StageId": 120,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 469,
+        "StageId": 120,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 470,
+        "StageId": 120,
+        "DragonColorType": "Brown",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 471,
+        "StageId": 121,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 472,
+        "StageId": 121,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 473,
+        "StageId": 121,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 474,
+        "StageId": 121,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 475,
+        "StageId": 122,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 476,
+        "StageId": 122,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 477,
+        "StageId": 122,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 478,
+        "StageId": 122,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 479,
+        "StageId": 123,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 480,
+        "StageId": 123,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 481,
+        "StageId": 123,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 482,
+        "StageId": 123,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 483,
+        "StageId": 124,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 484,
+        "StageId": 124,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 485,
+        "StageId": 124,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 486,
+        "StageId": 124,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 487,
+        "StageId": 125,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 488,
+        "StageId": 125,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 489,
+        "StageId": 125,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 490,
+        "StageId": 125,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 491,
+        "StageId": 126,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 492,
+        "StageId": 126,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 493,
+        "StageId": 126,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 494,
+        "StageId": 126,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 495,
+        "StageId": 127,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 496,
+        "StageId": 127,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 497,
+        "StageId": 127,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 498,
+        "StageId": 127,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 499,
+        "StageId": 128,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 500,
+        "StageId": 128,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 501,
+        "StageId": 128,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 502,
+        "StageId": 128,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 503,
+        "StageId": 129,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 504,
+        "StageId": 129,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 505,
+        "StageId": 129,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 506,
+        "StageId": 129,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 507,
+        "StageId": 130,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 508,
+        "StageId": 130,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 509,
+        "StageId": 130,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 510,
+        "StageId": 130,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 511,
+        "StageId": 131,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 512,
+        "StageId": 131,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 513,
+        "StageId": 131,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 514,
+        "StageId": 131,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 515,
+        "StageId": 132,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 516,
+        "StageId": 132,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 517,
+        "StageId": 132,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 518,
+        "StageId": 132,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 519,
+        "StageId": 133,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 520,
+        "StageId": 133,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 521,
+        "StageId": 133,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 522,
+        "StageId": 133,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 523,
+        "StageId": 134,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 524,
+        "StageId": 134,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 525,
+        "StageId": 134,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 526,
+        "StageId": 134,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 527,
+        "StageId": 135,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 528,
+        "StageId": 135,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 529,
+        "StageId": 135,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 530,
+        "StageId": 135,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 531,
+        "StageId": 136,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 532,
+        "StageId": 136,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 533,
+        "StageId": 136,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 534,
+        "StageId": 136,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 535,
+        "StageId": 137,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 536,
+        "StageId": 137,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 537,
+        "StageId": 137,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 538,
+        "StageId": 137,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 539,
+        "StageId": 138,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 540,
+        "StageId": 138,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 541,
+        "StageId": 138,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 542,
+        "StageId": 138,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 543,
+        "StageId": 139,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 544,
+        "StageId": 139,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 545,
+        "StageId": 139,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 546,
+        "StageId": 139,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 547,
+        "StageId": 140,
+        "DragonColorType": "Green",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 548,
+        "StageId": 140,
+        "DragonColorType": "Blue",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 549,
+        "StageId": 140,
+        "DragonColorType": "Red",
+        "Weight": 0.25,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 550,
+        "StageId": 140,
+        "DragonColorType": "Brown",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 551,
+        "StageId": 141,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 552,
+        "StageId": 141,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 553,
+        "StageId": 141,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 554,
+        "StageId": 141,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 555,
+        "StageId": 142,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 556,
+        "StageId": 142,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 557,
+        "StageId": 142,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 558,
+        "StageId": 142,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 559,
+        "StageId": 143,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 560,
+        "StageId": 143,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 561,
+        "StageId": 143,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 562,
+        "StageId": 143,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 563,
+        "StageId": 144,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 564,
+        "StageId": 144,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 565,
+        "StageId": 144,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 566,
+        "StageId": 144,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 567,
+        "StageId": 145,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 568,
+        "StageId": 145,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 569,
+        "StageId": 145,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 570,
+        "StageId": 145,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 571,
+        "StageId": 146,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 572,
+        "StageId": 146,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 573,
+        "StageId": 146,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 574,
+        "StageId": 146,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 575,
+        "StageId": 147,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 576,
+        "StageId": 147,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 577,
+        "StageId": 147,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 578,
+        "StageId": 147,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 579,
+        "StageId": 148,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 580,
+        "StageId": 148,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 581,
+        "StageId": 148,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 582,
+        "StageId": 148,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 583,
+        "StageId": 149,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 584,
+        "StageId": 149,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 585,
+        "StageId": 149,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 586,
+        "StageId": 149,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 587,
+        "StageId": 150,
+        "DragonColorType": "Brown",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 588,
+        "StageId": 150,
+        "DragonColorType": "Green",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 589,
+        "StageId": 150,
+        "DragonColorType": "Blue",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 590,
+        "StageId": 150,
+        "DragonColorType": "Red",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 591,
+        "StageId": 1,
+        "DragonColorType": "Brown",
+        "Weight": 0,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 592,
+        "StageId": 2,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 593,
+        "StageId": 3,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 594,
+        "StageId": 4,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 595,
+        "StageId": 5,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 596,
+        "StageId": 6,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 597,
+        "StageId": 7,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 598,
+        "StageId": 8,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 599,
+        "StageId": 9,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 600,
+        "StageId": 10,
+        "DragonColorType": "Brown",
+        "Weight": 0.1575,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 601,
+        "StageId": 3,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 602,
+        "StageId": 4,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 603,
+        "StageId": 5,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 604,
+        "StageId": 6,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 605,
+        "StageId": 7,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 606,
+        "StageId": 8,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 607,
+        "StageId": 9,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 608,
+        "StageId": 10,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1102,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 609,
+        "StageId": 11,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 610,
+        "StageId": 12,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 611,
+        "StageId": 13,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 612,
+        "StageId": 14,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 613,
+        "StageId": 15,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 614,
+        "StageId": 16,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 615,
+        "StageId": 17,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 616,
+        "StageId": 18,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 617,
+        "StageId": 19,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 618,
+        "StageId": 20,
+        "DragonColorType": "Yellow",
+        "Weight": 0.14,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 619,
+        "StageId": 21,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 620,
+        "StageId": 22,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 621,
+        "StageId": 23,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 622,
+        "StageId": 24,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 623,
+        "StageId": 25,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 624,
+        "StageId": 26,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 625,
+        "StageId": 27,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 626,
+        "StageId": 28,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 627,
+        "StageId": 29,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 628,
+        "StageId": 30,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 629,
+        "StageId": 31,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 630,
+        "StageId": 32,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 631,
+        "StageId": 33,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 632,
+        "StageId": 34,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 633,
+        "StageId": 35,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 634,
+        "StageId": 36,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 635,
+        "StageId": 37,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 636,
+        "StageId": 38,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 637,
+        "StageId": 39,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 638,
+        "StageId": 40,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 639,
+        "StageId": 41,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 640,
+        "StageId": 42,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 641,
+        "StageId": 43,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 642,
+        "StageId": 44,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 643,
+        "StageId": 45,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 644,
+        "StageId": 46,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 645,
+        "StageId": 47,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 646,
+        "StageId": 48,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 647,
+        "StageId": 49,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 648,
+        "StageId": 50,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 649,
+        "StageId": 51,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 650,
+        "StageId": 52,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 651,
+        "StageId": 53,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 652,
+        "StageId": 54,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 653,
+        "StageId": 55,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 654,
+        "StageId": 56,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 655,
+        "StageId": 57,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 656,
+        "StageId": 58,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 657,
+        "StageId": 59,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 658,
+        "StageId": 60,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 659,
+        "StageId": 61,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 660,
+        "StageId": 62,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 661,
+        "StageId": 63,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 662,
+        "StageId": 64,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 663,
+        "StageId": 65,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 664,
+        "StageId": 66,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 665,
+        "StageId": 67,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 666,
+        "StageId": 68,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 667,
+        "StageId": 69,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 668,
+        "StageId": 70,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 669,
+        "StageId": 71,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 670,
+        "StageId": 72,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 671,
+        "StageId": 73,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 672,
+        "StageId": 74,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 673,
+        "StageId": 75,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 674,
+        "StageId": 76,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 675,
+        "StageId": 77,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 676,
+        "StageId": 78,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 677,
+        "StageId": 79,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 678,
+        "StageId": 80,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 679,
+        "StageId": 81,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 680,
+        "StageId": 82,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 681,
+        "StageId": 83,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 682,
+        "StageId": 84,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 683,
+        "StageId": 85,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 684,
+        "StageId": 86,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 685,
+        "StageId": 87,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 686,
+        "StageId": 88,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 687,
+        "StageId": 89,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 688,
+        "StageId": 90,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 689,
+        "StageId": 91,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 690,
+        "StageId": 92,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 691,
+        "StageId": 93,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 692,
+        "StageId": 94,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 693,
+        "StageId": 95,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 694,
+        "StageId": 96,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 695,
+        "StageId": 97,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 696,
+        "StageId": 98,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 697,
+        "StageId": 99,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 698,
+        "StageId": 100,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 699,
+        "StageId": 101,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 700,
+        "StageId": 102,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 701,
+        "StageId": 103,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 702,
+        "StageId": 104,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 703,
+        "StageId": 105,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 704,
+        "StageId": 106,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 705,
+        "StageId": 107,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 706,
+        "StageId": 108,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 707,
+        "StageId": 109,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 708,
+        "StageId": 110,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 709,
+        "StageId": 111,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 710,
+        "StageId": 112,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 711,
+        "StageId": 113,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 712,
+        "StageId": 114,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 713,
+        "StageId": 115,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 714,
+        "StageId": 116,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 715,
+        "StageId": 117,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 716,
+        "StageId": 118,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 717,
+        "StageId": 119,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 718,
+        "StageId": 120,
+        "DragonColorType": "Yellow",
+        "Weight": 0.1,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 719,
+        "StageId": 121,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 720,
+        "StageId": 122,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 721,
+        "StageId": 123,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 722,
+        "StageId": 124,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 723,
+        "StageId": 125,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 724,
+        "StageId": 126,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 725,
+        "StageId": 127,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 726,
+        "StageId": 128,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 727,
+        "StageId": 129,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 728,
+        "StageId": 130,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 729,
+        "StageId": 131,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 730,
+        "StageId": 132,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 731,
+        "StageId": 133,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 732,
+        "StageId": 134,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 733,
+        "StageId": 135,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 734,
+        "StageId": 136,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 735,
+        "StageId": 137,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 736,
+        "StageId": 138,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 737,
+        "StageId": 139,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 738,
+        "StageId": 140,
+        "DragonColorType": "Yellow",
+        "Weight": 0.125,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 739,
+        "StageId": 141,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 740,
+        "StageId": 142,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 741,
+        "StageId": 143,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 742,
+        "StageId": 144,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 743,
+        "StageId": 145,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 744,
+        "StageId": 146,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 745,
+        "StageId": 147,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 746,
+        "StageId": 148,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 747,
+        "StageId": 149,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 748,
+        "StageId": 150,
+        "DragonColorType": "Yellow",
+        "Weight": 0.2,
+        "FilePath": "Stage/StageEnemyColorData",
+        "FolderPath": "Stage"
+    }
+]

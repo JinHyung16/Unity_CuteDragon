@@ -1,0 +1,130 @@
+[
+    {
+        "Id": 4,
+        "SkillId": 2,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 5,
+        "SkillId": 3,
+        "StartOwned": false,
+        "FirstClearStageNumber": 2,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 1,
+        "SkillId": 4,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 2,
+        "SkillId": 5,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 26,
+        "SkillId": 6,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 7,
+        "SkillId": 7,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 25,
+        "SkillId": 8,
+        "StartOwned": false,
+        "FirstClearStageNumber": 1,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 10,
+        "SkillId": 9,
+        "StartOwned": false,
+        "FirstClearStageNumber": 4,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 6,
+        "SkillId": 10,
+        "StartOwned": false,
+        "FirstClearStageNumber": 1,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 3,
+        "SkillId": 11,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 11,
+        "SkillId": 12,
+        "StartOwned": false,
+        "FirstClearStageNumber": 36,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 24,
+        "SkillId": 13,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 9,
+        "SkillId": 14,
+        "StartOwned": false,
+        "FirstClearStageNumber": 3,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 12,
+        "SkillId": 15,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 161,
+        "SkillId": 17,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 163,
+        "SkillId": 19,
+        "StartOwned": false,
+        "FirstClearStageNumber": 0,
+        "FilePath": "Augment/AugmentSkillData",
+        "FolderPath": "Augment"
+    }
+]

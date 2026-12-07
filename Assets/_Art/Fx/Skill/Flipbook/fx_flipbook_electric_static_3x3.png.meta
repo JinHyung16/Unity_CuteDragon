@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: f3826603603f38f4dbf5069ceaa72cca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1969147610991592482
+    second: fx_flipbook_electric_static_3x3_0
+  - first:
+      213: -2782766386063687087
+    second: fx_flipbook_electric_static_3x3_1
+  - first:
+      213: -5594085212489799169
+    second: fx_flipbook_electric_static_3x3_2
+  - first:
+      213: 4965756407367328854
+    second: fx_flipbook_electric_static_3x3_3
+  - first:
+      213: -6504853671395841870
+    second: fx_flipbook_electric_static_3x3_4
+  - first:
+      213: 9199427207851844978
+    second: fx_flipbook_electric_static_3x3_5
+  - first:
+      213: -4659365535165136743
+    second: fx_flipbook_electric_static_3x3_6
+  - first:
+      213: -2898232402140413537
+    second: fx_flipbook_electric_static_3x3_7
+  - first:
+      213: -7942791562068249933
+    second: fx_flipbook_electric_static_3x3_8
+  - first:
+      213: 2553498780830287779
+    second: fx_flipbook_electric_static_3x3_9
+  - first:
+      213: 532852114590387737
+    second: fx_flipbook_electric_static_3x3_10
+  - first:
+      213: -3826505544860728605
+    second: fx_flipbook_electric_static_3x3_11
+  - first:
+      213: -5791876673733427523
+    second: fx_flipbook_electric_static_3x3_12
+  - first:
+      213: 8891357118258829386
+    second: fx_flipbook_electric_static_3x3_13
+  - first:
+      213: -2761290003034291236
+    second: fx_flipbook_electric_static_3x3_14
+  - first:
+      213: -8548278733826053773
+    second: fx_flipbook_electric_static_3x3_15
+  - first:
+      213: 4944648824735930925
+    second: fx_flipbook_electric_static_3x3_16
+  - first:
+      213: -7950303398865321391
+    second: fx_flipbook_electric_static_3x3_17
+  - first:
+      213: -5002748840975745747
+    second: fx_flipbook_electric_static_3x3_18
+  - first:
+      213: 8409441586297920194
+    second: fx_flipbook_electric_static_3x3_19
+  - first:
+      213: -129635664400763780
+    second: fx_flipbook_electric_static_3x3_20
+  - first:
+      213: 3336684617560548404
+    second: fx_flipbook_electric_static_3x3_21
+  - first:
+      213: 1362901680122493332
+    second: fx_flipbook_electric_static_3x3_22
+  - first:
+      213: 523474036370289779
+    second: fx_flipbook_electric_static_3x3_23
+  - first:
+      213: -6312638824704852736
+    second: fx_flipbook_electric_static_3x3_24
+  - first:
+      213: 6242573670122547281
+    second: fx_flipbook_electric_static_3x3_25
+  - first:
+      213: -1353549439436250632
+    second: fx_flipbook_electric_static_3x3_26
+  - first:
+      213: 8890947525883521790
+    second: fx_flipbook_electric_static_3x3_27
+  - first:
+      213: -3323859461468885936
+    second: fx_flipbook_electric_static_3x3_28
+  - first:
+      213: 5367002902483471939
+    second: fx_flipbook_electric_static_3x3_29
+  - first:
+      213: 5301041713165018277
+    second: fx_flipbook_electric_static_3x3_30
+  - first:
+      213: -6203145256653635206
+    second: fx_flipbook_electric_static_3x3_31
+  - first:
+      213: 7790605411738923384
+    second: fx_flipbook_electric_static_3x3_32
+  - first:
+      213: 1733535561496981053
+    second: fx_flipbook_electric_static_3x3_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 202
+        width: 65
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb79884eae2ca4e0800000000000000
+      internalID: -1969147610991592482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 215
+        width: 71
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152c6c137b0a169d0800000000000000
+      internalID: -2782766386063687087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_2
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 207
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9a7425321dd52b0800000000000000
+      internalID: -5594085212489799169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 215
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654ef3e8429e9e440800000000000000
+      internalID: 4965756407367328854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_4
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b82e80dc0e1ab5a0800000000000000
+      internalID: -6504853671395841870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 179
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275a21d0e4eeaaf70800000000000000
+      internalID: 9199427207851844978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_6
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 177
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990c8cd6bbb965fb0800000000000000
+      internalID: -4659365535165136743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 128
+        width: 71
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91c4e95cf867c7d0800000000000000
+      internalID: -2898232402140413537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_8
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 130
+        width: 66
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2b3f1382985c190800000000000000
+      internalID: -7942791562068249933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_9
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 132
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a748c5bc99df6320800000000000000
+      internalID: 2553498780830287779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_10
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 142
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ec9ffcc22156700800000000000000
+      internalID: 532852114590387737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_11
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 94
+        width: 57
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2838b0b7585eac0800000000000000
+      internalID: -3826505544860728605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_12
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 116
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe7f371ade1f9fa0800000000000000
+      internalID: -5791876673733427523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_13
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 94
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4855fcc032746b70800000000000000
+      internalID: 8891357118258829386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_14
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3cd474f5deda9d0800000000000000
+      internalID: -2761290003034291236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 100
+        width: 43
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379a54548c96e5980800000000000000
+      internalID: -8548278733826053773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 117
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a107188ebee9440800000000000000
+      internalID: 4944648824735930925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_17
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 51
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1524d066e29daa190800000000000000
+      internalID: -7950303398865321391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_18
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 66
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2db4215f6aa29ab0800000000000000
+      internalID: -5002748840975745747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_19
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca5fae419654b470800000000000000
+      internalID: 8409441586297920194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_20
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 59
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74bb21dc01733ef0800000000000000
+      internalID: -129635664400763780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_21
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 68
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434e43d2bf84e4e20800000000000000
+      internalID: 3336684617560548404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_22
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 49
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499fb7b6bdff9e210800000000000000
+      internalID: 1362901680122493332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_23
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 53
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374bdf2dcd0c34700800000000000000
+      internalID: 523474036370289779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_24
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00db02a4f600568a0800000000000000
+      internalID: -6312638824704852736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_25
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 52
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1586cdbada312a650800000000000000
+      internalID: 6242573670122547281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_26
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 21
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1297cc4f9373de0800000000000000
+      internalID: -1353549439436250632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_27
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 18
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaece42badf26b70800000000000000
+      internalID: 8890947525883521790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_28
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c63db2e674fd1d0800000000000000
+      internalID: -3323859461468885936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_29
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 22
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e840744bc6b7a40800000000000000
+      internalID: 5367002902483471939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_30
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 23
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4aabc1a55119940800000000000000
+      internalID: 5301041713165018277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_31
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 22
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c20731400ae9a0800000000000000
+      internalID: -6203145256653635206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_32
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8713fe7785acd1c60800000000000000
+      internalID: 7790605411738923384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_electric_static_3x3_33
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ee8849861ce0810800000000000000
+      internalID: 1733535561496981053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flipbook_electric_static_3x3_0: -1969147610991592482
+      fx_flipbook_electric_static_3x3_1: -2782766386063687087
+      fx_flipbook_electric_static_3x3_10: 532852114590387737
+      fx_flipbook_electric_static_3x3_11: -3826505544860728605
+      fx_flipbook_electric_static_3x3_12: -5791876673733427523
+      fx_flipbook_electric_static_3x3_13: 8891357118258829386
+      fx_flipbook_electric_static_3x3_14: -2761290003034291236
+      fx_flipbook_electric_static_3x3_15: -8548278733826053773
+      fx_flipbook_electric_static_3x3_16: 4944648824735930925
+      fx_flipbook_electric_static_3x3_17: -7950303398865321391
+      fx_flipbook_electric_static_3x3_18: -5002748840975745747
+      fx_flipbook_electric_static_3x3_19: 8409441586297920194
+      fx_flipbook_electric_static_3x3_2: -5594085212489799169
+      fx_flipbook_electric_static_3x3_20: -129635664400763780
+      fx_flipbook_electric_static_3x3_21: 3336684617560548404
+      fx_flipbook_electric_static_3x3_22: 1362901680122493332
+      fx_flipbook_electric_static_3x3_23: 523474036370289779
+      fx_flipbook_electric_static_3x3_24: -6312638824704852736
+      fx_flipbook_electric_static_3x3_25: 6242573670122547281
+      fx_flipbook_electric_static_3x3_26: -1353549439436250632
+      fx_flipbook_electric_static_3x3_27: 8890947525883521790
+      fx_flipbook_electric_static_3x3_28: -3323859461468885936
+      fx_flipbook_electric_static_3x3_29: 5367002902483471939
+      fx_flipbook_electric_static_3x3_3: 4965756407367328854
+      fx_flipbook_electric_static_3x3_30: 5301041713165018277
+      fx_flipbook_electric_static_3x3_31: -6203145256653635206
+      fx_flipbook_electric_static_3x3_32: 7790605411738923384
+      fx_flipbook_electric_static_3x3_33: 1733535561496981053
+      fx_flipbook_electric_static_3x3_4: -6504853671395841870
+      fx_flipbook_electric_static_3x3_5: 9199427207851844978
+      fx_flipbook_electric_static_3x3_6: -4659365535165136743
+      fx_flipbook_electric_static_3x3_7: -2898232402140413537
+      fx_flipbook_electric_static_3x3_8: -7942791562068249933
+      fx_flipbook_electric_static_3x3_9: 2553498780830287779
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

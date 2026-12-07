@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Name": "투창",
+        "Count": 3,
+        "Speed": 820,
+        "Width": 18,
+        "Spread": 0.18,
+        "HitBackLength": 14,
+        "HitFrontLength": 20,
+        "FilePath": "Weapon/Method/Lance",
+        "FolderPath": "Weapon/Method"
+    }
+]

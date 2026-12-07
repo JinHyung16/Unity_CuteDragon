@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "Name": "튕기는 투사체",
+        "Speed": 1500,
+        "Radius": 20,
+        "LifeSeconds": 5,
+        "FilePath": "Weapon/Method/Skill/LightningCandy",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

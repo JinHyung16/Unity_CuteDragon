@@ -1,0 +1,17 @@
+[
+    {
+        "Id": 1,
+        "Name": "필살기 공통",
+        "GaugeFull": 100,
+        "ChargeSeconds": 30,
+        "UtilityPowerFraction": 0.2,
+        "KillGauge": 1,
+        "GrazeSparkPath": "Weapons/skill_graze_spark",
+        "GrazeSparkRadius": 10,
+        "FallingRockVisualPath": "Weapon/Visual/Ultimate/FallingRock",
+        "IceCoverVisualPath": "Weapon/Visual/Ultimate/IceCover",
+        "GoldDragonVisualPath": "Weapon/Visual/Ultimate/GoldDragon",
+        "FilePath": "Elpis/UltimateConfigData",
+        "FolderPath": "Elpis"
+    }
+]

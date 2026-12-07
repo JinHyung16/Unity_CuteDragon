@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "Name": "날개",
+        "WingStartMax": 15,
+        "WingMaxPerLevel": 2,
+        "WingMaxCap": 30,
+        "WingRegenSeconds": 300,
+        "WingOverflowCap": 999,
+        "WingDailyFree": 10,
+        "WingLossCost": 1,
+        "AdWingAmount": 10,
+        "AdWingDailyCount": 3,
+        "DiamondWingAmount": 15,
+        "DiamondWingCost": 50,
+        "DiamondWingDailyCount": 5,
+        "FilePath": "Currency/WingConfigData",
+        "FolderPath": "Currency"
+    }
+]

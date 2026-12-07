@@ -1,0 +1,15 @@
+[
+    {
+        "Id": 1,
+        "TitleBandShowSeconds": 0.25,
+        "TitleBandHoldSeconds": 1.8,
+        "DragonBloodStoneFlySeconds": 0.6,
+        "CardFlipSeconds": 0.3,
+        "CardGlowSeconds": 0.4,
+        "EffectLineHoldSeconds": 1.5,
+        "LevelPopSeconds": 0.25,
+        "FadeSeconds": 0.25,
+        "FilePath": "ClientScriptableObjectData/BloodlineStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

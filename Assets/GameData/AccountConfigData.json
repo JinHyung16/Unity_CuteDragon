@@ -1,0 +1,16 @@
+[
+    {
+        "Id": 1,
+        "Name": "계정",
+        "AccountExperiencePerWing": 10,
+        "DungeonAccountExperience": 30,
+        "AccountLevelExperienceBase": 30,
+        "AccountLevelExperienceStep": 10,
+        "NicknameChangeDiamond": 100,
+        "NicknameMinLength": 2,
+        "NicknameMaxLength": 10,
+        "NicknameDefaultDigits": 6,
+        "FilePath": "Lobby/AccountConfigData",
+        "FolderPath": "Lobby"
+    }
+]

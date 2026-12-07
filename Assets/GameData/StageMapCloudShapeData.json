@@ -1,0 +1,47 @@
+[
+    {
+        "Id": 1,
+        "Name": "흐린 직사각형 1",
+        "SpritePath": "StageMap/cloud_rectangle_blur",
+        "MinWidthScreens": 0.273,
+        "MaxWidthScreens": 0.636,
+        "FilePath": "Stage/StageMapCloudShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "Name": "흐린 직사각형 2",
+        "SpritePath": "StageMap/cloud_rectangle_blur02",
+        "MinWidthScreens": 0.273,
+        "MaxWidthScreens": 0.636,
+        "FilePath": "Stage/StageMapCloudShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "Name": "흐린 직사각형 3",
+        "SpritePath": "StageMap/cloud_rectangle_blur03",
+        "MinWidthScreens": 0.273,
+        "MaxWidthScreens": 0.636,
+        "FilePath": "Stage/StageMapCloudShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "Name": "흐린 정사각형 1",
+        "SpritePath": "StageMap/cloud_square_blur",
+        "MinWidthScreens": 0.2,
+        "MaxWidthScreens": 0.545,
+        "FilePath": "Stage/StageMapCloudShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "Name": "흐린 정사각형 2",
+        "SpritePath": "StageMap/cloud_square_blur02",
+        "MinWidthScreens": 0.2,
+        "MaxWidthScreens": 0.545,
+        "FilePath": "Stage/StageMapCloudShapeData",
+        "FolderPath": "Stage"
+    }
+]

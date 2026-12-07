@@ -1,0 +1,1163 @@
+[
+    {
+        "Id": 10,
+        "SkillModuleId": 11,
+        "AugmentValueType": "FreezeSeconds",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 11,
+        "SkillModuleId": 12,
+        "AugmentValueType": "DamageBonus",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 12,
+        "SkillModuleId": 13,
+        "AugmentValueType": "DamageBonus",
+        "Value": 0.1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 15,
+        "SkillModuleId": 15,
+        "AugmentValueType": "Radius",
+        "Value": 120,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 16,
+        "SkillModuleId": 15,
+        "AugmentValueType": "Ratio",
+        "Value": 40,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 23,
+        "SkillModuleId": 20,
+        "AugmentValueType": "StunSeconds",
+        "Value": 0.8,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 42,
+        "SkillModuleId": 34,
+        "AugmentValueType": "Count",
+        "Value": 4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 43,
+        "SkillModuleId": 34,
+        "AugmentValueType": "Ratio",
+        "Value": 46.5,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 44,
+        "SkillModuleId": 35,
+        "AugmentValueType": "DamageBonus",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 45,
+        "SkillModuleId": 36,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 55,
+        "SkillModuleId": 43,
+        "AugmentValueType": "Ratio",
+        "Value": 50,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 56,
+        "SkillModuleId": 44,
+        "AugmentValueType": "TurnSpeed",
+        "Value": 13.09,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 57,
+        "SkillModuleId": 44,
+        "AugmentValueType": "Range",
+        "Value": 900,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 61,
+        "SkillModuleId": 13,
+        "AugmentValueType": "StackCap",
+        "Value": 6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 63,
+        "SkillModuleId": 47,
+        "AugmentValueType": "DamageBonus",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 75,
+        "SkillModuleId": 52,
+        "AugmentValueType": "DamageBonus",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 78,
+        "SkillModuleId": 54,
+        "AugmentValueType": "Slow",
+        "Value": 0.15,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 79,
+        "SkillModuleId": 54,
+        "AugmentValueType": "MaxCount",
+        "Value": 4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 85,
+        "SkillModuleId": 57,
+        "AugmentValueType": "ArcBonus",
+        "Value": 0.64,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 89,
+        "SkillModuleId": 60,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 90,
+        "SkillModuleId": 60,
+        "AugmentValueType": "Arc",
+        "Value": 0.6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 91,
+        "SkillModuleId": 60,
+        "AugmentValueType": "ArcBonus",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 106,
+        "SkillModuleId": 68,
+        "AugmentValueType": "Seconds",
+        "Value": 0.15,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 107,
+        "SkillModuleId": 68,
+        "AugmentValueType": "Amount",
+        "Value": 0,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 116,
+        "SkillModuleId": 72,
+        "AugmentValueType": "Radius",
+        "Value": 200,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 138,
+        "SkillModuleId": 87,
+        "AugmentValueType": "Ratio",
+        "Value": 111,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 152,
+        "SkillModuleId": 93,
+        "AugmentValueType": "Seconds",
+        "Value": 1.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 153,
+        "SkillModuleId": 93,
+        "AugmentValueType": "TickSeconds",
+        "Value": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 154,
+        "SkillModuleId": 93,
+        "AugmentValueType": "Ratio",
+        "Value": 0,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 193,
+        "SkillModuleId": 108,
+        "AugmentValueType": "Radius",
+        "Value": 60,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 194,
+        "SkillModuleId": 108,
+        "AugmentValueType": "Seconds",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 195,
+        "SkillModuleId": 108,
+        "AugmentValueType": "TickSeconds",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 196,
+        "SkillModuleId": 108,
+        "AugmentValueType": "Ratio",
+        "Value": 0,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 212,
+        "SkillModuleId": 113,
+        "AugmentValueType": "DamageTaken",
+        "Value": 0.4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 213,
+        "SkillModuleId": 113,
+        "AugmentValueType": "HoldSeconds",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 219,
+        "SkillModuleId": 116,
+        "AugmentValueType": "HoldSeconds",
+        "Value": 0.1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 220,
+        "SkillModuleId": 116,
+        "AugmentValueType": "Width",
+        "Value": 96,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 221,
+        "SkillModuleId": 116,
+        "AugmentValueType": "BurstRatio",
+        "Value": 17,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 224,
+        "SkillModuleId": 87,
+        "AugmentValueType": "Radius",
+        "Value": 100,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 225,
+        "SkillModuleId": 118,
+        "AugmentValueType": "Radius",
+        "Value": 150,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 226,
+        "SkillModuleId": 118,
+        "AugmentValueType": "Amount",
+        "Value": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 227,
+        "SkillModuleId": 72,
+        "AugmentValueType": "Amount",
+        "Value": 0.8,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 231,
+        "SkillModuleId": 93,
+        "AugmentValueType": "Radius",
+        "Value": 110,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 241,
+        "SkillModuleId": 122,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 262,
+        "SkillModuleId": 131,
+        "AugmentValueType": "Ratio",
+        "Value": 50,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 270,
+        "SkillModuleId": 134,
+        "AugmentValueType": "Ratio",
+        "Value": 50,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 271,
+        "SkillModuleId": 135,
+        "AugmentValueType": "Count",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 272,
+        "SkillModuleId": 135,
+        "AugmentValueType": "Arc",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 273,
+        "SkillModuleId": 135,
+        "AugmentValueType": "Ratio",
+        "Value": 28,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 274,
+        "SkillModuleId": 135,
+        "AugmentValueType": "ArcBonus",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 275,
+        "SkillModuleId": 135,
+        "AugmentValueType": "AreaScale",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 279,
+        "SkillModuleId": 138,
+        "AugmentValueType": "Count",
+        "Value": 2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 280,
+        "SkillModuleId": 138,
+        "AugmentValueType": "Arc",
+        "Value": 3.1416,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 281,
+        "SkillModuleId": 138,
+        "AugmentValueType": "Ratio",
+        "Value": 28,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 282,
+        "SkillModuleId": 139,
+        "AugmentValueType": "Count",
+        "Value": 2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 284,
+        "SkillModuleId": 142,
+        "AugmentValueType": "Amount",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 285,
+        "SkillModuleId": 142,
+        "AugmentValueType": "Seconds",
+        "Value": 0.12,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 286,
+        "SkillModuleId": 142,
+        "AugmentValueType": "Arc",
+        "Value": 0,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 291,
+        "SkillModuleId": 144,
+        "AugmentValueType": "Radius",
+        "Value": 120,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 292,
+        "SkillModuleId": 144,
+        "AugmentValueType": "Ratio",
+        "Value": 40,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 293,
+        "SkillModuleId": 145,
+        "AugmentValueType": "Count",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 294,
+        "SkillModuleId": 145,
+        "AugmentValueType": "Arc",
+        "Value": 1.0472,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 295,
+        "SkillModuleId": 145,
+        "AugmentValueType": "Distance",
+        "Value": 240,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 296,
+        "SkillModuleId": 145,
+        "AugmentValueType": "Radius",
+        "Value": 80,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 297,
+        "SkillModuleId": 145,
+        "AugmentValueType": "Ratio",
+        "Value": 24,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 313,
+        "SkillModuleId": 151,
+        "AugmentValueType": "Seconds",
+        "Value": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 314,
+        "SkillModuleId": 151,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 324,
+        "SkillModuleId": 159,
+        "AugmentValueType": "StackCap",
+        "Value": 10,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 325,
+        "SkillModuleId": 159,
+        "AugmentValueType": "HoldSeconds",
+        "Value": 9999,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 326,
+        "SkillModuleId": 160,
+        "AugmentValueType": "StackCap",
+        "Value": 10,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 327,
+        "SkillModuleId": 160,
+        "AugmentValueType": "Radius",
+        "Value": 60,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 328,
+        "SkillModuleId": 160,
+        "AugmentValueType": "BurstRatio",
+        "Value": 500,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 333,
+        "SkillModuleId": 165,
+        "AugmentValueType": "Radius",
+        "Value": 70,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 334,
+        "SkillModuleId": 165,
+        "AugmentValueType": "Seconds",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 335,
+        "SkillModuleId": 165,
+        "AugmentValueType": "TickSeconds",
+        "Value": 10,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 336,
+        "SkillModuleId": 165,
+        "AugmentValueType": "Ratio",
+        "Value": 0,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 337,
+        "SkillModuleId": 165,
+        "AugmentValueType": "BurstRatio",
+        "Value": 15,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 338,
+        "SkillModuleId": 166,
+        "AugmentValueType": "Interval",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 339,
+        "SkillModuleId": 166,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 340,
+        "SkillModuleId": 166,
+        "AugmentValueType": "Ratio",
+        "Value": 10,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 341,
+        "SkillModuleId": 166,
+        "AugmentValueType": "AreaScale",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 346,
+        "SkillModuleId": 165,
+        "AugmentValueType": "Distance",
+        "Value": 70,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 347,
+        "SkillModuleId": 122,
+        "AugmentValueType": "BodyScale",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 351,
+        "SkillModuleId": 167,
+        "AugmentValueType": "Amount",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 352,
+        "SkillModuleId": 116,
+        "AugmentValueType": "LingerSeconds",
+        "Value": 0.6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 353,
+        "SkillModuleId": 116,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 354,
+        "SkillModuleId": 108,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 355,
+        "SkillModuleId": 87,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 356,
+        "SkillModuleId": 65,
+        "AugmentValueType": "Amount",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 357,
+        "SkillModuleId": 65,
+        "AugmentValueType": "Seconds",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 358,
+        "SkillModuleId": 155,
+        "AugmentValueType": "Count",
+        "Value": 4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 359,
+        "SkillModuleId": 155,
+        "AugmentValueType": "Arc",
+        "Value": 6.2832,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 360,
+        "SkillModuleId": 155,
+        "AugmentValueType": "Distance",
+        "Value": 160,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 361,
+        "SkillModuleId": 155,
+        "AugmentValueType": "Ratio",
+        "Value": 175,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 362,
+        "SkillModuleId": 139,
+        "AugmentValueType": "MaxCount",
+        "Value": 4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 363,
+        "SkillModuleId": 139,
+        "AugmentValueType": "Seconds",
+        "Value": 0.2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 364,
+        "SkillModuleId": 170,
+        "AugmentValueType": "Slow",
+        "Value": 0.2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 365,
+        "SkillModuleId": 170,
+        "AugmentValueType": "SlowSeconds",
+        "Value": 1.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 366,
+        "SkillModuleId": 170,
+        "AugmentValueType": "Ratio",
+        "Value": 60,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 367,
+        "SkillModuleId": 170,
+        "AugmentValueType": "Radius",
+        "Value": 110,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 368,
+        "SkillModuleId": 171,
+        "AugmentValueType": "CriticalChance",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 369,
+        "SkillModuleId": 172,
+        "AugmentValueType": "Count",
+        "Value": 4,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 370,
+        "SkillModuleId": 172,
+        "AugmentValueType": "Ratio",
+        "Value": 57.75,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 371,
+        "SkillModuleId": 172,
+        "AugmentValueType": "BurnSeconds",
+        "Value": 2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 372,
+        "SkillModuleId": 172,
+        "AugmentValueType": "StunSeconds",
+        "Value": 0.3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 373,
+        "SkillModuleId": 172,
+        "AugmentValueType": "Seconds",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 374,
+        "SkillModuleId": 172,
+        "AugmentValueType": "FreezeSeconds",
+        "Value": 0.6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 375,
+        "SkillModuleId": 134,
+        "AugmentValueType": "Count",
+        "Value": 2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 376,
+        "SkillModuleId": 134,
+        "AugmentValueType": "Arc",
+        "Value": 0.7854,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 377,
+        "SkillModuleId": 201,
+        "AugmentValueType": "BurstRatio",
+        "Value": 100,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 378,
+        "SkillModuleId": 201,
+        "AugmentValueType": "Radius",
+        "Value": 60,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 379,
+        "SkillModuleId": 202,
+        "AugmentValueType": "Amount",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 380,
+        "SkillModuleId": 203,
+        "AugmentValueType": "Range",
+        "Value": 160,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 381,
+        "SkillModuleId": 203,
+        "AugmentValueType": "Ratio",
+        "Value": 80,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 382,
+        "SkillModuleId": 204,
+        "AugmentValueType": "Count",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 383,
+        "SkillModuleId": 204,
+        "AugmentValueType": "Range",
+        "Value": 90,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 384,
+        "SkillModuleId": 204,
+        "AugmentValueType": "Ratio",
+        "Value": 28,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 385,
+        "SkillModuleId": 204,
+        "AugmentValueType": "BodyScale",
+        "Value": 0.6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 386,
+        "SkillModuleId": 205,
+        "AugmentValueType": "Count",
+        "Value": 2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 387,
+        "SkillModuleId": 205,
+        "AugmentValueType": "Arc",
+        "Value": 3.1416,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 388,
+        "SkillModuleId": 205,
+        "AugmentValueType": "Ratio",
+        "Value": 7,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 389,
+        "SkillModuleId": 206,
+        "AugmentValueType": "CriticalChance",
+        "Value": 1,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 390,
+        "SkillModuleId": 207,
+        "AugmentValueType": "Seconds",
+        "Value": 0.6,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 391,
+        "SkillModuleId": 207,
+        "AugmentValueType": "TickSeconds",
+        "Value": 0.2,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 392,
+        "SkillModuleId": 207,
+        "AugmentValueType": "Ratio",
+        "Value": 30,
+        "LevelScaled": true,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 393,
+        "SkillModuleId": 207,
+        "AugmentValueType": "MaxCount",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 394,
+        "SkillModuleId": 207,
+        "AugmentValueType": "BodyScale",
+        "Value": 0.5,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 395,
+        "SkillModuleId": 206,
+        "AugmentValueType": "TurnSpeed",
+        "Value": 3,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 396,
+        "SkillModuleId": 60,
+        "AugmentValueType": "Amount",
+        "Value": 0.65,
+        "LevelScaled": false,
+        "FilePath": "Skill/SkillModuleValueData",
+        "FolderPath": "Skill"
+    }
+]

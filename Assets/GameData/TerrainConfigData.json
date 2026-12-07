@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Name": "지형",
+        "SmallGoldBase": 6,
+        "SmallGoldPerStage": 2,
+        "ExplosiveRadius": 270,
+        "ExplosiveDamageBase": 20,
+        "ExplosiveDamagePerStage": 2.8,
+        "ExplosiveChainDelay": 0.14,
+        "FilePath": "Stage/TerrainConfigData",
+        "FolderPath": "Stage"
+    }
+]

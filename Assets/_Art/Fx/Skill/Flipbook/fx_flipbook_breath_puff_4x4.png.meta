@@ -1,0 +1,881 @@
+fileFormatVersion: 2
+guid: 2bf067e662bc35f41a86effc7cfacf7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5847210242581108440
+    second: fx_flipbook_breath_puff_4x4_0
+  - first:
+      213: 7638764268136531759
+    second: fx_flipbook_breath_puff_4x4_1
+  - first:
+      213: -3309333009518455809
+    second: fx_flipbook_breath_puff_4x4_2
+  - first:
+      213: -2593690771102108063
+    second: fx_flipbook_breath_puff_4x4_3
+  - first:
+      213: 1773960183107922253
+    second: fx_flipbook_breath_puff_4x4_4
+  - first:
+      213: 30200901746027752
+    second: fx_flipbook_breath_puff_4x4_5
+  - first:
+      213: -3726189526815610790
+    second: fx_flipbook_breath_puff_4x4_6
+  - first:
+      213: 7620265093415280239
+    second: fx_flipbook_breath_puff_4x4_7
+  - first:
+      213: 5171332746909955730
+    second: fx_flipbook_breath_puff_4x4_8
+  - first:
+      213: 5260421757072353680
+    second: fx_flipbook_breath_puff_4x4_9
+  - first:
+      213: -478903102320471177
+    second: fx_flipbook_breath_puff_4x4_10
+  - first:
+      213: 590504002400762532
+    second: fx_flipbook_breath_puff_4x4_11
+  - first:
+      213: -3052886784989789474
+    second: fx_flipbook_breath_puff_4x4_12
+  - first:
+      213: 782017355822169068
+    second: fx_flipbook_breath_puff_4x4_13
+  - first:
+      213: -4678778875431408951
+    second: fx_flipbook_breath_puff_4x4_14
+  - first:
+      213: -5679676428806863032
+    second: fx_flipbook_breath_puff_4x4_15
+  - first:
+      213: -4294297770185837898
+    second: fx_flipbook_breath_puff_4x4_16
+  - first:
+      213: -6784487834252948424
+    second: fx_flipbook_breath_puff_4x4_17
+  - first:
+      213: 564077034237193272
+    second: fx_flipbook_breath_puff_4x4_18
+  - first:
+      213: -3795567737424238453
+    second: fx_flipbook_breath_puff_4x4_19
+  - first:
+      213: 5483122841141063827
+    second: fx_flipbook_breath_puff_4x4_20
+  - first:
+      213: -4840231979596076097
+    second: fx_flipbook_breath_puff_4x4_21
+  - first:
+      213: 297962735364918855
+    second: fx_flipbook_breath_puff_4x4_22
+  - first:
+      213: 1444805501715445178
+    second: fx_flipbook_breath_puff_4x4_23
+  - first:
+      213: 1646633044017870471
+    second: fx_flipbook_breath_puff_4x4_24
+  - first:
+      213: 6100698376777781314
+    second: fx_flipbook_breath_puff_4x4_25
+  - first:
+      213: -6075604780766981403
+    second: fx_flipbook_breath_puff_4x4_26
+  - first:
+      213: 3445503208458714033
+    second: fx_flipbook_breath_puff_4x4_27
+  - first:
+      213: -661693250399695798
+    second: fx_flipbook_breath_puff_4x4_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 866
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6921c5cb6752150800000000000000
+      internalID: 5847210242581108440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 839
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27893541a7520a60800000000000000
+      internalID: 7638764268136531759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 811
+        width: 158
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff39d245923e212d0800000000000000
+      internalID: -3309333009518455809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 792
+        width: 199
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166ff335cfb510cd0800000000000000
+      internalID: -2593690771102108063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 529
+        width: 200
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49a5df336f5e9810800000000000000
+      internalID: 1773960183107922253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 529
+        width: 206
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ece7746f8b4b6000800000000000000
+      internalID: 30200901746027752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 534
+        width: 199
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58ef581e5ae94cc0800000000000000
+      internalID: -3726189526815610790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 542
+        width: 195
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e93538abe90c960800000000000000
+      internalID: 7620265093415280239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 282
+        width: 192
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296b9e20cb344c740800000000000000
+      internalID: 5171332746909955730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 283
+        width: 133
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099a80797b5c00940800000000000000
+      internalID: 5260421757072353680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 288
+        width: 95
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7731b507a289a59f0800000000000000
+      internalID: -478903102320471177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 290
+        width: 71
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa3b85f244e13800800000000000000
+      internalID: 590504002400762532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 329
+        width: 78
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed20339d4a7f1a5d0800000000000000
+      internalID: -3052886784989789474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 284
+        width: 77
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb78fd44a84ada00800000000000000
+      internalID: 782017355822169068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 295
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca2f4be663a11fb0800000000000000
+      internalID: -4678778875431408951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 340
+        width: 75
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847cec5516cbd21b0800000000000000
+      internalID: -5679676428806863032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 293
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b232502ee69764c0800000000000000
+      internalID: -4294297770185837898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 86
+        width: 69
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cc460b248a8d1a0800000000000000
+      internalID: -6784487834252948424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 51
+        width: 53
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ce9a3f21104d700800000000000000
+      internalID: 564077034237193272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 101
+        width: 52
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8825e9a04f635bc0800000000000000
+      internalID: -3795567737424238453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 67
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3903b065c27f71c40800000000000000
+      internalID: 5483122841141063827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 119
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbba0b1c8aa04dcb0800000000000000
+      internalID: -4840231979596076097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_22
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 84
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ecab57783922400800000000000000
+      internalID: 297962735364918855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_23
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 97
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5774be2fafc0410800000000000000
+      internalID: 1444805501715445178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_24
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 129
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786fa1087040ad610800000000000000
+      internalID: 1646633044017870471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_25
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 99
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24054adc9d80aa450800000000000000
+      internalID: 6100698376777781314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_26
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 47
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e218be44ad1faba0800000000000000
+      internalID: -6075604780766981403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_27
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 65
+        width: 39
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb76acb9e2e0df20800000000000000
+      internalID: 3445503208458714033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_breath_puff_4x4_28
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 77
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c07ab9e7131d6f0800000000000000
+      internalID: -661693250399695798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

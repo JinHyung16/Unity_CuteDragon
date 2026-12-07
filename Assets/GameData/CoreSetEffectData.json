@@ -1,0 +1,242 @@
+[
+    {
+        "Id": 1,
+        "CoreSetType": "Assault",
+        "CoreEffectType": "AssaultCloseDamage",
+        "MinCoreGradeType": "Epic",
+        "Description": "적과 가까울수록 피해 최대 +{v}% ({p} 안)",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            8,
+            12,
+            18
+        ],
+        "ParameterValue": 300,
+        "VisualPath": "Weapon/Visual/Core/AssaultSpark",
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "CoreSetType": "Assault",
+        "CoreEffectType": "AssaultCloseCritical",
+        "MinCoreGradeType": "Epic",
+        "Description": "적과 가까울수록 치명타 확률 최대 +{v}%p ({p} 안)",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            4,
+            6,
+            9
+        ],
+        "ParameterValue": 300,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "CoreSetType": "Assault",
+        "CoreEffectType": "AssaultCrowdCooldown",
+        "MinCoreGradeType": "Legendary",
+        "Description": "화면에 적이 {p}마리를 넘으면 스킬 쿨타임 -{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            10,
+            15
+        ],
+        "ParameterValue": 15,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "CoreSetType": "Endurance",
+        "CoreEffectType": "EnduranceHitShield",
+        "MinCoreGradeType": "Epic",
+        "Description": "맞으면 {p}초 동안 받는 피해 -{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            15,
+            20,
+            30
+        ],
+        "ParameterValue": 2,
+        "VisualPath": "Weapon/Visual/Core/EndureGuard",
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "CoreSetType": "Endurance",
+        "CoreEffectType": "EnduranceHitLightning",
+        "MinCoreGradeType": "Legendary",
+        "Description": "맞으면 가장 가까운 적에게 공격력 {v}% 의 번개가 떨어진다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            300,
+            500
+        ],
+        "ParameterValue": 1,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 6,
+        "CoreSetType": "Endurance",
+        "CoreEffectType": "EnduranceLowHealthHeal",
+        "MinCoreGradeType": "Epic",
+        "Description": "체력이 절반 아래면 받는 회복 +{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            20,
+            30,
+            45
+        ],
+        "ParameterValue": 0.5,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 7,
+        "CoreSetType": "Supply",
+        "CoreEffectType": "SupplyHealingCoreDrop",
+        "MinCoreGradeType": "Epic",
+        "Description": "{v}초마다 회복 코어가 하나 떨어진다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            40,
+            32,
+            25
+        ],
+        "ParameterValue": 0,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 8,
+        "CoreSetType": "Supply",
+        "CoreEffectType": "SupplyGoldPouchDrop",
+        "MinCoreGradeType": "Epic",
+        "Description": "{v}초마다 골드 주머니가 하나 떨어진다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            40,
+            32,
+            25
+        ],
+        "ParameterValue": 0,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 9,
+        "CoreSetType": "Supply",
+        "CoreEffectType": "SupplyGoldenSlimeChance",
+        "MinCoreGradeType": "Legendary",
+        "Description": "보급 슬라임이 황금으로 나올 확률 +{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            20,
+            30
+        ],
+        "ParameterValue": 0,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 10,
+        "CoreSetType": "Haste",
+        "CoreEffectType": "HasteCooldownReset",
+        "MinCoreGradeType": "Epic",
+        "Description": "스킬이 나갈 때 {v}% 확률로 그 스킬의 쿨타임이 바로 찬다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            8,
+            12,
+            15
+        ],
+        "ParameterValue": 0,
+        "VisualPath": "Weapon/Visual/Core/CooldownReset",
+        "VisualSeconds": 0.55,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 11,
+        "CoreSetType": "Haste",
+        "CoreEffectType": "HasteResetEmpower",
+        "MinCoreGradeType": "Legendary",
+        "Description": "쿨타임이 바로 찬 스킬의 다음 한 번 피해 +{v}%",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            30,
+            50
+        ],
+        "ParameterValue": 0,
+        "VisualPath": null,
+        "VisualSeconds": 0,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 12,
+        "CoreSetType": "Haste",
+        "CoreEffectType": "HasteBossKillReset",
+        "MinCoreGradeType": "Legendary",
+        "Description": "사단장 · 군단장을 잡으면 모든 스킬의 쿨타임이 찬다",
+        "GradeValues": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "ParameterValue": 0,
+        "VisualPath": "Weapon/Visual/Core/CooldownResetAll",
+        "VisualSeconds": 0.55,
+        "FilePath": "Growth/CoreSetEffectData",
+        "FolderPath": "Growth"
+    }
+]

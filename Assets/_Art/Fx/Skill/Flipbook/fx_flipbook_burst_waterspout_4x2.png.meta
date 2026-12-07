@@ -1,0 +1,2856 @@
+fileFormatVersion: 2
+guid: ab15ee953aa5c6b47b2906c5b6dbd4e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1108889175096885080
+    second: fx_flipbook_burst_waterspout_4x2_0
+  - first:
+      213: -6815856171167117129
+    second: fx_flipbook_burst_waterspout_4x2_1
+  - first:
+      213: -187636846861109510
+    second: fx_flipbook_burst_waterspout_4x2_2
+  - first:
+      213: -5230637894918691643
+    second: fx_flipbook_burst_waterspout_4x2_3
+  - first:
+      213: -6484592787620291822
+    second: fx_flipbook_burst_waterspout_4x2_4
+  - first:
+      213: 1783349456597805113
+    second: fx_flipbook_burst_waterspout_4x2_5
+  - first:
+      213: -8766586525008762541
+    second: fx_flipbook_burst_waterspout_4x2_6
+  - first:
+      213: 7806352578264633896
+    second: fx_flipbook_burst_waterspout_4x2_7
+  - first:
+      213: 1487574248240269093
+    second: fx_flipbook_burst_waterspout_4x2_8
+  - first:
+      213: 8214862792804577766
+    second: fx_flipbook_burst_waterspout_4x2_9
+  - first:
+      213: 8549899844856970132
+    second: fx_flipbook_burst_waterspout_4x2_10
+  - first:
+      213: 6579364683139507828
+    second: fx_flipbook_burst_waterspout_4x2_11
+  - first:
+      213: -1305525478305395395
+    second: fx_flipbook_burst_waterspout_4x2_12
+  - first:
+      213: 7073132552055963155
+    second: fx_flipbook_burst_waterspout_4x2_13
+  - first:
+      213: 136206395434628037
+    second: fx_flipbook_burst_waterspout_4x2_14
+  - first:
+      213: 8950099491866298829
+    second: fx_flipbook_burst_waterspout_4x2_15
+  - first:
+      213: 7079352003856142988
+    second: fx_flipbook_burst_waterspout_4x2_16
+  - first:
+      213: -2892857011692394021
+    second: fx_flipbook_burst_waterspout_4x2_17
+  - first:
+      213: -1235580576204966306
+    second: fx_flipbook_burst_waterspout_4x2_18
+  - first:
+      213: 1087661195990435060
+    second: fx_flipbook_burst_waterspout_4x2_19
+  - first:
+      213: -1790759988197744979
+    second: fx_flipbook_burst_waterspout_4x2_20
+  - first:
+      213: 6628027179230437181
+    second: fx_flipbook_burst_waterspout_4x2_21
+  - first:
+      213: 3172582923301468702
+    second: fx_flipbook_burst_waterspout_4x2_22
+  - first:
+      213: 3430234793804811145
+    second: fx_flipbook_burst_waterspout_4x2_23
+  - first:
+      213: -9008085671327258923
+    second: fx_flipbook_burst_waterspout_4x2_24
+  - first:
+      213: 6741482968759666996
+    second: fx_flipbook_burst_waterspout_4x2_25
+  - first:
+      213: 4295065085318659577
+    second: fx_flipbook_burst_waterspout_4x2_26
+  - first:
+      213: 8803042669763422907
+    second: fx_flipbook_burst_waterspout_4x2_27
+  - first:
+      213: 4686773305539933071
+    second: fx_flipbook_burst_waterspout_4x2_28
+  - first:
+      213: 7900844486701810901
+    second: fx_flipbook_burst_waterspout_4x2_29
+  - first:
+      213: 6919222663800667225
+    second: fx_flipbook_burst_waterspout_4x2_30
+  - first:
+      213: 549863159744854971
+    second: fx_flipbook_burst_waterspout_4x2_31
+  - first:
+      213: 9187681685419510001
+    second: fx_flipbook_burst_waterspout_4x2_32
+  - first:
+      213: 5055928740884023028
+    second: fx_flipbook_burst_waterspout_4x2_33
+  - first:
+      213: -6790204941098694095
+    second: fx_flipbook_burst_waterspout_4x2_34
+  - first:
+      213: -7864416049847633763
+    second: fx_flipbook_burst_waterspout_4x2_35
+  - first:
+      213: 1747522816143806535
+    second: fx_flipbook_burst_waterspout_4x2_36
+  - first:
+      213: 6858660564144576735
+    second: fx_flipbook_burst_waterspout_4x2_37
+  - first:
+      213: -1554069533944281630
+    second: fx_flipbook_burst_waterspout_4x2_38
+  - first:
+      213: 1921173967663615032
+    second: fx_flipbook_burst_waterspout_4x2_39
+  - first:
+      213: 1702355621247135722
+    second: fx_flipbook_burst_waterspout_4x2_40
+  - first:
+      213: 2090977739485709014
+    second: fx_flipbook_burst_waterspout_4x2_41
+  - first:
+      213: 6446467248572909791
+    second: fx_flipbook_burst_waterspout_4x2_42
+  - first:
+      213: 8403287655695815200
+    second: fx_flipbook_burst_waterspout_4x2_43
+  - first:
+      213: -5850395407959346170
+    second: fx_flipbook_burst_waterspout_4x2_44
+  - first:
+      213: -5208791397316579954
+    second: fx_flipbook_burst_waterspout_4x2_45
+  - first:
+      213: 7024320562937408243
+    second: fx_flipbook_burst_waterspout_4x2_46
+  - first:
+      213: 1664722221531014028
+    second: fx_flipbook_burst_waterspout_4x2_47
+  - first:
+      213: -2330036900963791627
+    second: fx_flipbook_burst_waterspout_4x2_48
+  - first:
+      213: -7881144931004984637
+    second: fx_flipbook_burst_waterspout_4x2_49
+  - first:
+      213: 6923918873026280263
+    second: fx_flipbook_burst_waterspout_4x2_50
+  - first:
+      213: 6116821513334223774
+    second: fx_flipbook_burst_waterspout_4x2_51
+  - first:
+      213: 7473390264778664697
+    second: fx_flipbook_burst_waterspout_4x2_52
+  - first:
+      213: -9094189595456757287
+    second: fx_flipbook_burst_waterspout_4x2_53
+  - first:
+      213: 3872426328780948211
+    second: fx_flipbook_burst_waterspout_4x2_54
+  - first:
+      213: 930926845238139145
+    second: fx_flipbook_burst_waterspout_4x2_55
+  - first:
+      213: -2006868508729132482
+    second: fx_flipbook_burst_waterspout_4x2_56
+  - first:
+      213: 8664231350368079777
+    second: fx_flipbook_burst_waterspout_4x2_57
+  - first:
+      213: 1580055878177001095
+    second: fx_flipbook_burst_waterspout_4x2_58
+  - first:
+      213: -5108979583001529311
+    second: fx_flipbook_burst_waterspout_4x2_59
+  - first:
+      213: -3933490990251467133
+    second: fx_flipbook_burst_waterspout_4x2_60
+  - first:
+      213: -2301860816258891257
+    second: fx_flipbook_burst_waterspout_4x2_61
+  - first:
+      213: 3143696515240756013
+    second: fx_flipbook_burst_waterspout_4x2_62
+  - first:
+      213: 6948408123335586720
+    second: fx_flipbook_burst_waterspout_4x2_63
+  - first:
+      213: 6953612334126485468
+    second: fx_flipbook_burst_waterspout_4x2_64
+  - first:
+      213: 6127835515550286832
+    second: fx_flipbook_burst_waterspout_4x2_65
+  - first:
+      213: 3273152829952649514
+    second: fx_flipbook_burst_waterspout_4x2_66
+  - first:
+      213: 4761543534595680019
+    second: fx_flipbook_burst_waterspout_4x2_67
+  - first:
+      213: 6202902097237936549
+    second: fx_flipbook_burst_waterspout_4x2_68
+  - first:
+      213: -4988021600264243287
+    second: fx_flipbook_burst_waterspout_4x2_69
+  - first:
+      213: 530417583551378364
+    second: fx_flipbook_burst_waterspout_4x2_70
+  - first:
+      213: 879726612139697007
+    second: fx_flipbook_burst_waterspout_4x2_71
+  - first:
+      213: 2920871059046760427
+    second: fx_flipbook_burst_waterspout_4x2_72
+  - first:
+      213: 8800972198582944350
+    second: fx_flipbook_burst_waterspout_4x2_73
+  - first:
+      213: -8485822366465269097
+    second: fx_flipbook_burst_waterspout_4x2_74
+  - first:
+      213: 7958120055752016033
+    second: fx_flipbook_burst_waterspout_4x2_75
+  - first:
+      213: 7645205244542350092
+    second: fx_flipbook_burst_waterspout_4x2_76
+  - first:
+      213: 6037976956799374533
+    second: fx_flipbook_burst_waterspout_4x2_77
+  - first:
+      213: 384906771277326380
+    second: fx_flipbook_burst_waterspout_4x2_78
+  - first:
+      213: -4127200567260190272
+    second: fx_flipbook_burst_waterspout_4x2_79
+  - first:
+      213: 6771618280332799154
+    second: fx_flipbook_burst_waterspout_4x2_80
+  - first:
+      213: 5174546584864499862
+    second: fx_flipbook_burst_waterspout_4x2_81
+  - first:
+      213: -5012876576342325196
+    second: fx_flipbook_burst_waterspout_4x2_82
+  - first:
+      213: -5700130332565144966
+    second: fx_flipbook_burst_waterspout_4x2_83
+  - first:
+      213: 1760179243818789763
+    second: fx_flipbook_burst_waterspout_4x2_84
+  - first:
+      213: -8866989216844657755
+    second: fx_flipbook_burst_waterspout_4x2_85
+  - first:
+      213: -4717381684828582260
+    second: fx_flipbook_burst_waterspout_4x2_86
+  - first:
+      213: 3901421217333246912
+    second: fx_flipbook_burst_waterspout_4x2_87
+  - first:
+      213: 470744874445334853
+    second: fx_flipbook_burst_waterspout_4x2_88
+  - first:
+      213: -95360185108177155
+    second: fx_flipbook_burst_waterspout_4x2_89
+  - first:
+      213: 3268215253180620322
+    second: fx_flipbook_burst_waterspout_4x2_90
+  - first:
+      213: 1905170512611136122
+    second: fx_flipbook_burst_waterspout_4x2_91
+  - first:
+      213: -175558620653854256
+    second: fx_flipbook_burst_waterspout_4x2_92
+  - first:
+      213: -7774149651314906749
+    second: fx_flipbook_burst_waterspout_4x2_93
+  - first:
+      213: -453589226514807484
+    second: fx_flipbook_burst_waterspout_4x2_94
+  - first:
+      213: 4796882192343939406
+    second: fx_flipbook_burst_waterspout_4x2_95
+  - first:
+      213: 6445529421375959843
+    second: fx_flipbook_burst_waterspout_4x2_96
+  - first:
+      213: -5395589689934461647
+    second: fx_flipbook_burst_waterspout_4x2_97
+  - first:
+      213: -5012428606095894233
+    second: fx_flipbook_burst_waterspout_4x2_98
+  - first:
+      213: -2073138431449217780
+    second: fx_flipbook_burst_waterspout_4x2_99
+  - first:
+      213: -1239058252423810433
+    second: fx_flipbook_burst_waterspout_4x2_100
+  - first:
+      213: 354525361513829571
+    second: fx_flipbook_burst_waterspout_4x2_101
+  - first:
+      213: 1506655587280370317
+    second: fx_flipbook_burst_waterspout_4x2_102
+  - first:
+      213: 1640819963724768842
+    second: fx_flipbook_burst_waterspout_4x2_103
+  - first:
+      213: -3052293410423452135
+    second: fx_flipbook_burst_waterspout_4x2_104
+  - first:
+      213: -2877502855300579845
+    second: fx_flipbook_burst_waterspout_4x2_105
+  - first:
+      213: -7090444025744826277
+    second: fx_flipbook_burst_waterspout_4x2_106
+  - first:
+      213: 640429025641122801
+    second: fx_flipbook_burst_waterspout_4x2_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 420
+        width: 109
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0031f9b2f6c90f0800000000000000
+      internalID: -1108889175096885080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 451
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b01e6d9ce63961a0800000000000000
+      internalID: -6815856171167117129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 440
+        width: 67
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6b11c2841656df0800000000000000
+      internalID: -187636846861109510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 447
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4aca43c8a0967b0800000000000000
+      internalID: -5230637894918691643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 440
+        width: 19
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b15dc67391206a0800000000000000
+      internalID: -6484592787620291822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 270
+        width: 228
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938e5e6d1eabfb810800000000000000
+      internalID: 1783349456597805113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 104
+        width: 221
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359602cb004d65680800000000000000
+      internalID: -8766586525008762541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8221be26f4cb55c60800000000000000
+      internalID: 7806352578264633896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 453
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5274163b5ece4a410800000000000000
+      internalID: 1487574248240269093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 407
+        width: 86
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1b0b39f2e010270800000000000000
+      internalID: 8214862792804577766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 431
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bfddd0c9857a670800000000000000
+      internalID: 8549899844856970132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 431
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476e74202599e4b50800000000000000
+      internalID: 6579364683139507828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 270
+        width: 192
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d82649e77d1ede0800000000000000
+      internalID: -1305525478305395395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 422
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e3c8eb490d82260800000000000000
+      internalID: 7073132552055963155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 417
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c37408bef6e3e100800000000000000
+      internalID: 136206395434628037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 432
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc948157114253c70800000000000000
+      internalID: 8950099491866298829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 369
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c829bc5b329ee3260800000000000000
+      internalID: 7079352003856142988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 419
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9a318ffd18ad7d0800000000000000
+      internalID: -2892857011692394021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 394
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e563ee723065adee0800000000000000
+      internalID: -1235580576204966306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 377
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f48cf65816281f00800000000000000
+      internalID: 1087661195990435060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 351
+        width: 27
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae9d715741f527e0800000000000000
+      internalID: -1790759988197744979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_21
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 415
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f1aab4a9b7bfb50800000000000000
+      internalID: 6628027179230437181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_22
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 421
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1abad31c57470c20800000000000000
+      internalID: 3172582923301468702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_23
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bcbecee54aa9f20800000000000000
+      internalID: 3430234793804811145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_24
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 402
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6a04e0fc9dcf280800000000000000
+      internalID: -9008085671327258923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_25
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 376
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439044cca0f8e8d50800000000000000
+      internalID: 6741482968759666996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_26
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 405
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdf99950f22b9b30800000000000000
+      internalID: 4295065085318659577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 411
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaead9eaa0ba2a70800000000000000
+      internalID: 8803042669763422907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_28
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 404
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83bd736d73ca0140800000000000000
+      internalID: 4686773305539933071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_29
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 386
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4077f333075ad60800000000000000
+      internalID: 7900844486701810901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cbba56a54060060800000000000000
+      internalID: 6919222663800667225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_31
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 397
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb7aa761a181a700800000000000000
+      internalID: 549863159744854971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_32
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8cac080d3318f70800000000000000
+      internalID: 9187681685419510001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_33
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 270
+        width: 216
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6841207644a2640800000000000000
+      internalID: 5055928740884023028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_34
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 372
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ac5b5059854c1a0800000000000000
+      internalID: -6790204941098694095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_35
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 377
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9873f6254bfbd290800000000000000
+      internalID: -7864416049847633763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_36
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 381
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74054251eb2704810800000000000000
+      internalID: 1747522816143806535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_37
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 389
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd851d0c17bde2f50800000000000000
+      internalID: 6858660564144576735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_38
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 381
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e58ef02ef5de6ae0800000000000000
+      internalID: -1554069533944281630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_39
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 377
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c41567b8169aa10800000000000000
+      internalID: 1921173967663615032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_40
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 368
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef23d50b6bff9710800000000000000
+      internalID: 1702355621247135722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_41
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 365
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d28b43fc25a40d10800000000000000
+      internalID: 2090977739485709014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_42
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 343
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8c067cec3767950800000000000000
+      internalID: 6446467248572909791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_43
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 334
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0229c2fa9997e9470800000000000000
+      internalID: 8403287655695815200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 325
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604b1098f583fcea0800000000000000
+      internalID: -5850395407959346170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_45
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 315
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8da5dd42d7a6b7b0800000000000000
+      internalID: -5208791397316579954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_46
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 298
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa2b56e5566b7160800000000000000
+      internalID: 7024320562937408243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_47
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 306
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c832e085a084a1710800000000000000
+      internalID: 1664722221531014028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_48
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 299
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc408c98cb0aafd0800000000000000
+      internalID: -2330036900963791627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_49
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 308
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2d31cf07c80a290800000000000000
+      internalID: -7881144931004984637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_50
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 307
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bba50d783b61060800000000000000
+      internalID: 6923918873026280263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_51
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 307
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93f0c012c053e450800000000000000
+      internalID: 6116821513334223774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_52
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 286
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faaeff99d0d6b760800000000000000
+      internalID: 7473390264778664697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_53
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 280
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d12fbafeb2fac180800000000000000
+      internalID: -9094189595456757287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_54
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 274
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2cbd1aa3f9db530800000000000000
+      internalID: 3872426328780948211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_55
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 288
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9095b4298015bec00800000000000000
+      internalID: 930926845238139145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_56
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 277
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a384269bb2624e0800000000000000
+      internalID: -2006868508729132482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_57
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af0e7212888d3870800000000000000
+      internalID: 8664231350368079777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_58
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 14
+        width: 215
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e0200237c7de510800000000000000
+      internalID: 1580055878177001095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_59
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 14
+        width: 220
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124787643224919b0800000000000000
+      internalID: -5108979583001529311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_60
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 14
+        width: 215
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e9cdee8ce6969c0800000000000000
+      internalID: -3933490990251467133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_61
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 224
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7028f7c88c52e00e0800000000000000
+      internalID: -2301860816258891257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_62
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 228
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d230f881357a0ab20800000000000000
+      internalID: 3143696515240756013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_63
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 235
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a33bd9bf54bd6060800000000000000
+      internalID: 6948408123335586720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_64
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 234
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf42697391308060800000000000000
+      internalID: 6953612334126485468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_65
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 234
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3c56a4fe17a0550800000000000000
+      internalID: 6127835515550286832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_66
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 236
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2964ec28239c6d20800000000000000
+      internalID: 3273152829952649514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_67
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 227
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172222fd96641240800000000000000
+      internalID: 4761543534595680019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_68
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 222
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a98462d792251650800000000000000
+      internalID: 6202902097237936549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_69
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 211
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7364048ccf6cab0800000000000000
+      internalID: -4988021600264243287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_70
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 210
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb373326bfb6c5700800000000000000
+      internalID: 530417583551378364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_71
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 197
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f636b0851ba653c00800000000000000
+      internalID: 879726612139697007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_72
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 208
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef7335b0c4098820800000000000000
+      internalID: 2920871059046760427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_73
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 202
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5200a6c595532a70800000000000000
+      internalID: 8800972198582944350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_74
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 196
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792e5cb748d4c3a80800000000000000
+      internalID: -8485822366465269097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_75
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 196
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0c20bd60ce07e60800000000000000
+      internalID: 7958120055752016033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_76
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 168
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0376e3f9a9391a60800000000000000
+      internalID: 7645205244542350092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_77
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 167
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c455083d043bc350800000000000000
+      internalID: 6037976956799374533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_78
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 175
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28a0ad4ba6775500800000000000000
+      internalID: 384906771277326380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_79
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 172
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c96aaf63fc39b6c0800000000000000
+      internalID: -4127200567260190272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_80
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 165
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc27c9c2fe99fd50800000000000000
+      internalID: 6771618280332799154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_81
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 154
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6982f88f3beafc740800000000000000
+      internalID: 5174546584864499862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_82
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 150
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4384d3c205fae6ab0800000000000000
+      internalID: -5012876576342325196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_83
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 153
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a7602c9a115e0b0800000000000000
+      internalID: -5700130332565144966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_84
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 140
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ba5d842b96d6810800000000000000
+      internalID: 1760179243818789763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_85
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 135
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab41ce594022f480800000000000000
+      internalID: -8866989216844657755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_86
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 122
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ecbd5f95e788eb0800000000000000
+      internalID: -4717381684828582260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_87
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 85
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbf1523de1a42630800000000000000
+      internalID: 3901421217333246912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_88
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 115
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549662d18fb688600800000000000000
+      internalID: 470744874445334853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_89
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 115
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe59e8ba663daef0800000000000000
+      internalID: -95360185108177155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_90
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 112
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e185ff4780b5d20800000000000000
+      internalID: 3268215253180620322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_91
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 121
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a725cb8bc76807a10800000000000000
+      internalID: 1905170512611136122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_92
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d16baa5d5a409df0800000000000000
+      internalID: -175558620653854256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_93
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 108
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e5a2d41cac1490800000000000000
+      internalID: -7774149651314906749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_94
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 106
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44504af600784b9f0800000000000000
+      internalID: -453589226514807484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_95
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 96
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49be0060f2f19240800000000000000
+      internalID: 4796882192343939406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_96
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 14
+        width: 146
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323717edbde137950800000000000000
+      internalID: 6445529421375959843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_97
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 98
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13542b993c30f15b0800000000000000
+      internalID: -5395589689934461647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_98
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 76
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729d5af5db6407ab0800000000000000
+      internalID: -5012428606095894233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_99
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 73
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05424f949bba33e0800000000000000
+      internalID: -2073138431449217780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_100
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 74
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f723340951bfdcee0800000000000000
+      internalID: -1239058252423810433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_101
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 34
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c416ec10f68be400800000000000000
+      internalID: 354525361513829571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_102
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 47
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a34b62647b8e410800000000000000
+      internalID: 1506655587280370317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_103
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a462f26401d55c610800000000000000
+      internalID: 1640819963724768842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_104
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 57
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ec171a05314a5d0800000000000000
+      internalID: -3052293410423452135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_105
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdf2a5166e0118d0800000000000000
+      internalID: -2877502855300579845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_106
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 42
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5060b1b9bea99d90800000000000000
+      internalID: -7090444025744826277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_burst_waterspout_4x2_107
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb40314ec243e800800000000000000
+      internalID: 640429025641122801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

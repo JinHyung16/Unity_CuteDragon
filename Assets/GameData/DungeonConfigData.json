@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "DailyBookmarks": 2,
+        "BookmarkDiamond": 50,
+        "HpMultiplier": 1,
+        "Gold": 500,
+        "Shards": 5,
+        "FirstClearDiamond": 30,
+        "DragonClawShard": 3,
+        "FilePath": "Dungeon/DungeonConfigData",
+        "FolderPath": "Dungeon"
+    }
+]

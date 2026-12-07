@@ -1,0 +1,56 @@
+[
+    {
+        "Id": 1,
+        "BehaviorType": "KamikazeStraight",
+        "AngleDegrees": 0,
+        "BulletCount": 3,
+        "SpreadDegrees": 14,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 2,
+        "BehaviorType": "KamikazeRoll",
+        "AngleDegrees": -45,
+        "BulletCount": 2,
+        "SpreadDegrees": 12,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 3,
+        "BehaviorType": "KamikazeRoll",
+        "AngleDegrees": 45,
+        "BulletCount": 2,
+        "SpreadDegrees": 12,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 4,
+        "BehaviorType": "KamikazeHorizontalTrack",
+        "AngleDegrees": -90,
+        "BulletCount": 2,
+        "SpreadDegrees": 12,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 5,
+        "BehaviorType": "KamikazeHorizontalTrack",
+        "AngleDegrees": 90,
+        "BulletCount": 2,
+        "SpreadDegrees": 12,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    },
+    {
+        "Id": 6,
+        "BehaviorType": "KamikazeHorizontalTrack",
+        "AngleDegrees": 0,
+        "BulletCount": 2,
+        "SpreadDegrees": 12,
+        "FilePath": "Enemy/KamikazeBurstData",
+        "FolderPath": "Enemy"
+    }
+]

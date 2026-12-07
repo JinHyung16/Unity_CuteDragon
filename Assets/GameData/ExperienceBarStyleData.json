@@ -1,0 +1,11 @@
+[
+    {
+        "Id": 1,
+        "FlashSeconds": 0.18,
+        "FlashStrength": 0.6,
+        "FillSharpness": 8,
+        "FillSpeedMinimum": 0.8,
+        "FilePath": "ClientScriptableObjectData/ExperienceBarStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

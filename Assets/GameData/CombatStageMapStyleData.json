@@ -1,0 +1,12 @@
+[
+    {
+        "Id": 1,
+        "BlurCenterTexels": 2.2,
+        "BlurClearBottom": 0.25,
+        "BlurClearTop": 0.8,
+        "BlurBottomTexels": 10,
+        "BlurTopTexels": 14,
+        "FilePath": "ClientScriptableObjectData/CombatStageMapStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

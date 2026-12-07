@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "FormationType": "Column",
+        "TripleFrom": 12,
+        "Spread": 2.2,
+        "StepY": 0.95,
+        "PerLayer": null,
+        "StepX": null,
+        "ArcSpanDegrees": null,
+        "Radius": null,
+        "RadiusStep": null,
+        "FilePath": "Stage/FormationData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "FormationType": "Wedge",
+        "TripleFrom": null,
+        "Spread": null,
+        "StepY": 0.7,
+        "PerLayer": 13,
+        "StepX": 0.8,
+        "ArcSpanDegrees": null,
+        "Radius": null,
+        "RadiusStep": null,
+        "FilePath": "Stage/FormationData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "FormationType": "Arc",
+        "TripleFrom": null,
+        "Spread": null,
+        "StepY": null,
+        "PerLayer": 11,
+        "StepX": null,
+        "ArcSpanDegrees": 130,
+        "Radius": null,
+        "RadiusStep": null,
+        "FilePath": "Stage/FormationData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "FormationType": "Ring",
+        "TripleFrom": null,
+        "Spread": null,
+        "StepY": null,
+        "PerLayer": 12,
+        "StepX": null,
+        "ArcSpanDegrees": null,
+        "Radius": 290,
+        "RadiusStep": 135,
+        "FilePath": "Stage/FormationData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "FormationType": "Diamond",
+        "TripleFrom": null,
+        "Spread": null,
+        "StepY": 0.9,
+        "PerLayer": null,
+        "StepX": 1,
+        "ArcSpanDegrees": null,
+        "Radius": null,
+        "RadiusStep": null,
+        "FilePath": "Stage/FormationData",
+        "FolderPath": "Stage"
+    }
+]

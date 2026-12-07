@@ -1,0 +1,41 @@
+[
+    {
+        "Id": 1,
+        "Name": "회전 구슬",
+        "Count": 2,
+        "Radius": 230,
+        "Speed": 1.6,
+        "HitRadius": 11,
+        "DurationSeconds": 0.2,
+        "HitIntervalSeconds": 0.2,
+        "EraseRadius": 11,
+        "FilePath": "Weapon/Method/Orbit",
+        "FolderPath": "Weapon/Method"
+    },
+    {
+        "Id": 3,
+        "Name": "쌍룡",
+        "Count": null,
+        "Radius": null,
+        "Speed": 1.2,
+        "HitRadius": 40,
+        "DurationSeconds": 0.2,
+        "HitIntervalSeconds": 1,
+        "EraseRadius": 40,
+        "FilePath": "Weapon/Method/Skill/TwinDragon",
+        "FolderPath": "Weapon/Method/Skill"
+    },
+    {
+        "Id": 2,
+        "Name": "여의주",
+        "Count": null,
+        "Radius": null,
+        "Speed": 3.5,
+        "HitRadius": 90,
+        "DurationSeconds": 0.2,
+        "HitIntervalSeconds": 1,
+        "EraseRadius": 90,
+        "FilePath": "Weapon/Method/Skill/WishPearl",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

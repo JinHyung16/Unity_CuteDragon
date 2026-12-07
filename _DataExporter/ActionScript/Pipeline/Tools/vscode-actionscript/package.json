@@ -1,0 +1,37 @@
+{
+    "name": "actionscript-tags",
+    "displayName": "Action Script (태그)",
+    "description": "[태그] 액션 스크립트 — 자동완성 · 하이라이트 · 설명",
+    "version": "0.1.0",
+    "publisher": "cutedragon",
+    "engines": { "vscode": "^1.75.0" },
+    "categories": ["Programming Languages"],
+    "activationEvents": ["onLanguage:actionscript"],
+    "main": "./extension.js",
+    "contributes": {
+        "languages": [
+            {
+                "id": "actionscript",
+                "aliases": ["Action Script", "actionscript"],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "actionscript",
+                "scopeName": "source.actionscript",
+                "path": "./syntaxes/actionscript.tmLanguage.json"
+            }
+        ],
+        "configuration": {
+            "title": "Action Script",
+            "properties": {
+                "actionscript.vocabularyGlob": {
+                    "type": "string",
+                    "default": "**/_DataExporter/ActionScript/Pipeline/Vocabulary/*.tags.json",
+                    "description": "어휘 원장 파일을 찾는 글롭. 원장이 태그 목록의 진실 소스다"
+                }
+            }
+        }
+    }
+}

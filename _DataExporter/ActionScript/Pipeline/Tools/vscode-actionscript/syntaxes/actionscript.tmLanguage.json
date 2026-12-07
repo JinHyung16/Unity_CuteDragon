@@ -1,0 +1,48 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Action Script",
+    "scopeName": "source.actionscript",
+    "patterns": [
+        { "include": "#comment" },
+        { "include": "#closeTag" },
+        { "include": "#openTag" },
+        { "include": "#string" },
+        { "include": "#number" },
+        { "include": "#operator" }
+    ],
+    "repository": {
+        "comment": {
+            "match": "#.*$",
+            "name": "comment.line.number-sign.actionscript"
+        },
+        "closeTag": {
+            "match": "(\\[)(/)([a-z][a-z0-9 ]*)(\\])",
+            "captures": {
+                "1": { "name": "punctuation.definition.tag.actionscript" },
+                "2": { "name": "punctuation.definition.tag.actionscript" },
+                "3": { "name": "entity.name.tag.close.actionscript" },
+                "4": { "name": "punctuation.definition.tag.actionscript" }
+            }
+        },
+        "openTag": {
+            "match": "(\\[)([a-z][a-z0-9 ]*)(\\])",
+            "captures": {
+                "1": { "name": "punctuation.definition.tag.actionscript" },
+                "2": { "name": "entity.name.tag.actionscript" },
+                "3": { "name": "punctuation.definition.tag.actionscript" }
+            }
+        },
+        "string": {
+            "match": "'[^']*'",
+            "name": "string.quoted.single.actionscript"
+        },
+        "number": {
+            "match": "(?<![\\w.])-?\\d+(\\.\\d+)?",
+            "name": "constant.numeric.actionscript"
+        },
+        "operator": {
+            "match": "&&|\\|\\|",
+            "name": "keyword.operator.actionscript"
+        }
+    }
+}

@@ -1,0 +1,956 @@
+fileFormatVersion: 2
+guid: eee3ad6a9bf67c347a6e3e07efeabaa8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3911642416471519849
+    second: fx_flipbook_enemy_death_4x2_0
+  - first:
+      213: 1434999404404314764
+    second: fx_flipbook_enemy_death_4x2_1
+  - first:
+      213: -4522782813780253084
+    second: fx_flipbook_enemy_death_4x2_2
+  - first:
+      213: -2952504027934769618
+    second: fx_flipbook_enemy_death_4x2_3
+  - first:
+      213: 3764820043546258411
+    second: fx_flipbook_enemy_death_4x2_4
+  - first:
+      213: 8044673808788278649
+    second: fx_flipbook_enemy_death_4x2_5
+  - first:
+      213: -5890020605542653258
+    second: fx_flipbook_enemy_death_4x2_6
+  - first:
+      213: 1673696289445979349
+    second: fx_flipbook_enemy_death_4x2_7
+  - first:
+      213: 837749524117503148
+    second: fx_flipbook_enemy_death_4x2_8
+  - first:
+      213: 7666798258537723678
+    second: fx_flipbook_enemy_death_4x2_9
+  - first:
+      213: 175889234367465825
+    second: fx_flipbook_enemy_death_4x2_10
+  - first:
+      213: -7201404458795748667
+    second: fx_flipbook_enemy_death_4x2_11
+  - first:
+      213: -2537126120637216181
+    second: fx_flipbook_enemy_death_4x2_12
+  - first:
+      213: 8835569729482401586
+    second: fx_flipbook_enemy_death_4x2_13
+  - first:
+      213: -3086598535505824837
+    second: fx_flipbook_enemy_death_4x2_14
+  - first:
+      213: 8448949485933700655
+    second: fx_flipbook_enemy_death_4x2_15
+  - first:
+      213: 3862828721697090138
+    second: fx_flipbook_enemy_death_4x2_16
+  - first:
+      213: 4707405822377683581
+    second: fx_flipbook_enemy_death_4x2_17
+  - first:
+      213: 5389408144570747798
+    second: fx_flipbook_enemy_death_4x2_18
+  - first:
+      213: -1134179009631764269
+    second: fx_flipbook_enemy_death_4x2_19
+  - first:
+      213: -6864519552614649013
+    second: fx_flipbook_enemy_death_4x2_20
+  - first:
+      213: 3435297846217272013
+    second: fx_flipbook_enemy_death_4x2_21
+  - first:
+      213: 1225736304005630688
+    second: fx_flipbook_enemy_death_4x2_22
+  - first:
+      213: 6316661528356336715
+    second: fx_flipbook_enemy_death_4x2_23
+  - first:
+      213: -6447648149079019986
+    second: fx_flipbook_enemy_death_4x2_24
+  - first:
+      213: 2090326632724686346
+    second: fx_flipbook_enemy_death_4x2_25
+  - first:
+      213: -3243156437179817162
+    second: fx_flipbook_enemy_death_4x2_26
+  - first:
+      213: -8563287565647261545
+    second: fx_flipbook_enemy_death_4x2_27
+  - first:
+      213: -4798965415071873034
+    second: fx_flipbook_enemy_death_4x2_28
+  - first:
+      213: -3821437418410155812
+    second: fx_flipbook_enemy_death_4x2_29
+  - first:
+      213: -721435527153324756
+    second: fx_flipbook_enemy_death_4x2_30
+  - first:
+      213: -5905931600564891834
+    second: fx_flipbook_enemy_death_4x2_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 281
+        width: 214
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962b2229d02f84630800000000000000
+      internalID: 3911642416471519849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 293
+        width: 178
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c829a68fa542ae310800000000000000
+      internalID: 1434999404404314764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_2
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 279
+        width: 215
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466e26c5ef8db31c0800000000000000
+      internalID: -4522782813780253084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_3
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 278
+        width: 226
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2eb909ca399607d0800000000000000
+      internalID: -2952504027934769618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 29
+        width: 211
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb68daf1e35f3430800000000000000
+      internalID: 3764820043546258411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_5
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 207
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dc6b2e43c64af60800000000000000
+      internalID: 8044673808788278649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 202
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b226e64771724ea0800000000000000
+      internalID: -5890020605542653258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_7
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 195
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4215a58e92a3710800000000000000
+      internalID: 1673696289445979349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_8
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 118
+        width: 126
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacb6cbe0c840ab00800000000000000
+      internalID: 837749524117503148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 176
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1779bc4560f56a60800000000000000
+      internalID: 7666798258537723678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_10
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 152
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169c946a352e07200800000000000000
+      internalID: 175889234367465825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_11
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 178
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2b095acc87f0c90800000000000000
+      internalID: -7201404458795748667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_12
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 192
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4acd0d4c315accd0800000000000000
+      internalID: -2537126120637216181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_13
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 192
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2372ef92bdf3e9a70800000000000000
+      internalID: 8835569729482401586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_14
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 131
+        width: 110
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb33fe64cf23a25d0800000000000000
+      internalID: -3086598535505824837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 154
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f262c420bc2b04570800000000000000
+      internalID: 8448949485933700655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 156
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6ee891468b9530800000000000000
+      internalID: 3862828721697090138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_17
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 160
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a6d6097a0145140800000000000000
+      internalID: 4707405822377683581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_18
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 142
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b8cb637260bca40800000000000000
+      internalID: 5389408144570747798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_19
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 139
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0c13b23369240f0800000000000000
+      internalID: -1134179009631764269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_20
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 145
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b433ea036d35cb0a0800000000000000
+      internalID: -6864519552614649013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_21
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 125
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcae17da031acaf20800000000000000
+      internalID: 3435297846217272013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_22
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 130
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea4e8c9ca0b20110800000000000000
+      internalID: 1225736304005630688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_23
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 121
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b443e04613a49a750800000000000000
+      internalID: 6316661528356336715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_24
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 146
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ea0756b2a5586a0800000000000000
+      internalID: -6447648149079019986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_25
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 43
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06e7185ff4520d10800000000000000
+      internalID: 2090326632724686346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_26
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 43
+        width: 87
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63320e2476efdf2d0800000000000000
+      internalID: -3243156437179817162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_27
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 114
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790531c4457192980800000000000000
+      internalID: -8563287565647261545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_28
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 58
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f781498166a66db0800000000000000
+      internalID: -4798965415071873034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_29
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 58
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0e6403ae687fac0800000000000000
+      internalID: -3821437418410155812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_30
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 75
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dedabd532fcf5f0800000000000000
+      internalID: -721435527153324756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_enemy_death_4x2_31
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 71
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f4390108ae90ea0800000000000000
+      internalID: -5905931600564891834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

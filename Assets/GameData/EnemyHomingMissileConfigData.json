@@ -1,0 +1,19 @@
+[
+    {
+        "Id": 1,
+        "Name": "적 유도탄",
+        "Enabled": 0,
+        "FromWave": 3,
+        "MaxConcurrent": 3,
+        "SpawnGapMin": 6,
+        "SpawnGapMax": 11,
+        "Speed": 330,
+        "TurnRate": 2.5,
+        "HomeSeconds": 2.2,
+        "LifeSeconds": 6,
+        "Radius": 14,
+        "AimScatter": 1.1,
+        "FilePath": "Enemy/EnemyHomingMissileConfigData",
+        "FolderPath": "Enemy"
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "Id": 1,
+        "StageLevelType": "Easy",
+        "Top": "#0a1428",
+        "Bottom": "#05080f",
+        "Ring": "#7fd0ff55",
+        "FilePath": "Difficulty/DifficultyBackgroundData",
+        "FolderPath": "Difficulty"
+    },
+    {
+        "Id": 2,
+        "StageLevelType": "Hard",
+        "Top": "#231607",
+        "Bottom": "#0a0603",
+        "Ring": "#ffd75f55",
+        "FilePath": "Difficulty/DifficultyBackgroundData",
+        "FolderPath": "Difficulty"
+    },
+    {
+        "Id": 3,
+        "StageLevelType": "Hell",
+        "Top": "#250811",
+        "Bottom": "#090306",
+        "Ring": "#ff8fb055",
+        "FilePath": "Difficulty/DifficultyBackgroundData",
+        "FolderPath": "Difficulty"
+    }
+]

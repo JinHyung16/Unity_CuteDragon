@@ -1,0 +1,44 @@
+[
+    {
+        "Id": 0,
+        "Bonus": 0,
+        "SubRate": 0.5,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 1,
+        "Bonus": 0.15,
+        "SubRate": 0.6,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "Bonus": 0.35,
+        "SubRate": 0.7,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "Bonus": 0.6,
+        "SubRate": 0.8,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "Bonus": 0.9,
+        "SubRate": 0.9,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "Bonus": 1.25,
+        "SubRate": 1,
+        "FilePath": "Growth/GrowthStarData",
+        "FolderPath": "Growth"
+    }
+]

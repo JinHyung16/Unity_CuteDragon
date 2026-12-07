@@ -1,0 +1,42 @@
+[
+    {
+        "Id": 1,
+        "Slot": 0,
+        "OffsetX": 0,
+        "OffsetY": 0,
+        "FilePath": "Elpis/UltimateBabyDragonSlotData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "Slot": 1,
+        "OffsetX": -125,
+        "OffsetY": 66,
+        "FilePath": "Elpis/UltimateBabyDragonSlotData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "Slot": 2,
+        "OffsetX": 125,
+        "OffsetY": 66,
+        "FilePath": "Elpis/UltimateBabyDragonSlotData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "Slot": 3,
+        "OffsetX": -250,
+        "OffsetY": 132,
+        "FilePath": "Elpis/UltimateBabyDragonSlotData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "Slot": 4,
+        "OffsetX": 250,
+        "OffsetY": 132,
+        "FilePath": "Elpis/UltimateBabyDragonSlotData",
+        "FolderPath": "Elpis"
+    }
+]

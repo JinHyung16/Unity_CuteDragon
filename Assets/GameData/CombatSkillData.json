@@ -1,0 +1,65 @@
+[
+    {
+        "Id": 11,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Scarlett",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 12,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Sylvia",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 13,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Hazel",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 14,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Glacia",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 15,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Ginger",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 17,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Daisy",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 18,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Aurelia",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 19,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Celeste",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    },
+    {
+        "Id": 21,
+        "CombatSkillType": "ElpisUltimate",
+        "IconPath": "SkillIcon/ui_ultimate_Aster",
+        "FilePath": "Combat/CombatSkillData",
+        "FolderPath": "Combat"
+    }
+]

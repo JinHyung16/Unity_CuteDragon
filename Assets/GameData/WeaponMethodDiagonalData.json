@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Name": "대각 탄도",
+        "Count": 3,
+        "Arc": 0.7,
+        "Speed": 2160,
+        "Radius": 12,
+        "StraightDistance": 0,
+        "TurnSeconds": 0.4,
+        "FilePath": "Weapon/Method/Diagonal",
+        "FolderPath": "Weapon/Method"
+    }
+]

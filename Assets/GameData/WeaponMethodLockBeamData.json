@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 3,
+        "Name": "흡혈 덩굴",
+        "BeamCount": null,
+        "Range": null,
+        "DurationSeconds": null,
+        "Width": 16,
+        "EffectLifeSeconds": 0.06,
+        "BurnSeconds": 0,
+        "BurnDamagePerSecond": 0,
+        "BounceCount": 0,
+        "BounceSearchRange": 170,
+        "BounceDamageFraction": 0.7,
+        "BounceFalloff": 0.78,
+        "BounceWidth": 16,
+        "FilePath": "Weapon/Method/Skill/LifeDrain",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

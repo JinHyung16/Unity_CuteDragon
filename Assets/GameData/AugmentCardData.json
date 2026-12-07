@@ -1,0 +1,218 @@
+[
+    {
+        "Id": 30,
+        "Name": "공격 속도 증가",
+        "Description": "공격 속도 <color=#2DA44E>+{AttackSpeed}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_speed",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 31,
+        "Name": "치명타 증가",
+        "Description": "치명타 확률 <color=#2DA44E>+{CriticalChance}%p</color>\n치명타 피해 <color=#2DA44E>+{CriticalDamage}%</color>",
+        "IconPath": "UIIcon/ui_icon_critical_chance",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 33,
+        "Name": "최대 체력 증가",
+        "Description": "최대 체력 <color=#2DA44E>+{MaxHp}%</color>",
+        "IconPath": "UIIcon/ui_icon_health",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 34,
+        "Name": "받는 피해 감소",
+        "Description": "받는 피해 <color=#2DA44E>-{DamageReduction}%</color>",
+        "IconPath": "UIIcon/ui_icon_defense",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 14,
+        "Name": "펄스 강화",
+        "Description": "펄스 <color=#2DA44E>+{Count}</color>단계\n공격력 <color=#2DA44E>+{DamageBonus}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_extra_shot",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 21,
+        "Name": "연속 명중",
+        "Description": "펄스 {Count}번 맞히면 {Seconds}초간\n공격력 <color=#2DA44E>+{DamageBonus}%</color>, 공격 속도 <color=#2DA44E>+{AttackSpeed}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_frenzy",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 22,
+        "Name": "골드 보충",
+        "Description": "골드 +{GoldCargo}",
+        "IconPath": "AugmentIcon/ui_augment_gold_cargo",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 23,
+        "Name": "체력 보충",
+        "Description": "체력 {RepairKitFraction}% 회복",
+        "IconPath": "UIIcon/ui_icon_health",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 27,
+        "Name": "필살기 충전",
+        "Description": "필살기 게이지 {UltimateRefillFraction}% 충전",
+        "IconPath": "AugmentIcon/ui_augment_ultimate_cooldown",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 110,
+        "Name": "회복량 증가",
+        "Description": "체력 회복량 <color=#2DA44E>+{HealAmount}%</color>",
+        "IconPath": "UIIcon/ui_icon_health_recovery",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 120,
+        "Name": "유리 대포",
+        "Description": "공격력 <color=#2DA44E>+{DamageBonus}%</color>\n받는 피해 <color=#E0384C>+{DamageTaken}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_contract_berserk_blood",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 121,
+        "Name": "과속",
+        "Description": "공격 속도 <color=#2DA44E>+{AttackSpeed}%</color>\n최대 체력 <color=#E0384C>{MaxHp}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_contract_glass_scale",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 122,
+        "Name": "황금 도박",
+        "Description": "골드 획득 <color=#2DA44E>+{GoldGain}%</color>\n적 체력 <color=#E0384C>+{EnemyHp}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_contract_golden_oath",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 123,
+        "Name": "회복 코어 증가",
+        "Description": "코어 드롭 <color=#2DA44E>+{Chance}%</color>\n코어 회복량 <color=#2DA44E>+{HealAmount}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_absorb",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 124,
+        "Name": "몸집 축소",
+        "Description": "몸집 <color=#2DA44E>-{BodyScale}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_shrink",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 170,
+        "Name": "좌측 펄스 증가",
+        "Description": "좌측 펄스 <color=#2DA44E>+{Count}</color>단계",
+        "IconPath": "AugmentIcon/ui_augment_extra_shot",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 171,
+        "Name": "우측 펄스 증가",
+        "Description": "우측 펄스 <color=#2DA44E>+{Count}</color>단계",
+        "IconPath": "AugmentIcon/ui_augment_extra_shot",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 172,
+        "Name": "좌측 공격력 증가",
+        "Description": "좌측 공격력 <color=#2DA44E>+{DamageBonus}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_power",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 173,
+        "Name": "우측 공격력 증가",
+        "Description": "우측 공격력 <color=#2DA44E>+{DamageBonus}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_power",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 174,
+        "Name": "서브 공격력 증가",
+        "Description": "서브 둘 공격력 <color=#2DA44E>+{DamageBonus}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_power",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 175,
+        "Name": "서브 공격 속도 증가",
+        "Description": "서브 공격 속도 <color=#2DA44E>+{AttackSpeed}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_speed",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 176,
+        "Name": "서브 보호막",
+        "Description": "피격 한 번 막음\n재충전 <color=#2DA44E>{RechargeSeconds}초</color>",
+        "IconPath": "UIIcon/ui_icon_defense",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 177,
+        "Name": "서브 범위 증가",
+        "Description": "서브 범위 <color=#2DA44E>+{AreaScale}%</color>\n지속 시간 <color=#2DA44E>+{LifeScale}%</color>",
+        "IconPath": "AugmentIcon/ui_augment_extra_shot",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    },
+    {
+        "Id": 178,
+        "Name": "서브 속성 보너스",
+        "Description": "속성이 모두 다르면\n셋 공격력 <color=#2DA44E>+{DamageBonus}%</color>",
+        "IconPath": "UIIcon/ui_icon_attack_power",
+        "ElpisId": null,
+        "FilePath": "Augment/AugmentCardData",
+        "FolderPath": "Augment"
+    }
+]

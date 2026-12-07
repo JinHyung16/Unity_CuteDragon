@@ -1,0 +1,92 @@
+[
+    {
+        "Id": 1,
+        "ElpisId": 1,
+        "SkillId": 4,
+        "Name": "불주먹 건틀릿",
+        "Story": "불의를 보면 먼저 나가는 주먹에 용의 불씨가 깃들었다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_gauntlet",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "ElpisId": 4,
+        "SkillId": 2,
+        "Name": "서리 등불",
+        "Story": "서리 속에 잠든 작은 영혼들을 지켜 온 등불이다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_frost_lantern",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "ElpisId": 9,
+        "SkillId": 7,
+        "Name": "해일 방패",
+        "Story": "바다를 한 번 막아 세운 적이 있다고, 아마도요",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_tide_shield",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "ElpisId": 7,
+        "SkillId": 5,
+        "Name": "낙뢰 망치",
+        "Story": "내리치면 하늘이 대답한다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_thunder_hammer",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 6,
+        "ElpisId": 5,
+        "SkillId": 6,
+        "Name": "번개 사탕 주머니",
+        "Story": "주머니 속 사탕이 번개를 머금고 튕겨 나간다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_lightning_candy",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "ElpisId": 2,
+        "SkillId": 11,
+        "Name": "가시덩굴 채찍",
+        "Story": "채찍을 휘두르면 꽃잎이 소용돌이친다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_thorn_whip",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 8,
+        "ElpisId": 11,
+        "SkillId": 13,
+        "Name": "꽃잎 양산",
+        "Story": "양산 끝에서 덩굴이 뻗어 적의 기운을 빨아들인다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_petal_parasol",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 10,
+        "ElpisId": 8,
+        "SkillId": 17,
+        "Name": "금화 주머니",
+        "Story": "명가의 아가씨는 금화도 우아하게 던진다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_gold_pouch",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 12,
+        "ElpisId": 3,
+        "SkillId": 19,
+        "Name": "바위 도장",
+        "Story": "이 도장이 찍히면 반려는 없다",
+        "IconPath": "ExclusiveWeaponIcon/ui_weapon_rock_stamp",
+        "FilePath": "Elpis/ExclusiveWeaponData",
+        "FolderPath": "Elpis"
+    }
+]

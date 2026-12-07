@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "Gold": 300,
+        "Shard": 1,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 2,
+        "Gold": 800,
+        "Shard": 2,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 3,
+        "Gold": 1500,
+        "Shard": 3,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 4,
+        "Gold": 2400,
+        "Shard": 4,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 5,
+        "Gold": 3500,
+        "Shard": 5,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 6,
+        "Gold": 4800,
+        "Shard": 6,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 7,
+        "Gold": 6300,
+        "Shard": 7,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 8,
+        "Gold": 8000,
+        "Shard": 8,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 9,
+        "Gold": 10000,
+        "Shard": 9,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    },
+    {
+        "Id": 10,
+        "Gold": 0,
+        "Shard": 0,
+        "FilePath": "Skill/SkillLevelData",
+        "FolderPath": "Skill"
+    }
+]

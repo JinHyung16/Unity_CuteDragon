@@ -1,0 +1,12 @@
+[
+    {
+        "Id": 1,
+        "Name": "분신",
+        "SideGap": 100,
+        "OffsetY": 40,
+        "FollowRate": 14,
+        "BreakSpreadScale": 1.5,
+        "FilePath": "Weapon/Method/Skill/ShadowClone",
+        "FolderPath": "Weapon/Method/Skill"
+    }
+]

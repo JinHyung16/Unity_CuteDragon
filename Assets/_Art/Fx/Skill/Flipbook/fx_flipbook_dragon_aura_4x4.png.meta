@@ -1,0 +1,2056 @@
+fileFormatVersion: 2
+guid: 9832ca5fd25f0a045bcad5f9ef683acf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6923390034203293332
+    second: fx_flipbook_dragon_aura_4x4_0
+  - first:
+      213: 3659451486307234421
+    second: fx_flipbook_dragon_aura_4x4_1
+  - first:
+      213: 8770067607400997174
+    second: fx_flipbook_dragon_aura_4x4_2
+  - first:
+      213: 7893644314407524334
+    second: fx_flipbook_dragon_aura_4x4_3
+  - first:
+      213: -677078234209489615
+    second: fx_flipbook_dragon_aura_4x4_4
+  - first:
+      213: 9033494098637543081
+    second: fx_flipbook_dragon_aura_4x4_5
+  - first:
+      213: -8061687518396635345
+    second: fx_flipbook_dragon_aura_4x4_6
+  - first:
+      213: -1332643696733028085
+    second: fx_flipbook_dragon_aura_4x4_7
+  - first:
+      213: 868252418955493548
+    second: fx_flipbook_dragon_aura_4x4_8
+  - first:
+      213: 6075375775253073244
+    second: fx_flipbook_dragon_aura_4x4_9
+  - first:
+      213: 1791377858229091268
+    second: fx_flipbook_dragon_aura_4x4_10
+  - first:
+      213: 7364999508374755690
+    second: fx_flipbook_dragon_aura_4x4_11
+  - first:
+      213: 778083969381274461
+    second: fx_flipbook_dragon_aura_4x4_12
+  - first:
+      213: 3527922958247584218
+    second: fx_flipbook_dragon_aura_4x4_13
+  - first:
+      213: 828674613489884330
+    second: fx_flipbook_dragon_aura_4x4_14
+  - first:
+      213: 7048396030172498554
+    second: fx_flipbook_dragon_aura_4x4_15
+  - first:
+      213: -2346203224809515940
+    second: fx_flipbook_dragon_aura_4x4_16
+  - first:
+      213: -3558667157604569717
+    second: fx_flipbook_dragon_aura_4x4_17
+  - first:
+      213: -6572092536589475904
+    second: fx_flipbook_dragon_aura_4x4_18
+  - first:
+      213: -4424077563654338023
+    second: fx_flipbook_dragon_aura_4x4_19
+  - first:
+      213: 3630732605228110196
+    second: fx_flipbook_dragon_aura_4x4_20
+  - first:
+      213: -3122141603858891126
+    second: fx_flipbook_dragon_aura_4x4_21
+  - first:
+      213: -5621719467675467750
+    second: fx_flipbook_dragon_aura_4x4_22
+  - first:
+      213: -3293801487989899587
+    second: fx_flipbook_dragon_aura_4x4_23
+  - first:
+      213: -7223728653514185357
+    second: fx_flipbook_dragon_aura_4x4_24
+  - first:
+      213: -5759900647353953997
+    second: fx_flipbook_dragon_aura_4x4_25
+  - first:
+      213: -7860597879670095910
+    second: fx_flipbook_dragon_aura_4x4_26
+  - first:
+      213: -9129812323358752405
+    second: fx_flipbook_dragon_aura_4x4_27
+  - first:
+      213: -6471372682743930984
+    second: fx_flipbook_dragon_aura_4x4_28
+  - first:
+      213: 3663075771925352026
+    second: fx_flipbook_dragon_aura_4x4_29
+  - first:
+      213: 7993269596094296018
+    second: fx_flipbook_dragon_aura_4x4_30
+  - first:
+      213: -9095989346109568819
+    second: fx_flipbook_dragon_aura_4x4_31
+  - first:
+      213: -2048478648239867235
+    second: fx_flipbook_dragon_aura_4x4_32
+  - first:
+      213: 3374730751268487205
+    second: fx_flipbook_dragon_aura_4x4_33
+  - first:
+      213: 1027309865059370523
+    second: fx_flipbook_dragon_aura_4x4_34
+  - first:
+      213: -2473732009058656040
+    second: fx_flipbook_dragon_aura_4x4_35
+  - first:
+      213: 2615058034605999410
+    second: fx_flipbook_dragon_aura_4x4_36
+  - first:
+      213: 2784903396311119566
+    second: fx_flipbook_dragon_aura_4x4_37
+  - first:
+      213: 4648540980020902922
+    second: fx_flipbook_dragon_aura_4x4_38
+  - first:
+      213: 1116690009965887930
+    second: fx_flipbook_dragon_aura_4x4_39
+  - first:
+      213: 9099060374545351333
+    second: fx_flipbook_dragon_aura_4x4_40
+  - first:
+      213: 8930275294593093413
+    second: fx_flipbook_dragon_aura_4x4_41
+  - first:
+      213: -7738839506020449455
+    second: fx_flipbook_dragon_aura_4x4_42
+  - first:
+      213: -73002687449674564
+    second: fx_flipbook_dragon_aura_4x4_43
+  - first:
+      213: 5079890272178526168
+    second: fx_flipbook_dragon_aura_4x4_44
+  - first:
+      213: -7470635964908274599
+    second: fx_flipbook_dragon_aura_4x4_45
+  - first:
+      213: -2238629067971909282
+    second: fx_flipbook_dragon_aura_4x4_46
+  - first:
+      213: -7965246335950913077
+    second: fx_flipbook_dragon_aura_4x4_47
+  - first:
+      213: -5297372519928937654
+    second: fx_flipbook_dragon_aura_4x4_48
+  - first:
+      213: -2770739284090145049
+    second: fx_flipbook_dragon_aura_4x4_49
+  - first:
+      213: 4015336626101616517
+    second: fx_flipbook_dragon_aura_4x4_50
+  - first:
+      213: -3522577677827647148
+    second: fx_flipbook_dragon_aura_4x4_51
+  - first:
+      213: 7757154007915065483
+    second: fx_flipbook_dragon_aura_4x4_52
+  - first:
+      213: 1373140073101427669
+    second: fx_flipbook_dragon_aura_4x4_53
+  - first:
+      213: -241814086639641563
+    second: fx_flipbook_dragon_aura_4x4_54
+  - first:
+      213: 4806650737866313561
+    second: fx_flipbook_dragon_aura_4x4_55
+  - first:
+      213: -7365048639203631622
+    second: fx_flipbook_dragon_aura_4x4_56
+  - first:
+      213: 5598056036231817004
+    second: fx_flipbook_dragon_aura_4x4_57
+  - first:
+      213: 1564642389031412556
+    second: fx_flipbook_dragon_aura_4x4_58
+  - first:
+      213: -8940298504041945494
+    second: fx_flipbook_dragon_aura_4x4_59
+  - first:
+      213: 4289308208939004646
+    second: fx_flipbook_dragon_aura_4x4_60
+  - first:
+      213: 7638970720463669430
+    second: fx_flipbook_dragon_aura_4x4_61
+  - first:
+      213: 9157288692846294565
+    second: fx_flipbook_dragon_aura_4x4_62
+  - first:
+      213: 999461063793817048
+    second: fx_flipbook_dragon_aura_4x4_63
+  - first:
+      213: 455842746388212398
+    second: fx_flipbook_dragon_aura_4x4_64
+  - first:
+      213: -6755304307587054007
+    second: fx_flipbook_dragon_aura_4x4_65
+  - first:
+      213: 6375354140322593218
+    second: fx_flipbook_dragon_aura_4x4_66
+  - first:
+      213: -4868814850235330381
+    second: fx_flipbook_dragon_aura_4x4_67
+  - first:
+      213: -8811895820597328158
+    second: fx_flipbook_dragon_aura_4x4_68
+  - first:
+      213: 2395274200555079829
+    second: fx_flipbook_dragon_aura_4x4_69
+  - first:
+      213: -4721309223090152490
+    second: fx_flipbook_dragon_aura_4x4_70
+  - first:
+      213: -14766085737059401
+    second: fx_flipbook_dragon_aura_4x4_71
+  - first:
+      213: 2117933674720313027
+    second: fx_flipbook_dragon_aura_4x4_72
+  - first:
+      213: -4222372835064561939
+    second: fx_flipbook_dragon_aura_4x4_73
+  - first:
+      213: -4596676098496787113
+    second: fx_flipbook_dragon_aura_4x4_74
+  - first:
+      213: -5320557380094563256
+    second: fx_flipbook_dragon_aura_4x4_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 918
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496ba2eed82d41060800000000000000
+      internalID: 6923390034203293332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 941
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5723e1afcbbf8c230800000000000000
+      internalID: 3659451486307234421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 943
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631eb4be50a85b970800000000000000
+      internalID: 8770067607400997174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 955
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7da8f7eabdb8d60800000000000000
+      internalID: 7893644314407524334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 951
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d6bcceee88a96f0800000000000000
+      internalID: -677078234209489615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 953
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6d0ed650b6d5d70800000000000000
+      internalID: 9033494098637543081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 782
+        width: 228
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27a4c72ae12f1090800000000000000
+      internalID: -8061687518396635345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 977
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0180145e9f718de0800000000000000
+      internalID: -1332643696733028085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 989
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0473f89f6ac0c00800000000000000
+      internalID: 868252418955493548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 977
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d09f03412105450800000000000000
+      internalID: 6075375775253073244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 782
+        width: 228
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbbe32cba04cd810800000000000000
+      internalID: 1791377858229091268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 985
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a699a9b080cb53660800000000000000
+      internalID: 7364999508374755690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 983
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5395686f3f4cca00800000000000000
+      internalID: 778083969381274461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 978
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ea412d33b5f030800000000000000
+      internalID: 3527922958247584218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 924
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacd273ab2b008b00800000000000000
+      internalID: 828674613489884330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 957
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a84be68dee0d160800000000000000
+      internalID: 7048396030172498554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 955
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c545a56099c907fd0800000000000000
+      internalID: -2346203224809515940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 965
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d612523131d9ec0800000000000000
+      internalID: -3558667157604569717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 961
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf969d88ac3bc4a0800000000000000
+      internalID: -6572092536589475904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 961
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a8b9745e48a92c0800000000000000
+      internalID: -4424077563654338023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471dc096114f26230800000000000000
+      internalID: 3630732605228110196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 910
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb58bc0cceba4d0800000000000000
+      internalID: -3122141603858891126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_22
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 950
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a104e46ede3abf1b0800000000000000
+      internalID: -5621719467675467750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_23
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 957
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe75bb7ff01a42d0800000000000000
+      internalID: -3293801487989899587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 782
+        width: 212
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375e975001920cb90800000000000000
+      internalID: -7223728653514185357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_25
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 940
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331dce4e0e8b010b0800000000000000
+      internalID: -5759900647353953997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 941
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf331c20eb89e290800000000000000
+      internalID: -7860597879670095910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_27
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 930
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61c73050146c4180800000000000000
+      internalID: -9129812323358752405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 782
+        width: 215
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f91e3f4d01136a0800000000000000
+      internalID: -6471372682743930984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_29
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 942
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e43fab10cd5d230800000000000000
+      internalID: 3663075771925352026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_30
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 935
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df6125f85ccdee60800000000000000
+      internalID: 7993269596094296018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_31
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 924
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8c660e1ed84c180800000000000000
+      internalID: -9095989346109568819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_32
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 918
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ab0b1d5875293e0800000000000000
+      internalID: -2048478648239867235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_33
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 918
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52002f9fcb375de20800000000000000
+      internalID: 3374730751268487205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 920
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b164e1d11ecb14e00800000000000000
+      internalID: 1027309865059370523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_35
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 877
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0ab8a18d98badd0800000000000000
+      internalID: -2473732009058656040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 882
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235c8b36d6d8a4420800000000000000
+      internalID: 2615058034605999410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_37
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 906
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec637e642e6f5a620800000000000000
+      internalID: 2784903396311119566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_38
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 890
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cfdfd646fe28040800000000000000
+      internalID: 4648540980020902922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_39
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 854
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab18e38c5a74f7f00800000000000000
+      internalID: 1116690009965887930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_40
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 846
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2cb96a33b564e70800000000000000
+      internalID: 9099060374545351333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_41
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 858
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f0ba8d016beeb70800000000000000
+      internalID: 8930275294593093413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_42
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 823
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15344eda87e1a9490800000000000000
+      internalID: -7738839506020449455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_43
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 833
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcc9ea4174acfef0800000000000000
+      internalID: -73002687449674564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_44
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 782
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7d923c9456f7640800000000000000
+      internalID: 5079890272178526168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_45
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 808
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c7269cb28f25890800000000000000
+      internalID: -7470635964908274599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_46
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 804
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59aba339bacee0e0800000000000000
+      internalID: -2238629067971909282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_47
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 808
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc10a2db8a2c57190800000000000000
+      internalID: -7965246335950913077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_48
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 782
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4348b282c3fb76b0800000000000000
+      internalID: -5297372519928937654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_49
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 796
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e636961d4b5c89d0800000000000000
+      internalID: -2770739284090145049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_50
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 791
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ff664236759b730800000000000000
+      internalID: 4015336626101616517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_51
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 782
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459dc53f34a4d1fc0800000000000000
+      internalID: -3522577677827647148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_52
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 782
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8076c59872f6ab60800000000000000
+      internalID: 7757154007915065483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_53
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 782
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3801c0f9f5e0310800000000000000
+      internalID: 1373140073101427669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_54
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 782
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c98209e57e4acf0800000000000000
+      internalID: -241814086639641563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_55
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 526
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f04ed1167a4b240800000000000000
+      internalID: 4806650737866313561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_56
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 526
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd1bcac8471ac990800000000000000
+      internalID: -7365048639203631622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_57
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 526
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2724502e4a40bd40800000000000000
+      internalID: 5598056036231817004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_58
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 526
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c436cb686f9b6b510800000000000000
+      internalID: 1564642389031412556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_59
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 270
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66af98d0edade380800000000000000
+      internalID: -8940298504041945494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_60
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 270
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2f9fd171fa68b30800000000000000
+      internalID: 4289308208939004646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_61
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 270
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8c8d2b563130a60800000000000000
+      internalID: 7638970720463669430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_62
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 270
+        width: 227
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526fdca7c89351f70800000000000000
+      internalID: 9157288692846294565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_63
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 437
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5b34aca8ccedd00800000000000000
+      internalID: 999461063793817048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_64
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 14
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa68eb009a735600800000000000000
+      internalID: 455842746388212398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_65
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 193
+        width: 14
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9468b9cf5865042a0800000000000000
+      internalID: -6755304307587054007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_66
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 14
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c97e3300dec97850800000000000000
+      internalID: 6375354140322593218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_67
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 196
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0939690be7e6cb0800000000000000
+      internalID: -4868814850235330381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_68
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 214
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e60c87407bd5b580800000000000000
+      internalID: -8811895820597328158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_69
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 14
+        width: 228
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5984eb7d139bd3120800000000000000
+      internalID: 2395274200555079829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_70
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 215
+        width: 119
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db9fe2b64a8a7eb0800000000000000
+      internalID: -4721309223090152490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_71
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 205
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb6be0c25a8bcff0800000000000000
+      internalID: -14766085737059401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_72
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 14
+        width: 228
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ceba83b479646d10800000000000000
+      internalID: 2117933674720313027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_73
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 141
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeb7b0174e1765c0800000000000000
+      internalID: -4222372835064561939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_74
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 14
+        width: 99
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d029151735530c0800000000000000
+      internalID: -4596676098496787113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_dragon_aura_4x4_75
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 17
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c616890459926b0800000000000000
+      internalID: -5320557380094563256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

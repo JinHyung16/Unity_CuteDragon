@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "PipsType": "CharacterPip",
+        "OnPath": "UIIcon/ui_character_pip_on",
+        "OffPath": "UIIcon/ui_character_pip_off",
+        "GrownPath": "UIIcon/ui_character_pip_full",
+        "FilePath": "Common/PipsData",
+        "FolderPath": "Common"
+    },
+    {
+        "Id": 2,
+        "PipsType": "BreakthroughPip",
+        "OnPath": "UIIcon/ui_breakthrough_pip_on",
+        "OffPath": "UIIcon/ui_breakthrough_pip_off",
+        "GrownPath": "UIIcon/ui_frame_rainbow",
+        "FilePath": "Common/PipsData",
+        "FolderPath": "Common"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "Id": 1,
+        "Name": "엘피스 기본 능력치",
+        "BaseFirepower": 1,
+        "DamagePerFirepower": 50,
+        "BaseShotsPerSecond": 5,
+        "BaseAttackSpeed": 0,
+        "BaseMaxHp": 100,
+        "BaseCriticalChance": 0.05,
+        "BaseCriticalDamage": 1.5,
+        "BaseHealAmount": 1,
+        "FilePath": "Elpis/ElpisStatConfigData",
+        "FolderPath": "Elpis"
+    }
+]

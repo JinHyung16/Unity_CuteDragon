@@ -1,0 +1,26 @@
+[
+    {
+        "Id": 2,
+        "ShopCategoryType": "Gacha",
+        "Order": 1,
+        "Name": "뽑기",
+        "FilePath": "Shop/ShopCategoryData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 1,
+        "ShopCategoryType": "CurrencyPack",
+        "Order": 3,
+        "Name": "재화",
+        "FilePath": "Shop/ShopCategoryData",
+        "FolderPath": "Shop"
+    },
+    {
+        "Id": 3,
+        "ShopCategoryType": "Package",
+        "Order": 2,
+        "Name": "패키지",
+        "FilePath": "Shop/ShopCategoryData",
+        "FolderPath": "Shop"
+    }
+]

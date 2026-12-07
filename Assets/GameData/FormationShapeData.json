@@ -1,0 +1,137 @@
+[
+    {
+        "Id": 1,
+        "ShapeType": "Block",
+        "Name": "판",
+        "MinWidth": 2,
+        "MinHeight": 1,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 2,
+        "ShapeType": "Wedge",
+        "Name": "쐐기",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 3,
+        "ShapeType": "InvertedWedge",
+        "Name": "역쐐기",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "ShapeType": "Checker",
+        "Name": "어긋줄",
+        "MinWidth": 4,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 5,
+        "ShapeType": "Gate",
+        "Name": "문",
+        "MinWidth": 6,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 6,
+        "ShapeType": "Hollow",
+        "Name": "상자",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 7,
+        "ShapeType": "Stairs",
+        "Name": "계단",
+        "MinWidth": 4,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 8,
+        "ShapeType": "Diamond",
+        "Name": "마름모",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 9,
+        "ShapeType": "Columns",
+        "Name": "기둥",
+        "MinWidth": 6,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 10,
+        "ShapeType": "Split",
+        "Name": "갈라진 판",
+        "MinWidth": 6,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 11,
+        "ShapeType": "VShape",
+        "Name": "V자",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 12,
+        "ShapeType": "Ring",
+        "Name": "고리",
+        "MinWidth": 5,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 13,
+        "ShapeType": "Arrow",
+        "Name": "화살",
+        "MinWidth": 3,
+        "MinHeight": 3,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 14,
+        "ShapeType": "ZigZag",
+        "Name": "지그재그",
+        "MinWidth": 4,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    },
+    {
+        "Id": 15,
+        "ShapeType": "Scatter",
+        "Name": "흩뿌림",
+        "MinWidth": 4,
+        "MinHeight": 2,
+        "FilePath": "Stage/FormationShapeData",
+        "FolderPath": "Stage"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "Id": 1,
+        "Name": "빠른 정화",
+        "IdleGoldRatio": 0.15,
+        "IdleCapSeconds": 28800,
+        "AccrueSaveInterval": 5,
+        "SupplyNoticeSeconds": 1800,
+        "IdleTicketPerHour": 0.25,
+        "IdleCorePerHour": 0.5,
+        "IdleCoreUncommonChance": 0.2,
+        "QuickSweepSeconds": 7200,
+        "QuickSweepAdPerDay": 2,
+        "QuickSweepWingPerDay": 3,
+        "QuickSweepWingCost": 15,
+        "IdleAdMultiplier": 2,
+        "FilePath": "Lobby/IdleRewardConfigData",
+        "FolderPath": "Lobby"
+    }
+]

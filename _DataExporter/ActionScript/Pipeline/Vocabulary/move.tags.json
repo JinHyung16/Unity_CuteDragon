@@ -1,0 +1,232 @@
+{
+    "category": "move",
+    "note": "이동식 항. 계통 중립이다 — 무기 탄도 적 편대도 같은 수학을 쓴다. 공식은 항마다 자기 클래스가 갖고(TagCategory/Move) 평가기는 순서대로 부르기만 한다.",
+    "rules": {
+        "exclusive": ["linear", "spiral", "orbit"],
+        "exclusiveMessage": "전진을 정하는 항은 하나만 쓴다",
+        "requiresLinear": ["turn", "waypoint", "homing"],
+        "requiresLinearMessage": "linear 를 굽히는 항이라 spiral · orbit 과 같이 못 쓴다",
+        "noDuplicate": true
+    },
+    "tags": [
+        {
+            "name": "move",
+            "kind": "block",
+            "in": ["fire", "@body"],
+            "emitDefaults": true,
+            "summary": "어떻게 나아가나. 항을 여러 줄 겹쳐 쓴다",
+            "args": []
+        },
+        {
+            "name": "linear",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Linear",
+            "emitDefaults": true,
+            "summary": "등속 + 등가속. 가속이 음수면 감속하다 되돌아온다 (반환점 = 속도/가속)",
+            "args": [
+                { "name": "speed", "field": "Speed", "type": "float", "unit": "px/s", "required": true, "hint": "느린 300 · 보통 1000~1500 · 빠른 2300" },
+                { "name": "acceleration", "field": "Acceleration", "type": "float", "unit": "px/s2", "default": 0 }
+            ]
+        },
+        {
+            "name": "turn",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Turn",
+            "emitDefaults": true,
+            "summary": "정속 선회. 선회 반경 = 속도/각속도. 음수면 반대로 돈다",
+            "args": [
+                { "name": "angularSpeed", "field": "TurnOmega", "type": "float", "unit": "deg/s", "required": true }
+            ]
+        },
+        {
+            "name": "spiral",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Spiral",
+            "emitDefaults": true,
+            "summary": "나선. 팔 간격 = 2파이 x 반경속도 / 각속도",
+            "args": [
+                { "name": "radialSpeed", "field": "SpiralRadialSpeed", "type": "float", "unit": "px/s", "required": true },
+                { "name": "angularSpeed", "field": "SpiralAngularSpeed", "type": "float", "unit": "deg/s", "required": true }
+            ]
+        },
+        {
+            "name": "orbit",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Orbit",
+            "emitDefaults": true,
+            "summary": "공전. 중심은 시작 시점 자리고 함선을 따라가지 않는다",
+            "args": [
+                { "name": "radius", "field": "OrbitRadius", "type": "float", "unit": "px", "required": true },
+                { "name": "angularSpeed", "field": "OrbitAngularSpeed", "type": "float", "unit": "deg/s", "required": true },
+                { "name": "radiusY", "field": "OrbitRadiusY", "type": "float", "unit": "px", "default": 0, "hint": "주면 타원이 된다 (0 이면 원)" }
+            ]
+        },
+        {
+            "name": "waypoint",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Waypoint",
+            "emitDefaults": true,
+            "summary": "얼마쯤 가다가 꺾는다. 꺾임 지점 = 속도 x 시각. 이음 구간은 원호다",
+            "args": [
+                { "name": "at", "field": "WaypointAtSeconds", "type": "int", "unit": "ms", "required": true },
+                { "name": "turnAngle", "field": "WaypointTurnAngle", "type": "float", "unit": "deg", "required": true },
+                { "name": "blend", "field": "WaypointBlendSeconds", "type": "int", "unit": "ms", "default": 0 }
+            ]
+        },
+        {
+            "name": "path",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Path",
+            "emitDefaults": true,
+            "summary": "그려 둔 경로를 따라간다. 여러 마리가 시차로 같은 경로를 돌면 군무가 된다",
+            "args": [
+                { "name": "path", "field": "PathId", "type": "code", "required": true, "hint": "MovePathData 의 Code — DoubleLoop · Snake · Sweep · Wedge · Rain · Solo · Peel", "idTable": "MovePathData" },
+                { "name": "speed", "field": "PathSpeed", "type": "float", "unit": "px/s", "required": true, "hint": "경로를 달리는 속도" },
+                { "name": "mirror", "field": "PathMirror", "type": "float", "default": 1, "hint": "-1 이면 좌우를 뒤집는다" }
+            ]
+        },
+        {
+            "name": "homing",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Homing",
+            "emitDefaults": true,
+            "summary": "유도. 초당 그만큼까지 적 쪽으로 튼다. 이 항이 붙은 탄에는 궤적 미리보기가 안 걸린다",
+            "args": [
+                { "name": "turnRate", "field": "HomingTurnRate", "type": "float", "unit": "deg/s", "required": true },
+                { "name": "lead", "field": "HomingLeadSeconds", "type": "int", "unit": "ms", "default": 0, "hint": "적 이동을 앞질러 겨누는 양" },
+                { "name": "range", "field": "HomingRange", "type": "float", "unit": "px", "default": 0, "hint": "0 이면 제한 없음" }
+            ]
+        },
+        {
+            "name": "sine",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Sine",
+            "emitDefaults": true,
+            "summary": "횡 사인. 파장 = 2파이 x 속도 / 잦기",
+            "args": [
+                { "name": "amplitude", "field": "SineAmplitude", "type": "float", "unit": "px", "required": true },
+                { "name": "frequency", "field": "SineFrequency", "type": "float", "unit": "deg/s", "required": true },
+                { "name": "phase", "field": "SinePhase", "type": "float", "unit": "deg", "default": 0 }
+            ]
+        },
+        {
+            "name": "spring",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Spring",
+            "emitDefaults": true,
+            "summary": "조화 진동. 마디 간격 = 파이 x 속도 / omega. 이 항이 있으면 퍼짐이 방향이 아니라 초기 횡속도가 된다",
+            "args": [
+                { "name": "omega", "field": "SpringOmega", "type": "float", "unit": "deg/s", "required": true },
+                { "name": "lateralSpeed", "field": "SpringLateralSpeed", "type": "float", "unit": "px/s", "default": 0 }
+            ]
+        },
+        {
+            "name": "gravity",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Gravity",
+            "emitDefaults": true,
+            "summary": "세계 아래로 당긴다. 정점 = 속도/중력",
+            "args": [
+                { "name": "gravity", "field": "Gravity", "type": "float", "unit": "px/s2", "required": true }
+            ]
+        },
+        {
+            "name": "noise",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Noise",
+            "emitDefaults": true,
+            "summary": "주기 없는 흔들림. 반복 무늬가 안 생기고 개체마다 궤적이 갈린다",
+            "args": [
+                { "name": "amplitude", "field": "NoiseAmplitude", "type": "float", "unit": "px", "required": true },
+                { "name": "frequency", "field": "NoiseFrequency", "type": "float", "required": true },
+                { "name": "octaves", "field": "NoiseOctaves", "type": "int", "default": 1, "hint": "1~4" },
+                { "name": "persistence", "field": "NoisePersistence", "type": "float", "default": 0.5, "hint": "0~1" }
+            ]
+        },
+        {
+            "name": "spin",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Spin",
+            "emitDefaults": true,
+            "summary": "자전. 판정이 원에서 회전 캡슐로 바뀐다",
+            "args": [
+                { "name": "angularSpeed", "field": "SpinAngularSpeed", "type": "float", "unit": "deg/s", "required": true },
+                { "name": "halfLength", "field": "SpinHalfLength", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "envelope",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Envelope",
+            "emitDefaults": true,
+            "summary": "흔들림이 자랐다 잦아드는 포락. 흔들림 몫에만 걸린다 — 진행에는 안 걸린다",
+            "args": [
+                { "name": "grow", "field": "EnvelopeGrowSeconds", "type": "int", "unit": "ms", "default": 0 },
+                { "name": "growPower", "field": "EnvelopeGrowPower", "type": "float", "default": 1 },
+                { "name": "decayRate", "field": "EnvelopeDecayRate", "type": "float", "default": 0 }
+            ]
+        },
+        {
+            "name": "scale",
+            "kind": "line",
+            "in": ["move", "then"],
+            "csharp": "Scale",
+            "emitDefaults": true,
+            "summary": "크기 성장. 판정 반경도 같이 자란다",
+            "args": [
+                { "name": "growPerSecond", "field": "ScaleGrowPerSecond", "type": "float", "required": true },
+                { "name": "maxMultiplier", "field": "ScaleMaxMultiplier", "type": "float", "default": 0, "hint": "0 이면 제한 없음" }
+            ]
+        },
+        {
+            "name": "stage",
+            "kind": "block",
+            "in": ["move"],
+            "csharp": "Stage",
+            "summary": "어느 지점까지 가다가 다음 단으로 갈아탄다. at 이나 at distance 중 하나만 준다",
+            "emitFields": [
+                { "child": "at", "field": "StageAtSeconds", "default": 0 },
+                { "child": "at distance", "field": "StageAtDistance", "default": 0 }
+            ],
+            "args": []
+        },
+        {
+            "name": "at distance",
+            "kind": "line",
+            "in": ["stage"],
+            "summary": "그 거리를 가면 갈아탄다",
+            "args": [
+                { "name": "distance", "type": "float", "unit": "px", "required": true }
+            ]
+        },
+        {
+            "name": "then",
+            "kind": "block",
+            "in": ["stage"],
+            "summary": "갈아탈 다음 단의 항들",
+            "args": []
+        },
+        {
+            "name": "keep heading",
+            "kind": "line",
+            "in": ["stage"],
+            "summary": "갈아타는 순간의 진행 방향을 새 기준각으로 쓴다. 기본은 참이다",
+            "args": [
+                { "name": "keep", "type": "bool", "required": true }
+            ]
+        }
+    ]
+}

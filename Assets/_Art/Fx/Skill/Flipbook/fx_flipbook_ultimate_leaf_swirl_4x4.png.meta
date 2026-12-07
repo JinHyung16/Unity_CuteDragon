@@ -1,0 +1,906 @@
+fileFormatVersion: 2
+guid: ff05642eda08f964b9ebfe0aa8952d2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4128968396183790158
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_0
+  - first:
+      213: -2211254148817020455
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_1
+  - first:
+      213: -5483478668107511229
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_2
+  - first:
+      213: 8248549487494337933
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_3
+  - first:
+      213: 3307033425994602823
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_4
+  - first:
+      213: -5351774985998501652
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_5
+  - first:
+      213: -4653084954088533703
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_6
+  - first:
+      213: -386980582258355306
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_7
+  - first:
+      213: 1379632303681824238
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_8
+  - first:
+      213: 8904825117980953896
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_9
+  - first:
+      213: 6973263760226112732
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_10
+  - first:
+      213: 1141963438548808895
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_11
+  - first:
+      213: -4155272301129561788
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_12
+  - first:
+      213: -6170167949918378245
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_13
+  - first:
+      213: -2810095400269485335
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_14
+  - first:
+      213: 2316092848577325393
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_15
+  - first:
+      213: 1374716751211403699
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_16
+  - first:
+      213: 4417935397377839220
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_17
+  - first:
+      213: -6215556166046569499
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_18
+  - first:
+      213: -6198598251077549448
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_19
+  - first:
+      213: -9077440106707052862
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_20
+  - first:
+      213: 1127830059007391638
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_21
+  - first:
+      213: 7493381640692114960
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_22
+  - first:
+      213: 8000045796257995934
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_23
+  - first:
+      213: -4467489600568089109
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_24
+  - first:
+      213: -1833600136678903318
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_25
+  - first:
+      213: -9151248432409702644
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_26
+  - first:
+      213: -369936297350565918
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_27
+  - first:
+      213: 8898167689852093633
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_28
+  - first:
+      213: 2020531781468881236
+    second: fx_flipbook_ultimate_leaf_swirl_4x4_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 393
+        width: 55
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42695f41ea0d4930800000000000000
+      internalID: 4128968396183790158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 393
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d917af311c0051e0800000000000000
+      internalID: -2211254148817020455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 393
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a050e3435c6e3b0800000000000000
+      internalID: -5483478668107511229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 428
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8594526e0cb87270800000000000000
+      internalID: 8248549487494337933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 393
+        width: 89
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74950c82161f4ed20800000000000000
+      internalID: 3307033425994602823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 265
+        width: 85
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8fcb1510daab5b0800000000000000
+      internalID: -5351774985998501652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 265
+        width: 91
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93196d923ebec6fb0800000000000000
+      internalID: -4653084954088533703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 265
+        width: 97
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6935483f53b21aaf0800000000000000
+      internalID: -386980582258355306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 265
+        width: 90
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5eb954540752310800000000000000
+      internalID: 1379632303681824238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 137
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d0b38d34b449b70800000000000000
+      internalID: 8904825117980953896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 181
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4d169a17206c060800000000000000
+      internalID: 6973263760226112732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 184
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb47f2d62b119df00800000000000000
+      internalID: 1141963438548808895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 190
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44907229bd18556c0800000000000000
+      internalID: -4155272301129561788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 207
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf66d94c0f82f5aa0800000000000000
+      internalID: -6170167949918378245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 209
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea6af93f198009d0800000000000000
+      internalID: -2810095400269485335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 187
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1592642bc2a642020800000000000000
+      internalID: 2316092848577325393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 168
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b91cb60a99f31310800000000000000
+      internalID: 1374716751211403699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 137
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470945136d8af4d30800000000000000
+      internalID: 4417935397377839220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 162
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb2e413998edb9a0800000000000000
+      internalID: -6215556166046569499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 164
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8724a237bb72af9a0800000000000000
+      internalID: -6198598251077549448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 137
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c697d93154760280800000000000000
+      internalID: -9077440106707052862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 160
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697b422967bd6af00800000000000000
+      internalID: 1127830059007391638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_22
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 137
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01623eb86e6ddf760800000000000000
+      internalID: 7493381640692114960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 163
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c90d0044fd50f60800000000000000
+      internalID: 8000045796257995934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_24
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 22
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be52368c0e94002c0800000000000000
+      internalID: -4467489600568089109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_25
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 9
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae17529f36ebd86e0800000000000000
+      internalID: -1833600136678903318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_26
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 18
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f8ede390c300180800000000000000
+      internalID: -9151248432409702644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 9
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef65e6c5e8bddaf0800000000000000
+      internalID: -369936297350565918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_28
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 9
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c40e719e54ac7b70800000000000000
+      internalID: 8898167689852093633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flipbook_ultimate_leaf_swirl_4x4_29
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45107d333fe5a0c10800000000000000
+      internalID: 2020531781468881236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

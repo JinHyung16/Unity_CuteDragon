@@ -1,0 +1,26 @@
+[
+    {
+        "Id": 1,
+        "ElpisId": 1,
+        "Star": 1,
+        "Text": "마스터가 지도를 펼치자 스칼렛은 삼 분을 못 버텼다. 꼬리가 먼저 문 쪽으로 가 있었다.",
+        "FilePath": "Elpis/ElpisBondData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "ElpisId": 1,
+        "Star": 3,
+        "Text": "길에서 다친 새끼 고양이를 만나자 스칼렛의 목소리가 속삭임이 됐다. 마스터가 보는 걸 알고는 「주운 거 아니야, 잠깐 맡은 거야」 라며 품을 더 꼭 여몄다.",
+        "FilePath": "Elpis/ElpisBondData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "ElpisId": 1,
+        "Star": 5,
+        "Text": "마스터가 망설이던 날 스칼렛이 먼저 뛰어나가 길을 열었다. 돌아와서는 「기다리라고 했으면 안 갔어」 라고 웃고, 뿔 끝이 빨개진 건 불꽃 탓이라고 했다.",
+        "FilePath": "Elpis/ElpisBondData",
+        "FolderPath": "Elpis"
+    }
+]

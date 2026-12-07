@@ -1,0 +1,10 @@
+[
+    {
+        "Id": 1,
+        "BankSqueeze": 0.08,
+        "BankShear": 0.12,
+        "BankThreshold": 0.02,
+        "FilePath": "ClientScriptableObjectData/CombatElpisStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

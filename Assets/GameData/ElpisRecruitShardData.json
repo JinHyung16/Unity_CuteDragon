@@ -1,0 +1,65 @@
+[
+    {
+        "Id": 1,
+        "Amount": 2,
+        "Weight": 30,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 2,
+        "Amount": 3,
+        "Weight": 24,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 3,
+        "Amount": 4,
+        "Weight": 16,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 4,
+        "Amount": 5,
+        "Weight": 10,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 5,
+        "Amount": 6,
+        "Weight": 7,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 6,
+        "Amount": 7,
+        "Weight": 5,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 7,
+        "Amount": 8,
+        "Weight": 4,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 8,
+        "Amount": 9,
+        "Weight": 2,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    },
+    {
+        "Id": 9,
+        "Amount": 10,
+        "Weight": 2,
+        "FilePath": "Elpis/ElpisRecruitShardData",
+        "FolderPath": "Elpis"
+    }
+]

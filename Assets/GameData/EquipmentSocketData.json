@@ -1,0 +1,37 @@
+[
+    {
+        "Id": 1,
+        "SocketNumber": 1,
+        "UnlockLevel": 1,
+        "FilePath": "Growth/EquipmentSocketData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 2,
+        "SocketNumber": 2,
+        "UnlockLevel": 1,
+        "FilePath": "Growth/EquipmentSocketData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 3,
+        "SocketNumber": 3,
+        "UnlockLevel": 30,
+        "FilePath": "Growth/EquipmentSocketData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 4,
+        "SocketNumber": 4,
+        "UnlockLevel": 80,
+        "FilePath": "Growth/EquipmentSocketData",
+        "FolderPath": "Growth"
+    },
+    {
+        "Id": 5,
+        "SocketNumber": 5,
+        "UnlockLevel": 150,
+        "FilePath": "Growth/EquipmentSocketData",
+        "FolderPath": "Growth"
+    }
+]

@@ -1,0 +1,848 @@
+[
+    {
+        "Id": 1,
+        "LegionBossId": 1,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 2,
+        "LegionBossId": 1,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Fan",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 3,
+        "LegionBossId": 1,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DiscordApple",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 4,
+        "LegionBossId": 1,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Claw",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 5,
+        "LegionBossId": 1,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "DiscordApple",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 6,
+        "LegionBossId": 2,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 7,
+        "LegionBossId": 2,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "ZigZag",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 8,
+        "LegionBossId": 2,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "LetheRiver",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 9,
+        "LegionBossId": 2,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Breath",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 10,
+        "LegionBossId": 2,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "LetheRiver",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 11,
+        "LegionBossId": 3,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 12,
+        "LegionBossId": 3,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "TwinStream",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 13,
+        "LegionBossId": 3,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "FalseFlame",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 14,
+        "LegionBossId": 3,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Ram",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 15,
+        "LegionBossId": 3,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "FalseFlame",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 16,
+        "LegionBossId": 4,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 17,
+        "LegionBossId": 4,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "DiveChain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 18,
+        "LegionBossId": 4,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DropBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 19,
+        "LegionBossId": 4,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "GoldRain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 20,
+        "LegionBossId": 4,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 21,
+        "LegionBossId": 5,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 22,
+        "LegionBossId": 5,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Ring",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 23,
+        "LegionBossId": 5,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "HubrisStairs",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 24,
+        "LegionBossId": 5,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Ram",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 25,
+        "LegionBossId": 5,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "HubrisStairs",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 26,
+        "LegionBossId": 6,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 27,
+        "LegionBossId": 6,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "HoleRing",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 28,
+        "LegionBossId": 6,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "SandWall",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 29,
+        "LegionBossId": 6,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Claw",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 30,
+        "LegionBossId": 6,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "SandWall",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 31,
+        "LegionBossId": 7,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 32,
+        "LegionBossId": 7,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Fan",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 33,
+        "LegionBossId": 7,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "EnvyShadow",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 34,
+        "LegionBossId": 7,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Claw",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 35,
+        "LegionBossId": 7,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "EnvyShadow",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 36,
+        "LegionBossId": 8,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 37,
+        "LegionBossId": 8,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "WaveStream",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 38,
+        "LegionBossId": 8,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "FalseDream",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 39,
+        "LegionBossId": 8,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Breath",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 40,
+        "LegionBossId": 8,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "FalseDream",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 41,
+        "LegionBossId": 9,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 42,
+        "LegionBossId": 9,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Chain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 43,
+        "LegionBossId": 9,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "SplitSky",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 44,
+        "LegionBossId": 9,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Breath",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 45,
+        "LegionBossId": 9,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "SplitSky",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 46,
+        "LegionBossId": 10,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "Fan",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 47,
+        "LegionBossId": 10,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Ring",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 48,
+        "LegionBossId": 10,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DoomSeed",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 49,
+        "LegionBossId": 10,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Spiral",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 50,
+        "LegionBossId": 10,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "Homing",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 51,
+        "LegionBossId": 10,
+        "OrderIndex": 6,
+        "LegionBossPatternType": "DoomSeed",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 52,
+        "LegionBossId": 10,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "GoldRain",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 53,
+        "LegionBossId": 10,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Fan",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 54,
+        "LegionBossId": 10,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DoomSeed",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 55,
+        "LegionBossId": 10,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Ring",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 56,
+        "LegionBossId": 10,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "DiscordApple",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 57,
+        "LegionBossId": 10,
+        "OrderIndex": 6,
+        "LegionBossPatternType": "Homing",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 58,
+        "LegionBossId": 10,
+        "OrderIndex": 7,
+        "LegionBossPatternType": "Claw",
+        "FormNumber": 2,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 59,
+        "LegionBossId": 10,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "LetheRiver",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 60,
+        "LegionBossId": 10,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Chain",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 61,
+        "LegionBossId": 10,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DoomSeed",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 62,
+        "LegionBossId": 10,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "ZigZag",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 63,
+        "LegionBossId": 10,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "LetheRiver",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 64,
+        "LegionBossId": 10,
+        "OrderIndex": 6,
+        "LegionBossPatternType": "Homing",
+        "FormNumber": 3,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 65,
+        "LegionBossId": 10,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "FalseFlame",
+        "FormNumber": 4,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 66,
+        "LegionBossId": 10,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "HubrisStairs",
+        "FormNumber": 4,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 67,
+        "LegionBossId": 10,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "DoomSeed",
+        "FormNumber": 4,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 68,
+        "LegionBossId": 10,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Fan",
+        "FormNumber": 4,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 69,
+        "LegionBossId": 10,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "Breath",
+        "FormNumber": 4,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 70,
+        "LegionBossId": 11,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 71,
+        "LegionBossId": 11,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "Spiral",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 72,
+        "LegionBossId": 11,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "BlackEmbers",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 73,
+        "LegionBossId": 11,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "DiveChain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 74,
+        "LegionBossId": 11,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "BlackEmbers",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 75,
+        "LegionBossId": 12,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 76,
+        "LegionBossId": 12,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "MissileV",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 77,
+        "LegionBossId": 12,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "ThunderTriple",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 78,
+        "LegionBossId": 12,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "DiveChain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 79,
+        "LegionBossId": 12,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "ThunderTriple",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 80,
+        "LegionBossId": 13,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 81,
+        "LegionBossId": 13,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "ScatterRain",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 82,
+        "LegionBossId": 13,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "FrenzySpiral",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 83,
+        "LegionBossId": 13,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Ram",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 84,
+        "LegionBossId": 13,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "FrenzySpiral",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 85,
+        "LegionBossId": 14,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 86,
+        "LegionBossId": 14,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "WhipArc",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 87,
+        "LegionBossId": 14,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "ClockHands",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 88,
+        "LegionBossId": 14,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Claw",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 89,
+        "LegionBossId": 14,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "ClockHands",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 90,
+        "LegionBossId": 15,
+        "OrderIndex": 1,
+        "LegionBossPatternType": "AimedBurst",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 91,
+        "LegionBossId": 15,
+        "OrderIndex": 2,
+        "LegionBossPatternType": "StallShot",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 92,
+        "LegionBossId": 15,
+        "OrderIndex": 3,
+        "LegionBossPatternType": "CrystalReflect",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 93,
+        "LegionBossId": 15,
+        "OrderIndex": 4,
+        "LegionBossPatternType": "Ram",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    },
+    {
+        "Id": 94,
+        "LegionBossId": 15,
+        "OrderIndex": 5,
+        "LegionBossPatternType": "CrystalReflect",
+        "FormNumber": 1,
+        "FilePath": "Enemy/LegionBoss/LegionBossSequenceData",
+        "FolderPath": "Enemy/LegionBoss"
+    }
+]

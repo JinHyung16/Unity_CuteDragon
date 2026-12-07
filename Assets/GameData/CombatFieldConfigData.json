@@ -1,0 +1,18 @@
+[
+    {
+        "Id": 1,
+        "Name": "필드 전투 설정",
+        "WorldScreensWide": 3,
+        "WorldScreensTall": 9,
+        "RunSeconds": 600,
+        "SpawnEdgeMargin": 110,
+        "HardCap": 900,
+        "RepositionDistance": 2300,
+        "RepositionConeRadians": 2.4,
+        "Separation": 60,
+        "GunnerKeepDistance": 470,
+        "GunnerBand": 60,
+        "FilePath": "Combat/CombatFieldConfigData",
+        "FolderPath": "Combat"
+    }
+]
