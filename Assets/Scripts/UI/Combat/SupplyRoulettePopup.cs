@@ -23,11 +23,9 @@ namespace Game.UI
 
         [SerializeField] private SupplySlotComponent[] _slots;
 
-        [SerializeField] private RectTransform _mark;
-
         [SerializeField] private SparkleLayer _sparkles;
 
-        [SerializeField] private Image _pinMark;
+        [SerializeField] private Image _box;
 
         [SerializeField] private RectTransform _cardRoot;
 
@@ -45,19 +43,11 @@ namespace Game.UI
 
         private readonly List<SupplyCardComponent> _cardList = new List<SupplyCardComponent>(3);
 
-        private Vector2 _markHome;
-
         private bool _done;
 
         private float _doneAt;
 
         private IListener _listener;
-
-        protected override void Awake()
-        {
-            base.Awake();
-            _markHome = _mark.anchoredPosition;
-        }
 
         public void Open(IListener listener)
         {
@@ -101,12 +91,10 @@ namespace Game.UI
             AugmentHelper.BuildSupplyCards(_entryList);
 
             var style = GameRoot.Instance.SupplyStyleDataContainer.Data;
-            _pinMark.sprite = GameManager.Instance.CombatMgr.Context.Field.SupplyGuide ? SpriteLoaders.Instance.Get(GuideSlimePath) : AugmentHelper.GetSupplyMarkIcon();
-            var from = ElpisLocalPoint();
-            _mark.anchoredPosition = from;
-            Tween.Play(style.PinFlySeconds, t => _mark.anchoredPosition = Vector2.LerpUnclamped(from, _markHome, style.FlyEase(t)))
-                .SetOnComplete(Spin)
-                .SetLink(this);
+            _box.sprite = SpriteLoaders.Instance.Get(GuideSlimePath);
+            _box.rectTransform.localRotation = Quaternion.identity;
+            _box.rectTransform.localScale = Vector3.one;
+            Spin();
         }
 
         private void Spin()
@@ -120,6 +108,10 @@ namespace Game.UI
             Tween.Play(_stepTimeList[total] + 0.05f, t =>
                 {
                     var elapsed = t * (_stepTimeList[total] + 0.05f);
+                    // 뽑기가 끝날수록 상자가 빠르고 크게 떤다
+                    var swing = Mathf.Sin(elapsed * Mathf.Lerp(16f, 40f, t)) * Mathf.Lerp(2f, 14f, t);
+                    _box.rectTransform.localRotation = Quaternion.Euler(0f, 0f, swing);
+                    _box.rectTransform.localScale = Vector3.one * (1f + 0.15f * t);
                     var step = last;
                     while (step < total && _stepTimeList[step + 1] <= elapsed)
                     {
@@ -137,6 +129,9 @@ namespace Game.UI
                 })
                 .SetOnComplete(() =>
                 {
+                    _box.rectTransform.localRotation = Quaternion.identity;
+                    _box.rectTransform.localScale = Vector3.one * 1.45f;
+                    Tween.Scale(_box.rectTransform, 1.1f, style.CardPopSeconds).SetEase(EaseType.OutBack).SetLink(this);
                     for(int k = lockFrom; k <= total; ++k)
                     {
                         _slots[k % _slots.Length].SetPicked();
@@ -243,14 +238,6 @@ namespace Game.UI
                 SupplyCardComponent.Auto.Release(_cardList[i]);
             }
             _cardList.Clear();
-        }
-
-        private Vector2 ElpisLocalPoint()
-        {
-            var camera = _canvas.rootCanvas.worldCamera;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle((RectTransform)_mark.parent,
-                AugmentHelper.GetElpisScreenPoint(), camera, out var local);
-            return local;
         }
     }
 }

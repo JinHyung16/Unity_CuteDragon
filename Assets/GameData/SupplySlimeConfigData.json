@@ -1,7 +1,7 @@
 [
     {
         "Id": 1,
-        "Name": "보급 슬라임",
+        "Name": "보급 상자",
         "DelaySeconds": 4,
         "WanderTopFraction": 0.5,
         "BobHeight": 22,
@@ -12,8 +12,6 @@
         "DescendSpeed": 460,
         "CenterHoverFraction": 0.5,
         "CenterArriveSeconds": 1.2,
-        "GoldenGoldBase": 300,
-        "GoldenGoldPerStage": 80,
         "SizeScale": 1.5,
         "GlowColorType": "SkillYellow",
         "GlowAlphaMin": 0.9,

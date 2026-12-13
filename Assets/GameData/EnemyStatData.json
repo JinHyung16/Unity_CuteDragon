@@ -80,7 +80,7 @@
         "Radius": 48,
         "Speed": 120,
         "Hp": 1,
-        "Gold": 10,
+        "Gold": 0,
         "LineCount": 0,
         "LineGap": 0,
         "LineBlockGap": 0,

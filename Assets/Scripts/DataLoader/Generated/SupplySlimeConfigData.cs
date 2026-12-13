@@ -17,8 +17,6 @@ namespace Game.DataLoader
         [JsonProperty("DescendSpeed")] public float DescendSpeed { get; private set; }
         [JsonProperty("CenterHoverFraction")] public float CenterHoverFraction { get; private set; }
         [JsonProperty("CenterArriveSeconds")] public float CenterArriveSeconds { get; private set; }
-        [JsonProperty("GoldenGoldBase")] public float GoldenGoldBase { get; private set; }
-        [JsonProperty("GoldenGoldPerStage")] public float GoldenGoldPerStage { get; private set; }
         [JsonProperty("SizeScale")] public float SizeScale { get; private set; }
         [JsonProperty("GlowColorType")] public ColorType GlowColorType { get; private set; }
         [JsonProperty("GlowAlphaMin")] public float GlowAlphaMin { get; private set; }

@@ -391,9 +391,6 @@ namespace Game.Combat
                 case ArenaPickupType.SupplyMark:
                     CombatAugments.QueueSupply(context);
                     return;
-                case ArenaPickupType.SupplyMarkGolden:
-                    SupplySlimes.GrantGold(context);
-                    return;
                 case ArenaPickupType.Coin:
                     context.Run.Gold += pickup.Value;
                     return;

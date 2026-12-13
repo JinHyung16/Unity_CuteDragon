@@ -251,11 +251,7 @@ namespace Game.Combat
                     SkillEffects.Ultimate(context, slimeConfig.CatchBurstVisualPath, slimeConfig.GlowColorType, enemy.X, enemy.Y, 0f,
                         Math.Max(EnemyBombMinRadius, enemy.R) * GameRoot.Instance.CombatEnemyStyleDataContainer.Data.DeathBurstScale * SlimeCatchBurstSpan, false, slimeConfig.DustLifeSeconds);
                     FieldPickups.FlySupplyMark(context, enemy.X, enemy.Y - EnemyBodies.HalfBox(enemy),
-                        enemy.Type == EnemyType.SupplySlimeGolden ? ArenaPickupType.SupplyMarkGolden : ArenaPickupType.SupplyMark);
-                    if (enemy.Type != EnemyType.SupplySlimeGolden)
-                    {
-                        FieldPickups.Spawn(context, enemy.X, enemy.Y, ArenaPickupType.Gold);
-                    }
+                        ArenaPickupType.SupplyMark);
                 }
 
                 if (enemy.Type == EnemyType.Boss || enemy.Type == EnemyType.LegionBoss)

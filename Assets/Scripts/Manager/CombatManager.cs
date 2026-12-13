@@ -850,6 +850,12 @@ namespace Game.Combat
 
         private void HandleEnemyKilled(Enemy enemy)
         {
+            // 보급 상자는 증강만 준다. 경험치와 드랍이 없다
+            if (SupplySlimes.Is(enemy))
+            {
+                return;
+            }
+
             if (Context.Sandbox == false)
             {
                 CombatAugments.GainExperience(Context, enemy);

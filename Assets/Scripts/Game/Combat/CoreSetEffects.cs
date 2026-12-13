@@ -19,7 +19,6 @@ namespace Game.Combat
         public float LightningCooldown;
         public float LowHealthHeal;
         public float LowHealthFraction;
-        public float GoldenSlimeChance;
         public float ResetChance;
         public float ResetEmpower;
         public bool BossKillReset;
@@ -57,7 +56,6 @@ namespace Game.Combat
             state.LightningCooldown = EquipmentManager.SetParameter(CoreEffectType.EnduranceHitLightning);
             state.LowHealthHeal = (float)equipment.SetSum(CoreEffectType.EnduranceLowHealthHeal) * Percent;
             state.LowHealthFraction = EquipmentManager.SetParameter(CoreEffectType.EnduranceLowHealthHeal);
-            state.GoldenSlimeChance = (float)equipment.SetSum(CoreEffectType.SupplyGoldenSlimeChance) * Percent;
             state.ResetChance = (float)equipment.SetSum(CoreEffectType.HasteCooldownReset) * Percent;
             state.ResetEmpower = (float)equipment.SetSum(CoreEffectType.HasteResetEmpower) * Percent;
             state.BossKillReset = equipment.SetSum(CoreEffectType.HasteBossKillReset) > 0d;

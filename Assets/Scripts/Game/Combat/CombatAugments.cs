@@ -1084,9 +1084,11 @@ namespace Game.Combat
             _supplyList.Clear();
             for(int i = 0; i < count; ++i)
             {
-                if (DrawGraded(_supplyList, RollSupplyGrade(EnemyType.SupplySlime)) == false)
+                // 증강만 담는다. 남은 증강이 없으면 그 장은 없다
+                if (DrawGraded(_supplyList, RollSupplyGrade(EnemyType.SupplySlime)) == false
+                    && DrawGraded(_supplyList, AugmentGradeType.Rare) == false)
                 {
-                    _supplyList.Add(AugmentChoice.Of(AugmentChoiceType.Supplement, AugmentKindType.GoldCargo));
+                    break;
                 }
                 var drawn = _supplyList[_supplyList.Count - 1];
                 if (drawn.ChoiceType == AugmentChoiceType.Skill && root.AugmentDataContainer.Get(drawn.Kind).UsesSlot && --slotsLeft <= 0)
@@ -1104,6 +1106,13 @@ namespace Game.Combat
                     }
                 }
             }
+            count = _supplyList.Count;
+            state.SupplyCount = count;
+            state.SupplyWheelList.Clear();
+            if (count == 0)
+            {
+                return;
+            }
             if (context.Field.SupplyGuide)
             {
                 GuaranteeSupplySkill(context, config);
@@ -1112,12 +1121,10 @@ namespace Game.Combat
             DrawInto(_decoyList, SupplyWheelSize - count, false);
             for(int i = 0; _decoyList.Count < SupplyWheelSize - count; ++i)
             {
-                _decoyList.Add(AugmentChoice.Of(AugmentChoiceType.Supplement, SupplementArray[i % SupplementArray.Length]));
+                _decoyList.Add(_decoyList.Count > 0 ? _decoyList[i] : _supplyList[i % count]);
             }
             RandomUtil.Shuffle(_decoyList);
             state.SupplyPin = RandomUtil.Range(0, SupplyWheelSize);
-            state.SupplyCount = count;
-            state.SupplyWheelList.Clear();
             for(int i = 0; i < SupplyWheelSize; ++i)
             {
                 var offset = (i - state.SupplyPin + SupplyWheelSize) % SupplyWheelSize;

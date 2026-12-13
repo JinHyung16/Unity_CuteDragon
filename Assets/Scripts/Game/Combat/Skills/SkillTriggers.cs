@@ -7,6 +7,10 @@ namespace Game.Combat
 {
     public static class SkillTriggers
     {
+        private const float StuckDepth = 0.55f;
+
+        private const float StuckSizeMax = 22f;
+
         private const int Burn = 1;
 
         private const int Stun = 2;
@@ -1058,11 +1062,12 @@ namespace Game.Combat
                     {
                         var a = WeaponCalculator.Pi * 0.5f + WeaponCalculator.RadialAngle(0f, k, (int)cap);
                         var item = new MethodRenderItem();
-                        item.X = e.X + (float)Math.Cos(a) * e.R;
-                        item.Y = e.Y + (float)Math.Sin(a) * e.R;
+                        // 몸 둘레에 고리로 세우면 상태 아이콘처럼 읽힌다. 몸 안에 작게 박고 크기는 몸을 따라 키우지 않는다
+                        item.X = e.X + (float)Math.Cos(a) * e.R * StuckDepth;
+                        item.Y = e.Y + (float)Math.Sin(a) * e.R * StuckDepth;
                         item.Angle = a + WeaponCalculator.Pi;
-                        item.Width = e.R;
-                        item.Height = e.R;
+                        item.Width = Math.Min(e.R, StuckSizeMax);
+                        item.Height = item.Width;
                         item.VisualPath = module.Data.VisualPath;
                         output.Add(item);
                     }

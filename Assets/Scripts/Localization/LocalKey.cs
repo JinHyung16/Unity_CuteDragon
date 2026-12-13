@@ -332,7 +332,7 @@ namespace Game
         MonsterCollection_TabSoldier,  // 병사
         MonsterCollection_TabDivisionBoss,  // 사단장
         MonsterCollection_TabLegionBoss,  // 군단장
-        MonsterCollection_TabSupplySlime,  // 보급 슬라임
+        MonsterCollection_TabSupplySlime,  // 보급 상자
         MonsterCollection_Progress,  // {0}/{1}
         MonsterCollection_TabChest,  // 모두 모으면 상자를 받습니다
         MonsterCollection_Unknown,  // ???
@@ -581,7 +581,7 @@ namespace Game
         Awaken_CompareAfter,  // 각성 후
         Awaken_CompareGain,  // +{0}
         Tutorial_FirstDefeatLobby,  // 쓰러져도 괜찮아. 스킬과 엘피스를 키우고, 준비되면 다시 도전하자.
-        Guide_SlimeTap,  // <color=#FFC233>슬라임</color>을 눌러 보세요
+        Guide_SlimeTap,  // <color=#FFC233>상자</color>를 눌러 보세요
         StageReward_LastWave,  // 마지막 웨이브
         Loading_TipFirst,  // 물든 구역을 정화하세요. 어둠을 걷어내고 구역을 되찾습니다.
         CombatUi_StageNumber,  // 스테이지 {0}

@@ -160,26 +160,6 @@
         "FolderPath": "Growth"
     },
     {
-        "Id": 9,
-        "CoreSetType": "Supply",
-        "CoreEffectType": "SupplyGoldenSlimeChance",
-        "MinCoreGradeType": "Legendary",
-        "Description": "보급 슬라임이 황금으로 나올 확률 +{v}%",
-        "GradeValues": [
-            0,
-            0,
-            0,
-            0,
-            20,
-            30
-        ],
-        "ParameterValue": 0,
-        "VisualPath": null,
-        "VisualSeconds": 0,
-        "FilePath": "Growth/CoreSetEffectData",
-        "FolderPath": "Growth"
-    },
-    {
         "Id": 10,
         "CoreSetType": "Haste",
         "CoreEffectType": "HasteCooldownReset",

@@ -79,11 +79,6 @@ namespace Game.UI
 
         private static readonly char[] LineBreaks = { '\r', '\n' };
 
-        public static Sprite GetSupplyMarkIcon()
-        {
-            return SpriteLoaders.Instance.Get(GameRoot.Instance.PickupDataContainer.Get(ArenaPickupType.SupplyMark).IconPath);
-        }
-
         public static Vector2 GetElpisScreenPoint()
         {
             var player = GameManager.Instance.CombatMgr.Context.PlayerState;

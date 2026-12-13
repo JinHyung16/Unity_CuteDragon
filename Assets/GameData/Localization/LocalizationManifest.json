@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "bundleVersion": "20261206-115337",
-  "createdUtc": "2026-12-06T11:53:37Z",
+  "bundleVersion": "20261213-145053",
+  "createdUtc": "2026-12-13T14:50:53Z",
   "sourceLabel": "excel:C:\\jinhyeong_project\\Unity_CuteDragon\\Library\\Localization_Sheet",
   "sourceLanguage": "Korean",
   "fallbackBaked": true,
@@ -13,8 +13,8 @@
       "fallbackId": null,
       "fontAddress": "Fonts & Materials/LilitaOne SDF",
       "file": "Korean.json",
-      "entryCount": 2017,
-      "hash": "d686b44e7b6e363b11235043318b413fcecd327cb514f648fd843355bce55514"
+      "entryCount": 2012,
+      "hash": "2aac47aceedfd77156460cacf12b666c41e740de65b5162d9019d953ee4f68d3"
     },
     {
       "id": "English",
@@ -23,8 +23,8 @@
       "fallbackId": "Korean",
       "fontAddress": null,
       "file": "English.json",
-      "entryCount": 2017,
-      "hash": "b618aa33d2bff5f78b06cb5765f2bcc882b7455a25f7c608205288b21e8cd34d"
+      "entryCount": 2012,
+      "hash": "a5ea6c874de012c2daac997215ffd9a50733f40f987d6582614ddbee315eaf07"
     }
   ],
   "tables": [

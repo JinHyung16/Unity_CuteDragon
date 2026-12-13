@@ -111,15 +111,7 @@ namespace Game.World
             _slotList.Add(PanelSlot(firstIndex, first, CombatContext.VisibleHeight + Band(first) - Height(first)));
             Fill();
             _clouds ??= new StageCloudField(transform);
-            // 뒤 층이 있는 맵은 구름이 화면을 뿌옇게 덮어 끈다
-            if (_backArray[0].sprite == null)
-            {
-                _clouds.Begin(StyleColor.Parse(_data.CloudTintRgba));
-            }
-            else
-            {
-                _clouds.Clear();
-            }
+            _clouds.Begin(StyleColor.Parse(_data.CloudTintRgba));
         }
 
         public void ShowKeypoint(bool on, float x, float y)

@@ -282,6 +282,13 @@ namespace Game.UI
                 _joystick.ResetStick();
             }
             combatMgr.DraftSupply();
+            if (AugmentHelper.GetSupplyCount() == 0)
+            {
+                combatMgr.AcquireSupply();
+                _paused = false;
+                combatMgr.SetPaused(false);
+                return;
+            }
             GetWindow(SupplyRoulettePopup.Key).Open(this);
         }
 

@@ -34,7 +34,7 @@
         "TutorialType": "FirstSupplySlimeTalk",
         "Order": 1,
         "SpeakerType": "Scarlet",
-        "Text": "좋았어, 보급 슬라임이다! 잡아서 선물 받아 보자!",
+        "Text": "좋았어, 보급 상자다! 잡아서 선물 받아 보자!",
         "JoinerElpisId": 0,
         "FilePath": "Tutorial/DialogueData",
         "FolderPath": "Tutorial"
@@ -44,7 +44,7 @@
         "TutorialType": "FirstSupplyPickTalk",
         "Order": 1,
         "SpeakerType": "Scarlet",
-        "Text": "봤지? 보급 슬라임을 잡으면 스킬을 더 얻을 수 있어!",
+        "Text": "봤지? 보급 상자를 잡으면 스킬을 더 얻을 수 있어!",
         "JoinerElpisId": 0,
         "FilePath": "Tutorial/DialogueData",
         "FolderPath": "Tutorial"

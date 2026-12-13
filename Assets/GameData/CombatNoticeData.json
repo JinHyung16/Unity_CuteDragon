@@ -47,18 +47,9 @@
     {
         "Id": 8,
         "CombatNoticeType": "FirstSupplySlime",
-        "Text": "저 슬라임, 잡으면 좋은 증강이 나온다!",
+        "Text": "저 상자, 잡으면 좋은 증강이 나온다!",
         "Repeat": false,
         "TutorialType": "FirstSupplySlimeNotice",
-        "FilePath": "Tutorial/CombatNoticeData",
-        "FolderPath": "Tutorial"
-    },
-    {
-        "Id": 9,
-        "CombatNoticeType": "FirstGoldenSlime",
-        "Text": "저 슬라임은 놓치지 마! 잡으면 골드가 왕창 나와!",
-        "Repeat": false,
-        "TutorialType": "FirstGoldenSlimeNotice",
         "FilePath": "Tutorial/CombatNoticeData",
         "FolderPath": "Tutorial"
     },

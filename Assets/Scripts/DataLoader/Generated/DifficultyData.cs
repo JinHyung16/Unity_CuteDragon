@@ -18,7 +18,6 @@ namespace Game.DataLoader
         [JsonProperty("BulletSpeedMultiplier")] public float BulletSpeedMultiplier { get; private set; }
         [JsonProperty("BossFireRateMultiplier")] public float BossFireRateMultiplier { get; private set; }
         [JsonProperty("StageScalingPower")] public float StageScalingPower { get; private set; }
-        [JsonProperty("GoldenSupplySlimeChance")] public float GoldenSupplySlimeChance { get; private set; }
         [JsonProperty("ElpisMaxLevel")] public int ElpisMaxLevel { get; private set; }
         [JsonProperty("TicketMultiplier")] public float TicketMultiplier { get; private set; }
         [JsonProperty("FilePath")] public string FilePath { get; private set; }

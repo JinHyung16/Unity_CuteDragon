@@ -236,7 +236,7 @@ namespace CuteDragonSim
             for (int i = 0; i < c.Field.PickupList.Count; i++)
             {
                 var p = c.Field.PickupList[i];
-                if (p.Kind == ArenaPickupType.SupplyMark || p.Kind == ArenaPickupType.SupplyMarkGolden)
+                if (p.Kind == ArenaPickupType.SupplyMark)
                 {
                     aimX = p.X;
                 }

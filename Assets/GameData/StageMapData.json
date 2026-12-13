@@ -47,7 +47,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "Mine",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#EAF8DC",
+        "CloudTintRgba": "#F2E6DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -60,7 +60,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "TownStreet",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#E0F2FF",
+        "CloudTintRgba": "#F0E6FF",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -73,7 +73,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "WorldTreeForest",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#F0E6FF",
+        "CloudTintRgba": "#EAF8DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -86,7 +86,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "TownStreet",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#EAF8DC",
+        "CloudTintRgba": "#F0E6FF",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -99,7 +99,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "Mine",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#E0F2FF",
+        "CloudTintRgba": "#F2E6DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -112,7 +112,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "WorldTreeForest",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#F0E6FF",
+        "CloudTintRgba": "#EAF8DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -125,7 +125,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "Mine",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#EAF8DC",
+        "CloudTintRgba": "#F2E6DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -151,7 +151,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "Mine",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#F0E6FF",
+        "CloudTintRgba": "#F2E6DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -164,7 +164,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "CoralSea",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#EAF8DC",
+        "CloudTintRgba": "#E0F2FF",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },
@@ -177,7 +177,7 @@
         "UnpurifiedTintMax": 0.6,
         "OuterMapRegionType": "Mine",
         "MapViewScale": 1.4,
-        "CloudTintRgba": "#E0F2FF",
+        "CloudTintRgba": "#F2E6DC",
         "FilePath": "Stage/StageMapData",
         "FolderPath": "Stage"
     },

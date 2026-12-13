@@ -36,11 +36,7 @@ namespace Game.Combat
 
         public static Enemy SpawnLead(CombatContext context, EnemySpawner spawner)
         {
-            var mode = GameRoot.Instance.DifficultyDataContainer.AllValueList[context.Field.ModeIndex];
-            var firstGuide = context.Sandbox == false && GameManager.Instance.SaveMgr.IsTutorialPending(TutorialType.FirstSupplySlimeTalk);
-            return Spawn(context, spawner, firstGuide == false && RandomUtil.Chance(mode.GoldenSupplySlimeChance + context.CoreSet.GoldenSlimeChance)
-                ? EnemyType.SupplySlimeGolden
-                : EnemyType.SupplySlime);
+            return Spawn(context, spawner, EnemyType.SupplySlime);
         }
 
         public static int PickExtraWave(CombatContext context)
@@ -102,15 +98,6 @@ namespace Game.Combat
                 }
             }
             return false;
-        }
-
-        public static void GrantGold(CombatContext context)
-        {
-            var supplySlimeConfigData = GameRoot.Instance.SupplySlimeConfigDataContainer.Data;
-            var amount = (supplySlimeConfigData.GoldenGoldBase + supplySlimeConfigData.GoldenGoldPerStage * context.Field.Stage)
-                * context.EnemyRules.RewardMult * context.Stats.GoldGain;
-            context.Run.Gold += amount;
-            DamageTexts.AddGold(context, (float)amount);
         }
 
         public static bool Is(Enemy enemy)

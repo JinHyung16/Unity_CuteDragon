@@ -70,20 +70,6 @@
         "FolderPath": "Combat"
     },
     {
-        "Id": 12,
-        "PickupType": "SupplyMarkGolden",
-        "Name": "보급 금화",
-        "IconPath": "EnemySupplySlimeGolden/supply_slimegolden_01_mark",
-        "IconRadius": 56,
-        "DropRate": null,
-        "BigEnemyDropRate": null,
-        "BigEnemyDropCount": null,
-        "Value": null,
-        "ValuePerStage": null,
-        "FilePath": "Combat/PickupData",
-        "FolderPath": "Combat"
-    },
-    {
         "Id": 13,
         "PickupType": "DragonClawShard",
         "Name": "용발톱 조각",
