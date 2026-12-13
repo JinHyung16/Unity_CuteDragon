@@ -236,7 +236,7 @@ namespace Game.Combat
                     killed = true;
                 }
             }
-            CombatFx.AddSwipe(context, attack.ProjectilePath, req.X, req.Y, reach, attack.MeleeSweepDegrees * DegreeToRadian, attack.MeleeSweepSeconds);
+            CombatFx.AddSwipe(context, attack.ProjectilePath, req.X, req.Y, reach, attack.MeleeSweepDegrees * DegreeToRadian, attack.MeleeSweepSeconds, req.Sub == false);
             return killed;
         }
 

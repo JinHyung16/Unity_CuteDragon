@@ -29,7 +29,7 @@ namespace Game.Test
                 var rules = Path.Combine(Application.dataPath, "..", "CLAUDE.md");
                 var match = global::System.Text.RegularExpressions.Regex.Match(File.ReadAllText(rules), @"(?m)^볼트 경로:[ \t]*(\S[^\r\n]*)");
                 if (!match.Success) return "";
-                return Path.Combine(match.Groups[1].Value.Trim().Trim('`', '"'), "10 프로젝트", "DragonGirls") + Path.DirectorySeparatorChar;
+                return Path.Combine(match.Groups[1].Value.Trim().Trim('`', '"'), "10 프로젝트", "CuteDragon") + Path.DirectorySeparatorChar;
             }
         }
         private const string ScenePath = "Assets/Scenes/CombatTestScene.unity";
@@ -60,7 +60,7 @@ namespace Game.Test
 
         private static string CapDir => Path.Combine(Directory.GetParent(Application.dataPath).FullName, "Library", "AugmentDex");
 
-        private static string PagePath => Path.Combine(VaultRoot, "첨부", "드래곤걸즈.html");
+        private static string PagePath => Path.Combine(VaultRoot, "첨부", "CuteDragon.html");
 
         private static string GameDataDir => Path.Combine(Application.dataPath, "GameData");
 

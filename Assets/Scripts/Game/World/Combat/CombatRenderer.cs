@@ -53,13 +53,15 @@ namespace Game.World
 
         private const float ViewScale = 1.1f;
 
-        private const float SwipeSpriteWidth = 256f;
-
         private const float SwipeSpriteWidthRatio = 256f / 231f;
 
         private const float SwipeSpriteHeightRatio = 0.5f;
 
-        private const float SwipeTipOffset = 31f;
+        // 사거리가 짧으면 손톱이 몸에 묻힌다. 그림만 머리 위까지 키운다
+        private const float SwipeMinDrawReach = 200f;
+
+        // 손에서 앞으로 더 띄우는 거리
+        private const float SwipeForwardOffset = 100f;
 
         private const float SwipeFadeFrom = 0.5f;
 
@@ -923,12 +925,14 @@ namespace Game.World
                 var t = 1f - swipe.Life / swipe.Max;
                 var turn = swipe.Sweep * (2f * t - 1f);
                 var dir = -Mathf.PI * 0.5f + turn;
-                var width = swipe.Reach * 2f * SwipeSpriteWidthRatio;
-                var scale = width / SwipeSpriteWidth;
-                var distance = swipe.Reach - SwipeTipOffset * scale;
+                var width = Mathf.Max(swipe.Reach, SwipeMinDrawReach) * 2f * SwipeSpriteWidthRatio;
+                // 그림의 아래 가운데가 손이다
+                var distance = width * SwipeSpriteHeightRatio * 0.5f + SwipeForwardOffset;
+                var x = swipe.Follow ? context.PlayerState.X : swipe.X;
+                var y = swipe.Follow ? context.PlayerState.Y : swipe.Y;
                 var item = new MethodRenderItem();
-                item.X = swipe.X + Mathf.Cos(dir) * distance;
-                item.Y = swipe.Y + Mathf.Sin(dir) * distance;
+                item.X = x + Mathf.Cos(dir) * distance;
+                item.Y = y + Mathf.Sin(dir) * distance;
                 item.Angle = dir;
                 item.SpritePath = swipe.SpritePath;
                 item.Width = width;

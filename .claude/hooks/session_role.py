@@ -4,7 +4,7 @@ def _vault():
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'CLAUDE.md')
     with open(p, encoding='utf-8-sig') as f:
         m = re.search(r'^볼트 경로:[ \t]*(\S.*?)[ \t]*$', f.read(), re.M)
-    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'DragonGirls') if m else ''
+    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'CuteDragon') if m else ''
 
 
 VAULT = _vault()

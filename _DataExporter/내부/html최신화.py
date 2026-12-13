@@ -81,7 +81,7 @@ def run():
 
 
 def main():
-    print('보관함, 게임 데이터, 그림, 프리팹이 바뀔 때마다 드래곤걸즈.html 을 다시 굽는다. 창을 닫으면 멈춘다.', flush=True)
+    print('보관함, 게임 데이터, 그림, 프리팹이 바뀔 때마다 CuteDragon.html 을 다시 굽는다. 창을 닫으면 멈춘다.', flush=True)
     run()
     last = stamp()
     print('감시 중. 바뀌면 여기에 진행이 뜬다.', flush=True)

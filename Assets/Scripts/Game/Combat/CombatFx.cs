@@ -96,6 +96,7 @@ namespace Game.Combat
         public float Sweep;
         public float Life;
         public float Max;
+        public bool Follow;
     }
 
     public struct CombatFxAnim
@@ -268,7 +269,7 @@ namespace Game.Combat
             return item;
         }
 
-        public static void AddSwipe(CombatContext context, string spritePath, float x, float y, float reach, float sweep, float seconds)
+        public static void AddSwipe(CombatContext context, string spritePath, float x, float y, float reach, float sweep, float seconds, bool follow)
         {
             if (string.IsNullOrEmpty(spritePath) || reach <= 0f || seconds <= 0f)
             {
@@ -281,6 +282,7 @@ namespace Game.Combat
                 Reach = reach,
                 Sweep = sweep,
                 Life = seconds, Max = seconds,
+                Follow = follow,
             });
         }
 

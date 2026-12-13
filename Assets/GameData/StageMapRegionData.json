@@ -22,5 +22,13 @@
         "MapsPerStage": 3,
         "FilePath": "Stage/StageMapRegionData",
         "FolderPath": "Stage"
+    },
+    {
+        "Id": 4,
+        "MapRegionType": "Mine",
+        "MapPrefabPaths": "Combat/StageMap/Maps/Chapter04/Map_RockCanyon_01;Combat/StageMap/Maps/Chapter04/Map_RockCanyon_02;Combat/StageMap/Maps/Chapter04/Map_RockCanyon_03;Combat/StageMap/Maps/Chapter04/Map_RockCanyon_04;Combat/StageMap/Maps/Chapter04/Map_RockCanyon_05",
+        "MapsPerStage": 3,
+        "FilePath": "Stage/StageMapRegionData",
+        "FolderPath": "Stage"
     }
 ]

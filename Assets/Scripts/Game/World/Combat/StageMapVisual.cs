@@ -25,6 +25,16 @@ namespace Game.World
 
         private const int PanelCount = 4;
 
+        // 뒤 층일수록 느리게 흘러야 높이 떠 있어 보인다. 앞이 뒤를 덮는 순서다
+        private static readonly string[] BackFolderArray = { "Below", "Middle" };
+
+        private static readonly float[] BackScrollArray = { 0.25f, 0.6f };
+
+        // 층마다 두 장. 두 장이면 화면보다 길다
+        private readonly SpriteRenderer[] _backArray = new SpriteRenderer[4];
+
+        private readonly float[] _backTopArray = new float[2];
+
         [Tooltip("맵 판을 그리는 자리. 한 화면에 판이 셋까지 걸친다. 재질 StagePanel, 정렬값은 맨 아래 판이 가장 낮다")]
         [SerializeField] private SpriteRenderer[] _panelArray;
 
@@ -78,6 +88,7 @@ namespace Game.World
             BeginPrefabs(outer, stageIndex);
             _panelBlock = new MaterialPropertyBlock();
             _panelWidth = PanelWidth();
+            BeginBack();
 
             for(int i = 0; i < _slotList.Count; ++i)
             {
@@ -100,7 +111,15 @@ namespace Game.World
             _slotList.Add(PanelSlot(firstIndex, first, CombatContext.VisibleHeight + Band(first) - Height(first)));
             Fill();
             _clouds ??= new StageCloudField(transform);
-            _clouds.Begin(StyleColor.Parse(_data.CloudTintRgba));
+            // 뒤 층이 있는 맵은 구름이 화면을 뿌옇게 덮어 끈다
+            if (_backArray[0].sprite == null)
+            {
+                _clouds.Begin(StyleColor.Parse(_data.CloudTintRgba));
+            }
+            else
+            {
+                _clouds.Clear();
+            }
         }
 
         public void ShowKeypoint(bool on, float x, float y)
@@ -176,11 +195,51 @@ namespace Game.World
                 panel.transform.localScale = new Vector3(scale, scale, 1f);
             }
 
+            RenderBack(left, top, distance);
             _clouds.Render(left, top, distance, _data.FloorScroll);
             PlaceScreen(_purifyVeil, left, top, width, height);
             var veil = _unpurifiedTint;
             veil.a = purifyRemain * _data.UnpurifiedTintMax;
             _purifyVeil.color = veil;
+        }
+
+        // 지역에 뒤 층 그림이 있을 때만 깐다
+        private void BeginBack()
+        {
+            for(int i = 0; i < _backArray.Length; ++i)
+            {
+                var layer = i / 2;
+                if (_backArray[i] == null)
+                {
+                    _backArray[i] = Instantiate(_panelArray[0], transform, false);
+                }
+                var sprite = Resources.Load<Sprite>($"Combat/StageMap/{BackFolderArray[layer]}/{_data.OuterMapRegionType}");
+                _backArray[i].sprite = sprite;
+                _backArray[i].gameObject.SetActive(sprite != null);
+                CombatRenderer.SetSorting(_backArray[i], _panelArray[0].sortingOrder - BackFolderArray.Length + layer);
+            }
+        }
+
+        private void RenderBack(float left, float top, float distance)
+        {
+            for(int i = 0; i < _backArray.Length; ++i)
+            {
+                var sprite = _backArray[i].sprite;
+                if (sprite == null)
+                {
+                    continue;
+                }
+                var layer = i / 2;
+                var height = Height(sprite);
+                if (i % 2 == 0)
+                {
+                    _backTopArray[layer] = Mathf.Repeat(_backTopArray[layer] + distance * _data.FloorScroll * BackScrollArray[layer], height);
+                }
+                _backArray[i].transform.localPosition = CombatWorldSpace.ToWorld(left + CombatContext.VisibleWidth * 0.5f,
+                    top + _backTopArray[layer] - height * (i % 2) + height * 0.5f);
+                var scale = CombatWorldSpace.ToWorldLength(_panelWidth) / sprite.bounds.size.x;
+                _backArray[i].transform.localScale = new Vector3(scale, scale, 1f);
+            }
         }
 
         private void Advance(float distance)

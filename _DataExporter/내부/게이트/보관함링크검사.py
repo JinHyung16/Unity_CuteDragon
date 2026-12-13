@@ -6,7 +6,7 @@ def _vault():
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'CLAUDE.md')
     with open(p, encoding='utf-8-sig') as f:
         m = re.search(r'^볼트 경로:[ \t]*(\S.*?)[ \t]*$', f.read(), re.M)
-    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'DragonGirls') if m else ''
+    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'CuteDragon') if m else ''
 
 
 VAULT = _vault()
@@ -85,7 +85,7 @@ for r, p in notes.items():
         elif base in apk_files:
             warns.append(f'{r}: [[{target}]] git 에 안 올라가는 APK 폴더 그림이다, 첨부/ 로 복사하면 다른 PC 에서도 보인다')
         elif base in outside_files:
-            warns.append(f'{r}: [[{target}]] 첨부가 DragonGirls 폴더 밖에 있다')
+            warns.append(f'{r}: [[{target}]] 첨부가 CuteDragon 폴더 밖에 있다')
         else:
             errors.append(f'{r}: [[{target}]] 없는 대상')
 
@@ -168,8 +168,8 @@ for r, p in notes.items():
                 errors.append(f'{r}: 이 자리의 층은 {"/".join(sorted(layers))} 여야 한다')
             break
 
-entry = 'DG 보관함 입구.md'
-NO_INCOMING = {'DragonGirls 경로.md', 'AGENTS.md', 'CLAUDE.md', 'DragonGirls.md', '아이디어 낙서장.md'}
+entry = 'CD 보관함 입구.md'
+NO_INCOMING = {'CuteDragon 경로.md', 'AGENTS.md', 'CLAUDE.md', 'CuteDragon.md', '아이디어 낙서장.md'}
 for r in notes:
     if r != entry and r not in NO_INCOMING and incoming[r] == 0:
         errors.append(f'{r}: 들어오는 링크가 없다')

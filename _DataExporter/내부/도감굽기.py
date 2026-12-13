@@ -9,7 +9,7 @@ def _vault():
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'CLAUDE.md')
     with open(p, encoding='utf-8-sig') as f:
         m = re.search(r'^볼트 경로:[ \t]*(\S.*?)[ \t]*$', f.read(), re.M)
-    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'DragonGirls') if m else ''
+    return os.path.join(m.group(1).strip('`"'), '10 프로젝트', 'CuteDragon') if m else ''
 
 
 VAULT = _vault()
@@ -17,7 +17,7 @@ if not VAULT:
     raise SystemExit('CLAUDE.md 의 「볼트 경로:」 가 비어 있다')
 
 PROJECT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-PAGE = os.path.join(VAULT, '첨부', '드래곤걸즈.html')
+PAGE = os.path.join(VAULT, '첨부', 'CuteDragon.html')
 ART = os.path.join(PROJECT, 'Assets', '_Art')
 GAMEDATA = os.path.join(PROJECT, 'Assets', 'GameData')
 MD_DIRS = ['기획/엘피스/엘피스 목록', '기획/몬스터']
